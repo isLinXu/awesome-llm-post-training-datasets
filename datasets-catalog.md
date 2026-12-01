@@ -1,7 +1,7 @@
 # Base 与多模态模型后训练数据自动目录
 
-> 自动更新：2026-11-29T23:11:08Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
-> 共 175 项已收录资产；待审核候选 186 项。候选数据不会自动进入训练配方。
+> 自动更新：2026-12-01T07:46:15Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
+> 共 175 项已收录资产；待审核候选 208 项。候选数据不会自动进入训练配方。
 
 ## 分层、模态与阶段索引
 
@@ -155,7 +155,7 @@
 | [LongVideoBench](https://huggingface.co/datasets/longvideobench/LongVideoBench)<br>[`longvideobench`](https://huggingface.co/datasets/longvideobench/LongVideoBench) | text, image, video | evaluation | eval_only | eval_only | ok | 2024-10-14T05:43:04.000Z | [来源](https://huggingface.co/datasets/longvideobench/LongVideoBench) |
 | [Mantis-Eval](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval)<br>[`mantis_eval`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) | text, image, video | evaluation | eval_only | eval_only | ok | 2024-11-15T06:43:06.000Z | [来源](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) |
 | [MATH-500](https://huggingface.co/datasets/HuggingFaceH4/MATH-500)<br>[`math_500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | text | evaluation | eval_only | eval_only | ok | 2025-12-15T11:01:40.000Z | [来源](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) |
-| [MathVision test](https://huggingface.co/datasets/MathLLMs/MathVision)<br>[`mathvision_test`](https://huggingface.co/datasets/MathLLMs/MathVision) | text, image | evaluation | eval_only | eval_only | ok | 2026-06-10T07:04:16.000Z | [来源](https://huggingface.co/datasets/MathLLMs/MathVision) |
+| [MathVision test](https://huggingface.co/datasets/MathLLMs/MathVision)<br>[`mathvision_test`](https://huggingface.co/datasets/MathLLMs/MathVision) | text, image | evaluation | eval_only | eval_only | ok | 2026-11-30T08:02:25.000Z | [来源](https://huggingface.co/datasets/MathLLMs/MathVision) |
 | [MathVista testmini](https://huggingface.co/datasets/AI4Math/MathVista)<br>[`mathvista_testmini`](https://huggingface.co/datasets/AI4Math/MathVista) | text, image | evaluation | eval_only | eval_only | ok | 2024-02-11T23:09:05.000Z | [来源](https://huggingface.co/datasets/AI4Math/MathVista) |
 | [MGSM](https://arxiv.org/abs/2210.03057)<br>[`mgsm`](https://arxiv.org/abs/2210.03057) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://arxiv.org/abs/2210.03057) |
 | [Mind2Web test](https://github.com/OSU-NLP-Group/Mind2Web)<br>[`mind2web_test`](https://github.com/OSU-NLP-Group/Mind2Web) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://github.com/OSU-NLP-Group/Mind2Web) |
