@@ -2,8 +2,8 @@
   "candidates": {
     "96kevinli29/Multilingual-Math-Reasoning-Eval": {
       "first_seen_at": "2026-11-11T23:29:53Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -31,12 +31,12 @@
         "disabled": false,
         "downloads": 384,
         "gated": false,
-        "last_modified": "2026-11-29T19:55:05.000Z",
+        "last_modified": "2026-12-04T15:42:13.000Z",
         "license": "mit",
         "likes": 0,
         "private": false,
         "repo_id": "96kevinli29/Multilingual-Math-Reasoning-Eval",
-        "sha": "171254c69dc3131bfd927ac3b0eca75e900d1d64",
+        "sha": "57010a7f9253449a6f464060af34e90fcc5b2e61",
         "siblings_count": 0,
         "tags": [
           "aime",
@@ -86,7 +86,7 @@
         "text_modality_confirmed": false
       },
       "score": 11.5,
-      "seen_count": 22,
+      "seen_count": 23,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -163,8 +163,8 @@
     },
     "AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -185,7 +185,7 @@
         "gated": false,
         "last_modified": "2026-11-02T07:37:08.000Z",
         "license": "apache-2.0",
-        "likes": 0,
+        "likes": 7,
         "private": false,
         "repo_id": "AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning",
         "sha": "6ff7d9a0ec38f46fcd408907328f99e77609820a",
@@ -217,7 +217,7 @@
         "text_modality_confirmed": false
       },
       "score": 15.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -247,8 +247,8 @@
     },
     "AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-javascript": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -305,7 +305,7 @@
         "text_modality_confirmed": false
       },
       "score": 11.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -345,8 +345,8 @@
     },
     "AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-python": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -403,7 +403,7 @@
         "text_modality_confirmed": false
       },
       "score": 11.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -443,8 +443,8 @@
     },
     "BH-Language-AI/bs-agent-function-calling-v01": {
       "first_seen_at": "2026-11-12T22:45:59Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -458,12 +458,12 @@
         "disabled": false,
         "downloads": 127,
         "gated": false,
-        "last_modified": "2026-12-01T23:04:18.000Z",
+        "last_modified": "2026-12-03T19:23:02.000Z",
         "license": "apache-2.0",
         "likes": 0,
         "private": false,
         "repo_id": "BH-Language-AI/bs-agent-function-calling-v01",
-        "sha": "4b5319d7ea0675ea4550137ea9dd93a52df3c11b",
+        "sha": "8063f8fb44bb0389176af70515718bcef1ce5b18",
         "siblings_count": 0,
         "tags": [
           "agentmujo",
@@ -496,7 +496,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 20,
+      "seen_count": 21,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -526,8 +526,8 @@
     },
     "Banaxi-Tech/Deepseek-V4-Reasoning-Code-2500": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -588,7 +588,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -709,8 +709,8 @@
     },
     "Bobollinix/Nemotron-RL-Agentic-SWE-Pivot-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0"
@@ -753,7 +753,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -788,8 +788,8 @@
     },
     "CIRISAI/reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -852,7 +852,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 23,
+      "seen_count": 24,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -877,8 +877,8 @@
     },
     "CIRISAI/reasoning-traces-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -959,7 +959,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1203,8 +1203,8 @@
     },
     "DuoNeural/cdm-reasoning-traces-v4": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -1262,7 +1262,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1302,8 +1302,8 @@
     },
     "Entity-27th/odin-c1-code-reasoning-mix": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -1342,7 +1342,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1367,8 +1367,8 @@
     },
     "FlaneAI/Distilled-Opus5-GPT5.6sol-Math-Reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "mit"
@@ -1401,7 +1401,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1516,8 +1516,8 @@
     },
     "HYUKI5/JetBrains-Research__agent-trajectories-swe-bench-test-minus-verified": {
       "first_seen_at": "2026-11-14T21:33:04Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -1583,7 +1583,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 19,
+      "seen_count": 20,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1613,8 +1613,8 @@
     },
     "HYUKI5/Kwai-Klear__SWE-smith-mini_swe_agent_plus-trajectories-66k": {
       "first_seen_at": "2026-11-17T00:50:45Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "mit",
@@ -1667,7 +1667,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 17,
+      "seen_count": 18,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -1794,8 +1794,8 @@
     },
     "HYUKI5/SWE-Factory__DeepSWE-Agent-Kimi-K2-Trajectories-2.8K": {
       "first_seen_at": "2026-11-11T23:29:53Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "mit",
@@ -1848,7 +1848,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 22,
+      "seen_count": 23,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2052,8 +2052,8 @@
     },
     "HYUKI5/lambda__hermes-agent-reasoning-traces": {
       "first_seen_at": "2026-11-17T00:50:45Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -2119,7 +2119,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 17,
+      "seen_count": 18,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2330,8 +2330,8 @@
     },
     "HYUKI5/nebius__SWE-agent-trajectories": {
       "first_seen_at": "2026-11-17T00:50:45Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0",
@@ -2387,7 +2387,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 17,
+      "seen_count": 18,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2501,8 +2501,8 @@
     },
     "HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2": {
       "first_seen_at": "2026-11-18T23:25:18Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -2561,7 +2561,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 15,
+      "seen_count": 16,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2596,8 +2596,8 @@
     },
     "HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3": {
       "first_seen_at": "2026-11-18T23:25:18Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -2675,7 +2675,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 15,
+      "seen_count": 16,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2710,8 +2710,8 @@
     },
     "Hemgg/non-math-reasoning-1m": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -2748,7 +2748,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2778,8 +2778,8 @@
     },
     "IFM/Code-Reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "apache-2.0",
@@ -2828,7 +2828,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2869,8 +2869,8 @@
     },
     "IFM/Math-Reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "apache-2.0",
@@ -2919,7 +2919,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -2965,8 +2965,8 @@
     },
     "ITLL/deep-reasoning-traces": {
       "first_seen_at": "2026-11-22T22:30:27Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3022,7 +3022,7 @@
         "text_modality_confirmed": false
       },
       "score": 15.0,
-      "seen_count": 11,
+      "seen_count": 12,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3057,8 +3057,8 @@
     },
     "Ilia2003Mah/open-math-reasoning-cot-clean-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -3096,7 +3096,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3225,8 +3225,8 @@
     },
     "LexyJawa/Code-Reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "apache-2.0",
@@ -3275,7 +3275,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3316,8 +3316,8 @@
     },
     "Lucien-shark/Linny-Code-Reasoning-Shrunken": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "unknown"
@@ -3357,7 +3357,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3382,8 +3382,8 @@
     },
     "Mahmoud-queens/swe-agent-subset-selection-vectors": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Trajectory embeddings for benchmark subset selection of software engineering agents",
@@ -3424,7 +3424,7 @@
         "text_modality_confirmed": false
       },
       "score": 17.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3464,8 +3464,8 @@
     },
     "MaksKroha/capgemini-deepseek-math-reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3511,7 +3511,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3541,8 +3541,8 @@
     },
     "MarshootLab/beam-verified-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3603,7 +3603,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3633,8 +3633,8 @@
     },
     "MatouK98/math_rlvr_filtered_audited": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3687,7 +3687,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3817,8 +3817,8 @@
     },
     "MrDomirr/Math-Reasoning-RU-EN-10K": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3871,7 +3871,7 @@
         "text_modality_confirmed": false
       },
       "score": 14.5,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -3911,8 +3911,8 @@
     },
     "MrDomirr/math-reasoning-ru-en": {
       "first_seen_at": "2026-11-29T23:11:08Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -3967,7 +3967,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 4,
+      "seen_count": 5,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4013,8 +4013,8 @@
     },
     "Neurips-2026-MLIntern-Repro/neurips26-explainer-reasoning-traces-2601.23163-outputs": {
       "first_seen_at": "2026-12-02T14:28:19Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -4044,7 +4044,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 2,
+      "seen_count": 3,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4159,8 +4159,8 @@
     },
     "OpenFormosa/barbet-long-context-sft": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4220,7 +4220,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4245,8 +4245,8 @@
     },
     "OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4291,7 +4291,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4379,8 +4379,8 @@
     },
     "PoSTMEDIA/rosetta-ko-code-synth-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4437,7 +4437,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4472,8 +4472,8 @@
     },
     "PoSTMEDIA/rosetta-ko-instruction-following-synth-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4531,7 +4531,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4561,8 +4561,8 @@
     },
     "PoSTMEDIA/rosetta-ko-instruction-following-synth-sft": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4622,7 +4622,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4652,8 +4652,8 @@
     },
     "PoSTMEDIA/rosetta-ko-instruction-following-synth-sft-think": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4711,7 +4711,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4741,8 +4741,8 @@
     },
     "PoSTMEDIA/rosetta-ko-math-synth-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4793,7 +4793,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4823,8 +4823,8 @@
     },
     "ProCreations/Beam-Reasoning-Traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -4845,7 +4845,7 @@
         "gated": false,
         "last_modified": "2026-11-02T01:29:15.000Z",
         "license": "cc-by-4.0",
-        "likes": 5,
+        "likes": 6,
         "private": false,
         "repo_id": "ProCreations/Beam-Reasoning-Traces",
         "sha": "318a5ceb102d10a2c55694f1d05faa65bca5f353",
@@ -4886,7 +4886,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -4926,8 +4926,8 @@
     },
     "Raftico/instructional-dialogues-multilingual": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0"
@@ -4978,7 +4978,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5013,8 +5013,8 @@
     },
     "SMH-DEV-AI/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5134,7 +5134,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5185,8 +5185,8 @@
     },
     "SPAISS6F1/spai-ss6-corpus-thai-instruction-sft-suraponn": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-11-29T23:11:08Z",
-      "last_seen_at": "2026-11-29T23:11:08Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5200,7 +5200,7 @@
           ]
         },
         "disabled": false,
-        "downloads": 23,
+        "downloads": 22,
         "gated": false,
         "last_modified": "2026-06-06T22:15:18.000Z",
         "license": "other",
@@ -5243,7 +5243,7 @@
         "text_modality_confirmed": false
       },
       "score": 6.5,
-      "seen_count": 21,
+      "seen_count": 22,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5273,8 +5273,8 @@
     },
     "SZLHOLDINGS/ancient-math-reasoning-sft-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5323,7 +5323,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5363,8 +5363,8 @@
     },
     "SalutefaceAAC/chain-of-thought-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5426,7 +5426,7 @@
         "text_modality_confirmed": false
       },
       "score": 15.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5456,8 +5456,8 @@
     },
     "ScalarPrime/math-reasoning-traces-100": {
       "first_seen_at": "2026-11-24T03:21:52Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5519,7 +5519,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 10,
+      "seen_count": 11,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5653,8 +5653,8 @@
     },
     "Snaseem2026/synthetic-multilingual-instructions": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5726,7 +5726,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5868,8 +5868,8 @@
     },
     "SoniciumQuantumLab/function-calling-crypto-wallet": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -5930,7 +5930,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -5970,8 +5970,8 @@
     },
     "SoniciumQuantumLab/function-calling-currency-exchange": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6032,7 +6032,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6072,8 +6072,8 @@
     },
     "SoniciumQuantumLab/function-calling-email-drafting": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6134,7 +6134,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6174,8 +6174,8 @@
     },
     "SoniciumQuantumLab/function-calling-event-ticketing": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6236,7 +6236,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6276,8 +6276,8 @@
     },
     "SoniciumQuantumLab/function-calling-fitness-tracker": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6338,7 +6338,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6378,8 +6378,8 @@
     },
     "SoniciumQuantumLab/function-calling-food-delivery": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6440,7 +6440,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6480,8 +6480,8 @@
     },
     "SoniciumQuantumLab/function-calling-grocery-delivery": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6542,7 +6542,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6582,8 +6582,8 @@
     },
     "SoniciumQuantumLab/function-calling-gym-membership": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6644,7 +6644,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6684,8 +6684,8 @@
     },
     "SoniciumQuantumLab/function-calling-house-cleaning": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6746,7 +6746,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6888,8 +6888,8 @@
     },
     "SoniciumQuantumLab/function-calling-job-application": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -6950,7 +6950,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -6990,8 +6990,8 @@
     },
     "SoniciumQuantumLab/function-calling-laundry-service": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7052,7 +7052,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7194,8 +7194,8 @@
     },
     "SoniciumQuantumLab/function-calling-task-management": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7256,7 +7256,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7398,8 +7398,8 @@
     },
     "SoniciumQuantumLab/function-calling-translation-service": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7460,7 +7460,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7500,8 +7500,8 @@
     },
     "SoniciumQuantumLab/function-calling-tutoring-session": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7562,7 +7562,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7602,8 +7602,8 @@
     },
     "SoniciumQuantumLab/function-calling-utility-bill": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7664,7 +7664,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7704,8 +7704,8 @@
     },
     "SoniciumQuantumLab/function-calling-video-queue": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7766,7 +7766,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7806,8 +7806,8 @@
     },
     "SoniciumQuantumLab/function-calling-vpn-service": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -7868,7 +7868,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -7974,8 +7974,8 @@
     },
     "ThanThoai9x/multilingual-instruction-emotion-voice": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -8013,7 +8013,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8154,8 +8154,8 @@
     },
     "ZhengLiu33/pii_instruction_dataset_multilingual": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -8192,7 +8192,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8217,8 +8217,8 @@
     },
     "abdurrehman456/combined-r1-code-reasoning-dataset": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -8248,7 +8248,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8289,8 +8289,8 @@
     },
     "ai4he/procedural-math-reasoning-robustness": {
       "first_seen_at": "2026-11-13T22:41:41Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -8345,7 +8345,7 @@
         "text_modality_confirmed": false
       },
       "score": 11.5,
-      "seen_count": 20,
+      "seen_count": 21,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8380,8 +8380,8 @@
     },
     "amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -8431,7 +8431,7 @@
         "text_modality_confirmed": false
       },
       "score": 16.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8471,8 +8471,8 @@
     },
     "amphora/math-intuition-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -8528,7 +8528,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8563,8 +8563,8 @@
     },
     "antontuzovAI/swe-agent-successful-raw-1000": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0"
@@ -8609,7 +8609,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8649,8 +8649,8 @@
     },
     "antontuzovAI/swe-agent-successful-trajectories": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0"
@@ -8695,7 +8695,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8827,8 +8827,8 @@
     },
     "aungkomyint/reasoning-traces-puzzles": {
       "first_seen_at": "2026-11-28T22:49:52Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -8894,7 +8894,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 5,
+      "seen_count": 6,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -8924,8 +8924,8 @@
     },
     "ayushjoshi2012/agent-tool-calling-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -8988,7 +8988,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9138,8 +9138,8 @@
     },
     "bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -9176,7 +9176,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9211,8 +9211,8 @@
     },
     "bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -9249,7 +9249,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9378,8 +9378,8 @@
     },
     "birgermoell/oellm-code-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -9442,7 +9442,7 @@
         "text_modality_confirmed": false
       },
       "score": 17.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9487,8 +9487,8 @@
     },
     "birgermoell/oellm-math-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -9594,7 +9594,7 @@
         "text_modality_confirmed": false
       },
       "score": 16.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9670,8 +9670,8 @@
     },
     "bunnycore/code-reasoning-distillation": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -9728,7 +9728,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9758,8 +9758,8 @@
     },
     "campobertin/financial-algorithmic-trading-function-calling": {
       "first_seen_at": "2026-11-24T03:21:52Z",
-      "last_counted_run": "2026-11-29T23:11:08Z",
-      "last_seen_at": "2026-11-29T23:11:08Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -9775,14 +9775,14 @@
           ]
         },
         "disabled": false,
-        "downloads": 50,
+        "downloads": 62,
         "gated": false,
-        "last_modified": "2026-11-24T18:22:47.000Z",
+        "last_modified": "2026-12-03T22:16:37.000Z",
         "license": "mit",
         "likes": 0,
         "private": false,
         "repo_id": "campobertin/financial-algorithmic-trading-function-calling",
-        "sha": "e5a4a8800e2c1d37e1463082c6b6e370954d38d0",
+        "sha": "7191ca13b89cec6774745f007ebfa345c7ae7342",
         "siblings_count": 0,
         "tags": [
           "algorithmic-trading",
@@ -9817,7 +9817,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.5,
-      "seen_count": 7,
+      "seen_count": 8,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -9945,8 +9945,8 @@
     },
     "clyu/math_rlvr_filtered": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -10002,7 +10002,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10063,8 +10063,8 @@
     },
     "cs-giung/math-rlvr-mini": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -10116,7 +10116,7 @@
         "text_modality_confirmed": false
       },
       "score": 15.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10161,8 +10161,8 @@
     },
     "cs-giung/math-rlvr-mini-llama3-3.2b": {
       "first_seen_at": "2026-11-13T22:41:41Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -10214,7 +10214,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 20,
+      "seen_count": 21,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10244,8 +10244,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v0": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10282,7 +10282,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10312,8 +10312,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10350,7 +10350,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10380,8 +10380,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10418,7 +10418,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10448,8 +10448,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v0": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10486,7 +10486,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10516,8 +10516,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10554,7 +10554,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10584,8 +10584,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10622,7 +10622,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10652,8 +10652,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v0": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10690,7 +10690,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10720,8 +10720,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10758,7 +10758,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10788,8 +10788,8 @@
     },
     "cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10826,7 +10826,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10856,8 +10856,8 @@
     },
     "cs-giung/math-rlvr-mini-smollm2-0.1b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10894,7 +10894,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10924,8 +10924,8 @@
     },
     "cs-giung/math-rlvr-mini-smollm2-0.4b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -10962,7 +10962,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -10992,8 +10992,8 @@
     },
     "cs-giung/math-rlvr-mini-smollm2-1.7b-v2": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -11030,7 +11030,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11060,8 +11060,8 @@
     },
     "cublya/Code-Reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "size_categories": [
@@ -11108,7 +11108,7 @@
         "text_modality_confirmed": false
       },
       "score": 8.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11138,8 +11138,8 @@
     },
     "damjanovskia/open-code-reasoning-selected": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -11176,7 +11176,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11201,8 +11201,8 @@
     },
     "dawidmajewski/Nemotron-SFT-Instruction-Following-Chat-v4-Polish": {
       "first_seen_at": "2026-12-01T07:46:15Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -11250,7 +11250,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 3,
+      "seen_count": 4,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11280,8 +11280,8 @@
     },
     "djroytburg/legible-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -11333,7 +11333,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11363,8 +11363,8 @@
     },
     "dkqkxx/chinese_instruction_sample": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -11394,7 +11394,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11424,8 +11424,8 @@
     },
     "dlface/code_instructions_120k_alpaca_chinese": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -11462,7 +11462,7 @@
         "text_modality_confirmed": false
       },
       "score": 6.0,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11761,10 +11761,81 @@
       "suggested_category": "tool",
       "url": "https://huggingface.co/datasets/elpillin/local-llm-function-calling-json-sample"
     },
+    "emgena/code_reasoning_mutable_default_arg_guard_teaser": {
+      "first_seen_at": "2026-12-04T23:56:58Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
+      "metadata": {
+        "card_data": {
+          "license": "cc-by-nc-4.0"
+        },
+        "disabled": false,
+        "downloads": 0,
+        "gated": false,
+        "last_modified": "2026-12-04T15:15:23.000Z",
+        "license": "cc-by-nc-4.0",
+        "likes": 0,
+        "private": false,
+        "repo_id": "emgena/code_reasoning_mutable_default_arg_guard_teaser",
+        "sha": "20602361aec1d510002613b8ac5875a35edde097",
+        "siblings_count": 0,
+        "tags": [
+          "ast-guard",
+          "claude-desktop",
+          "cursor",
+          "format:parquet",
+          "library:datasets",
+          "library:mlcroissant",
+          "library:pandas",
+          "library:polars",
+          "license:cc-by-nc-4.0",
+          "mcp",
+          "modality:text",
+          "region:us",
+          "security",
+          "size_categories:n<1K"
+        ],
+        "url": "https://huggingface.co/datasets/emgena/code_reasoning_mutable_default_arg_guard_teaser"
+      },
+      "queries": [
+        "code reasoning"
+      ],
+      "repo_id": "emgena/code_reasoning_mutable_default_arg_guard_teaser",
+      "review": {
+        "decontaminated": false,
+        "license_approved": false,
+        "revision_pinned": false,
+        "sample_inspected": false,
+        "text_modality_confirmed": false
+      },
+      "score": 7.0,
+      "seen_count": 1,
+      "status": "pending_review",
+      "suggested_categories": [
+        {
+          "category": "code",
+          "matched": [
+            {
+              "keyword": "code reasoning",
+              "location": "title",
+              "strength": "strong"
+            },
+            {
+              "keyword": "reasoning",
+              "location": "title",
+              "strength": "weak"
+            }
+          ],
+          "score": 7.0
+        }
+      ],
+      "suggested_category": "code",
+      "url": "https://huggingface.co/datasets/emgena/code_reasoning_mutable_default_arg_guard_teaser"
+    },
     "emgena/code_reasoning_off_by_one_loop_bound_guard_teaser": {
       "first_seen_at": "2026-11-28T22:49:52Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-nc-4.0"
@@ -11809,7 +11880,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 5,
+      "seen_count": 6,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11834,8 +11905,8 @@
     },
     "emgena/emgena_r1_prm_process_reward_verifier_mcp_teaser": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -11892,7 +11963,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -11922,8 +11993,8 @@
     },
     "emgena/prm_process_reward_step_anomaly_healer_teaser": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -11980,7 +12051,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12003,10 +12074,75 @@
       "suggested_category": "process_reward",
       "url": "https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser"
     },
+    "emilymcf/tts-human-preferences-featurized-audio": {
+      "first_seen_at": "2026-12-04T23:56:58Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
+      "metadata": {
+        "card_data": {},
+        "disabled": false,
+        "downloads": 0,
+        "gated": false,
+        "last_modified": "2026-12-04T23:47:54.000Z",
+        "license": null,
+        "likes": 0,
+        "private": false,
+        "repo_id": "emilymcf/tts-human-preferences-featurized-audio",
+        "sha": "f0f6b8c6cd9afaa55500568ee27f18db678a097d",
+        "siblings_count": 0,
+        "tags": [
+          "format:parquet",
+          "library:datasets",
+          "library:mlcroissant",
+          "library:pandas",
+          "library:polars",
+          "modality:tabular",
+          "modality:text",
+          "modality:timeseries",
+          "region:us",
+          "size_categories:1K<n<10K"
+        ],
+        "url": "https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio"
+      },
+      "queries": [
+        "human preference"
+      ],
+      "repo_id": "emilymcf/tts-human-preferences-featurized-audio",
+      "review": {
+        "decontaminated": false,
+        "license_approved": false,
+        "revision_pinned": false,
+        "sample_inspected": false,
+        "text_modality_confirmed": false
+      },
+      "score": 9.0,
+      "seen_count": 1,
+      "status": "pending_review",
+      "suggested_categories": [
+        {
+          "category": "preference",
+          "matched": [
+            {
+              "keyword": "human preference",
+              "location": "title",
+              "strength": "strong"
+            },
+            {
+              "keyword": "preference",
+              "location": "title",
+              "strength": "medium"
+            }
+          ],
+          "score": 9.0
+        }
+      ],
+      "suggested_category": "preference",
+      "url": "https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio"
+    },
     "emilymcf/tts-human-preferences-joined": {
       "first_seen_at": "2026-11-29T23:11:08Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -12044,7 +12180,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 4,
+      "seen_count": 5,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12069,8 +12205,8 @@
     },
     "emilymcf/tts-human-preferences-joined-with-audios": {
       "first_seen_at": "2026-11-28T22:49:52Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -12100,7 +12236,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 5,
+      "seen_count": 6,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12125,8 +12261,8 @@
     },
     "ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -12178,7 +12314,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12213,8 +12349,8 @@
     },
     "fieldsmodelorg/FM-Pochi-32B-Reasoning-Traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -12251,7 +12387,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12276,8 +12412,8 @@
     },
     "golden-eaglet/gsm8k-math-reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "annotations_creators": [
@@ -12348,7 +12484,7 @@
         "text_modality_confirmed": false
       },
       "score": 14.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12388,8 +12524,8 @@
     },
     "goodgentleman918/ai-data-quality-llm-evaluation-benchmark": {
       "first_seen_at": "2026-11-10T22:24:51Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -12442,7 +12578,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.0,
-      "seen_count": 23,
+      "seen_count": 24,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12580,8 +12716,8 @@
     },
     "hamishivi/code_rlvr_mixture_dpo": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -12619,7 +12755,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12649,8 +12785,8 @@
     },
     "hamishivi/code_rlvr_mixture_sft": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -12688,7 +12824,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -12860,8 +12996,8 @@
     },
     "harry1332/swe-agent-cpu-dynamorio-validated-private": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Validated DynamoRIO CPU traces of one mini-SWE-agent task"
@@ -12896,7 +13032,7 @@
         "text_modality_confirmed": false
       },
       "score": 8.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13088,8 +13224,8 @@
     },
     "heyalexchoi/qwen3-math-rlvr-results": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -13119,7 +13255,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13149,8 +13285,8 @@
     },
     "hij/math_reasoning_robustness": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -13180,7 +13316,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13210,8 +13346,8 @@
     },
     "hikewa/dialectic-reasoning-traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -13262,7 +13398,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13359,8 +13495,8 @@
     },
     "irsotarriva/deepseek-v4.1-flash-top20-swe-agent": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -13426,7 +13562,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13456,8 +13592,8 @@
     },
     "jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only",
@@ -13504,7 +13640,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13534,8 +13670,8 @@
     },
     "jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only",
@@ -13574,7 +13710,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13808,8 +13944,8 @@
     },
     "jean1/45k_python_code_chinese_instruction": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -13846,7 +13982,7 @@
         "text_modality_confirmed": false
       },
       "score": 11.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -13881,8 +14017,8 @@
     },
     "junkim100/multilingual_instruction_tuning_lima_bactrian": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -13919,7 +14055,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14041,8 +14177,8 @@
     },
     "karanverma19/multilingual-indian-instruction-dataset": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "apache-2.0",
@@ -14083,7 +14219,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14344,8 +14480,8 @@
     },
     "kirankunapuli/verified-reasoning-traces": {
       "first_seen_at": "2026-12-02T14:28:19Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -14397,7 +14533,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 2,
+      "seen_count": 3,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14422,8 +14558,8 @@
     },
     "knowledge-education-research-datasets/University-Entrance-Exam-Multi-Concept-Math-QA-and-Reasoning-Dataset": {
       "first_seen_at": "2026-11-28T00:34:22Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -14477,7 +14613,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 6,
+      "seen_count": 7,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14543,8 +14679,8 @@
     },
     "kumar2235/kannada-sft-instruction-pool": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -14602,7 +14738,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14642,8 +14778,8 @@
     },
     "kuyesu22/multilingual_instruction_tuning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -14680,7 +14816,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -14778,8 +14914,8 @@
     },
     "lucsaint/Deepseek-V4-Reasoning-Code-2500": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -14840,7 +14976,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15113,8 +15249,8 @@
     },
     "nphearum/Code-Reasoning-4k": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -15179,7 +15315,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15214,8 +15350,8 @@
     },
     "nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "cc-by-4.0"
@@ -15260,7 +15396,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15402,8 +15538,8 @@
     },
     "nvidia/Nemotron-SFT-Instruction-Following-Chat-v4": {
       "first_seen_at": "2026-11-27T01:02:03Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -15455,7 +15591,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.5,
-      "seen_count": 7,
+      "seen_count": 8,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15599,8 +15735,8 @@
     },
     "open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-sft-serveparity": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -15639,7 +15775,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15772,8 +15908,8 @@
     },
     "openeurollm/oellm-code-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -15836,7 +15972,7 @@
         "text_modality_confirmed": false
       },
       "score": 17.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -15881,8 +16017,8 @@
     },
     "openeurollm/oellm-math-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -15988,7 +16124,7 @@
         "text_modality_confirmed": false
       },
       "score": 16.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16064,8 +16200,8 @@
     },
     "placeholderlabs/pretrain-reasoning-traces-mix": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Locus-1 Pretrain: Agent reasoning traces (regular)"
@@ -16105,7 +16241,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16130,8 +16266,8 @@
     },
     "placeholderlabs/pretrain-reasoning-traces-mix-long-context": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "pretty_name": "Locus-1 Pretrain: Agent reasoning traces (long-context)"
@@ -16171,7 +16307,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16196,8 +16332,8 @@
     },
     "roisincrtai/llm-instruction-following-sft-tulu-3-mixture": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -16234,7 +16370,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16264,8 +16400,8 @@
     },
     "roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -16302,7 +16438,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16327,8 +16463,8 @@
     },
     "rootacess/Code-RLVR-dataset": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -16366,7 +16502,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16396,8 +16532,8 @@
     },
     "sag-uniroma2/FrameLLaMA-Multilingual-Instructions": {
       "first_seen_at": "2026-11-26T01:00:39Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -16457,7 +16593,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 8,
+      "seen_count": 9,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16558,8 +16694,8 @@
     },
     "saurabh5/code_rlvr_mixture_dpo": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -16597,7 +16733,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16627,8 +16763,8 @@
     },
     "saurabh5/klear-code-rlvr": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -16670,7 +16806,7 @@
         "text_modality_confirmed": false
       },
       "score": 12.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16783,8 +16919,8 @@
     },
     "shangshang/math-reasoning-zh": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "mit"
@@ -16829,7 +16965,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16880,8 +17016,8 @@
     },
     "skarnati20/nebius-swe-agent-small-qwen7b-activations": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -16919,7 +17055,7 @@
         "text_modality_confirmed": false
       },
       "score": 7.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -16944,8 +17080,8 @@
     },
     "smshahbaj/verifiable-code-reasoning": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -17005,7 +17141,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17327,8 +17463,8 @@
     },
     "stindardlogic/instruction-following-hard-sft-100k": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -17388,7 +17524,7 @@
         "text_modality_confirmed": false
       },
       "score": 14.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17454,8 +17590,8 @@
     },
     "stindardlogic/math-reasoning-sft-100k": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -17522,7 +17658,7 @@
         "text_modality_confirmed": false
       },
       "score": 14.0,
-      "seen_count": 16,
+      "seen_count": 17,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17567,8 +17703,8 @@
     },
     "stindardlogic/openai-function-calling-5k": {
       "first_seen_at": "2026-12-02T14:28:19Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -17628,7 +17764,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.5,
-      "seen_count": 2,
+      "seen_count": 3,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17735,8 +17871,8 @@
     },
     "thenukegun10x/LFM2.5-24B-A2B-BF16-Reasoning-Traces": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -17801,7 +17937,7 @@
         "text_modality_confirmed": false
       },
       "score": 9.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17852,8 +17988,8 @@
     },
     "treasure4l/multilingual_instruction_tuning": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -17890,7 +18026,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17920,8 +18056,8 @@
     },
     "treasure4l/multilingual_instruction_tuning_plus": {
       "first_seen_at": "2026-11-09T04:15:35Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {},
         "disabled": false,
@@ -17958,7 +18094,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 27,
+      "seen_count": 28,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -17988,8 +18124,8 @@
     },
     "vishalxyzabc7527/gemma4-swe-agent-sft-harness": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "license": "other",
@@ -18040,7 +18176,7 @@
         "text_modality_confirmed": false
       },
       "score": 13.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -18163,8 +18299,8 @@
     },
     "wflying/code-rlvr-15k": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -18222,7 +18358,7 @@
         "text_modality_confirmed": false
       },
       "score": 14.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -18412,8 +18548,8 @@
     },
     "williamTLmiller/swe-bench-coding-agent-tasks": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "annotations_creators": [
@@ -18498,7 +18634,7 @@
         "text_modality_confirmed": false
       },
       "score": 6.5,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -18533,8 +18669,8 @@
     },
     "zaydsyed/TactLM-Math-Reasoning-Data": {
       "first_seen_at": "2026-11-10T00:43:48Z",
-      "last_counted_run": "2026-12-03T18:53:07Z",
-      "last_seen_at": "2026-12-03T18:53:07Z",
+      "last_counted_run": "2026-12-04T23:56:58Z",
+      "last_seen_at": "2026-12-04T23:56:58Z",
       "metadata": {
         "card_data": {
           "language": [
@@ -18593,7 +18729,7 @@
         "text_modality_confirmed": false
       },
       "score": 10.0,
-      "seen_count": 24,
+      "seen_count": 25,
       "status": "pending_review",
       "suggested_categories": [
         {
@@ -18622,44 +18758,15 @@
       "url": "https://huggingface.co/datasets/zaydsyed/TactLM-Math-Reasoning-Data"
     }
   },
-  "generated_at": "2026-12-03T18:53:07Z",
+  "generated_at": "2026-12-04T23:56:58Z",
   "last_run": {
     "assets": 175,
     "changes": [
       {
         "changes": {
-          "downloads": {
-            "new": 46646,
-            "old": 45999
-          }
-        },
-        "dataset_ids": [
-          "mathvista_testmini"
-        ],
-        "repo_id": "AI4Math/MathVista"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1171,
-            "old": 1139
-          }
-        },
-        "dataset_ids": [
-          "falsereject_train",
-          "falsereject_test"
-        ],
-        "repo_id": "AmazonScience/FalseReject"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 51070,
-            "old": 51089
-          },
           "likes": {
-            "new": 2036,
-            "old": 2008
+            "new": 2037,
+            "old": 2036
           }
         },
         "dataset_ids": [
@@ -18669,133 +18776,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 610,
-            "old": 596
-          }
-        },
-        "dataset_ids": [
-          "coig_pc_lite"
-        ],
-        "repo_id": "BAAI/COIG-PC-Lite"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 13506,
-            "old": 15281
-          }
-        },
-        "dataset_ids": [
-          "infinity_instruct"
-        ],
-        "repo_id": "BAAI/Infinity-Instruct"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 31172,
-            "old": 30317
-          }
-        },
-        "dataset_ids": [
-          "taco"
-        ],
-        "repo_id": "BAAI/TACO"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 61205,
-            "old": 58056
-          }
-        },
-        "dataset_ids": [
-          "dapo_math_17k"
-        ],
-        "repo_id": "BytedTsinghua-SIA/DAPO-Math-17k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 662,
-            "old": 656
-          }
-        },
-        "dataset_ids": [
-          "enigmata_data"
-        ],
-        "repo_id": "BytedTsinghua-SIA/Enigmata-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 989,
-            "old": 976
-          }
-        },
-        "dataset_ids": [
-          "enigmata_eval"
-        ],
-        "repo_id": "BytedTsinghua-SIA/Enigmata-Eval"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 13966,
-            "old": 14461
-          }
-        },
-        "dataset_ids": [
-          "aya_collection"
-        ],
-        "repo_id": "CohereLabs/aya_collection"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 28718,
-            "old": 28206
-          }
-        },
-        "dataset_ids": [
-          "aya_dataset"
-        ],
-        "repo_id": "CohereLabs/aya_dataset"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2768,
-            "old": 2747
-          }
-        },
-        "dataset_ids": [
-          "chinese_r1_distill_110k"
-        ],
-        "repo_id": "Congliu/Chinese-DeepSeek-R1-Distill-data-110k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2853,
-            "old": 3077
-          }
-        },
-        "dataset_ids": [
-          "r1_onevision"
-        ],
-        "repo_id": "Fancy-MLLM/R1-Onevision"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 241899,
-            "old": 242895
-          },
           "likes": {
-            "new": 350,
-            "old": 349
+            "new": 351,
+            "old": 350
           }
         },
         "dataset_ids": [
@@ -18805,53 +18788,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 17424,
-            "old": 17853
-          }
-        },
-        "dataset_ids": [
-          "mt_bench"
-        ],
-        "repo_id": "HuggingFaceH4/mt_bench_prompts"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 43929,
-            "old": 44601
-          }
-        },
-        "dataset_ids": [
-          "no_robots"
-        ],
-        "repo_id": "HuggingFaceH4/no_robots"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 122418,
-            "old": 124297
-          },
           "likes": {
-            "new": 530,
-            "old": 529
-          }
-        },
-        "dataset_ids": [
-          "finevision"
-        ],
-        "repo_id": "HuggingFaceM4/FineVision"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 122020,
-            "old": 120539
-          },
-          "likes": {
-            "new": 646,
-            "old": 643
+            "new": 695,
+            "old": 646
           }
         },
         "dataset_ids": [
@@ -18861,61 +18800,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 22265,
-            "old": 21919
-          }
-        },
-        "dataset_ids": [
-          "omni_math"
-        ],
-        "repo_id": "KbsdJames/Omni-MATH"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1018,
-            "old": 985
-          }
-        },
-        "dataset_ids": [
-          "vl_rewardbench"
-        ],
-        "repo_id": "MMInstruction/VL-RewardBench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 4818,
-            "old": 4720
-          }
-        },
-        "dataset_ids": [
-          "vlfeedback"
-        ],
-        "repo_id": "MMInstruction/VLFeedback"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 87173,
-            "old": 87847
-          },
           "likes": {
-            "new": 344,
-            "old": 343
-          }
-        },
-        "dataset_ids": [
-          "mmmu_validation"
-        ],
-        "repo_id": "MMMU/MMMU"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 39809,
-            "old": 39800
+            "new": 106,
+            "old": 105
           }
         },
         "dataset_ids": [
@@ -18925,93 +18812,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 17462,
-            "old": 17040
-          }
-        },
-        "dataset_ids": [
-          "mathvision_test"
-        ],
-        "repo_id": "MathLLMs/MathVision"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 3213,
-            "old": 3102
-          }
-        },
-        "dataset_ids": [
-          "weblinx"
-        ],
-        "repo_id": "McGill-NLP/WebLINX"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 3785,
-            "old": 3703
-          }
-        },
-        "dataset_ids": [
-          "toolmind"
-        ],
-        "repo_id": "Nanbeige/ToolMind"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 10685,
-            "old": 10392
-          }
-        },
-        "dataset_ids": [
-          "os_atlas_action_sft"
-        ],
-        "repo_id": "OS-Copilot/OS-Atlas-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 5633,
-            "old": 5492
-          }
-        },
-        "dataset_ids": [
-          "screenspot_v2"
-        ],
-        "repo_id": "OS-Copilot/ScreenSpot-v2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 15793,
-            "old": 15833
-          }
-        },
-        "dataset_ids": [
-          "videochat_flash_training"
-        ],
-        "repo_id": "OpenGVLab/VideoChat-Flash-Training-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 7609,
-            "old": 7401
-          }
-        },
-        "dataset_ids": [
-          "processbench"
-        ],
-        "repo_id": "Qwen/ProcessBench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 19557,
-            "old": 19069
+          "likes": {
+            "new": 763,
+            "old": 718
           }
         },
         "dataset_ids": [
@@ -19021,61 +18824,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 470,
-            "old": 492
-          }
-        },
-        "dataset_ids": [
-          "m2lingual"
-        ],
-        "repo_id": "ServiceNow-AI/M2Lingual"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 6113,
-            "old": 6079
-          }
-        },
-        "dataset_ids": [
-          "skywork_or1_rl"
-        ],
-        "repo_id": "Skywork/Skywork-OR1-RL-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2311,
-            "old": 2258
-          }
-        },
-        "dataset_ids": [
-          "skywork_reward_preference_80k"
-        ],
-        "repo_id": "Skywork/Skywork-Reward-Preference-80K-v0.2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 16229,
-            "old": 15473
-          }
-        },
-        "dataset_ids": [
-          "big_math_rl_verified"
-        ],
-        "repo_id": "SynthLabsAI/Big-Math-RL-Verified"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 341585,
-            "old": 341519
-          },
           "likes": {
-            "new": 577,
-            "old": 576
+            "new": 578,
+            "old": 577
           }
         },
         "dataset_ids": [
@@ -19085,283 +18836,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 1131,
-            "old": 1178
-          }
-        },
-        "dataset_ids": [
-          "mantis_eval"
-        ],
-        "repo_id": "TIGER-Lab/Mantis-Eval"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 9355,
-            "old": 8984
-          }
-        },
-        "dataset_ids": [
-          "mantis_instruct"
-        ],
-        "repo_id": "TIGER-Lab/Mantis-Instruct"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 269,
-            "old": 261
-          }
-        },
-        "dataset_ids": [
-          "povid"
-        ],
-        "repo_id": "YiyangAiLab/POVID_preference_data_for_VLLMs"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 82490,
-            "old": 81518
-          }
-        },
-        "dataset_ids": [
-          "deepscaler_preview"
-        ],
-        "repo_id": "agentica-org/DeepScaleR-Preview-Dataset"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 17214,
-            "old": 17700
-          }
-        },
-        "dataset_ids": [
-          "agentharm"
-        ],
-        "repo_id": "ai-safety-institute/AgentHarm"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 884,
-            "old": 834
-          }
-        },
-        "dataset_ids": [
-          "longform",
-          "longform_test"
-        ],
-        "repo_id": "akoksal/LongForm"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 11619,
-            "old": 11041
-          },
           "likes": {
-            "new": 68,
-            "old": 67
-          }
-        },
-        "dataset_ids": [
-          "dolci_instruct_sft"
-        ],
-        "repo_id": "allenai/Dolci-Instruct-SFT"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1269,
-            "old": 1156
-          }
-        },
-        "dataset_ids": [
-          "molmo2_videopoint"
-        ],
-        "repo_id": "allenai/Molmo2-VideoPoint"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 398,
-            "old": 406
-          }
-        },
-        "dataset_ids": [
-          "molmo2_videotrack"
-        ],
-        "repo_id": "allenai/Molmo2-VideoTrack"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 4917,
-            "old": 4816
-          }
-        },
-        "dataset_ids": [
-          "tulu3_preference_mixture"
-        ],
-        "repo_id": "allenai/llama-3.1-tulu-3-8b-preference-mixture"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1454,
-            "old": 1440
-          }
-        },
-        "dataset_ids": [
-          "pixmo_ask_model_anything"
-        ],
-        "repo_id": "allenai/pixmo-ask-model-anything"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 503,
-            "old": 474
-          }
-        },
-        "dataset_ids": [
-          "pixmo_cap_qa"
-        ],
-        "repo_id": "allenai/pixmo-cap-qa"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 5206,
-            "old": 5161
-          }
-        },
-        "dataset_ids": [
-          "pixmo_count_train",
-          "pixmo_count_test"
-        ],
-        "repo_id": "allenai/pixmo-count"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 7137,
-            "old": 6977
-          }
-        },
-        "dataset_ids": [
-          "pixmo_docs"
-        ],
-        "repo_id": "allenai/pixmo-docs"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 265,
-            "old": 263
-          }
-        },
-        "dataset_ids": [
-          "pixmo_point_explanations"
-        ],
-        "repo_id": "allenai/pixmo-point-explanations"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2552,
-            "old": 2564
-          }
-        },
-        "dataset_ids": [
-          "pixmo_points"
-        ],
-        "repo_id": "allenai/pixmo-points"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 50594,
-            "old": 46199
-          }
-        },
-        "dataset_ids": [
-          "rewardbench"
-        ],
-        "repo_id": "allenai/reward-bench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 16367,
-            "old": 15273
-          }
-        },
-        "dataset_ids": [
-          "rewardbench2"
-        ],
-        "repo_id": "allenai/reward-bench-2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 39520,
-            "old": 39160
-          }
-        },
-        "dataset_ids": [
-          "tulu3_sft_mixture"
-        ],
-        "repo_id": "allenai/tulu-3-sft-mixture"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 18004,
-            "old": 17792
-          }
-        },
-        "dataset_ids": [
-          "tulu3_persona_if"
-        ],
-        "repo_id": "allenai/tulu-3-sft-personas-instruction-following"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 7485,
-            "old": 7581
-          }
-        },
-        "dataset_ids": [
-          "ifeval_like_filtered"
-        ],
-        "repo_id": "argilla/ifeval-like-data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2300,
-            "old": 2333
-          },
-          "likes": {
-            "new": 301,
-            "old": 300
-          }
-        },
-        "dataset_ids": [
-          "nectar"
-        ],
-        "repo_id": "berkeley-nest/Nectar"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 78041,
-            "old": 77047
+            "new": 1051,
+            "old": 1022
           }
         },
         "dataset_ids": [
@@ -19371,9 +18848,9 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 89064,
-            "old": 87102
+          "likes": {
+            "new": 240,
+            "old": 239
           }
         },
         "dataset_ids": [
@@ -19383,524 +18860,33 @@
       },
       {
         "changes": {
-          "downloads": {
-            "new": 12288,
-            "old": 12243
+          "likes": {
+            "new": 583,
+            "old": 582
           }
         },
         "dataset_ids": [
           "natural_reasoning"
         ],
         "repo_id": "facebook/natural_reasoning"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 18703,
-            "old": 18398
-          }
-        },
-        "dataset_ids": [
-          "glaive_function_calling_v2"
-        ],
-        "repo_id": "glaiveai/glaive-function-calling-v2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 4145,
-            "old": 4310
-          }
-        },
-        "dataset_ids": [
-          "voice_assistant_400k"
-        ],
-        "repo_id": "gpt-omni/VoiceAssistant-400K"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 13483,
-            "old": 12578
-          }
-        },
-        "dataset_ids": [
-          "gui_odyssey_train",
-          "gui_odyssey_test"
-        ],
-        "repo_id": "hflqf88888/GUIOdyssey"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 7224,
-            "old": 7235
-          }
-        },
-        "dataset_ids": [
-          "voicebench"
-        ],
-        "repo_id": "hlt-lab/voicebench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 16128,
-            "old": 16077
-          }
-        },
-        "dataset_ids": [
-          "llava_instruct_150k"
-        ],
-        "repo_id": "liuhaotian/LLaVA-Instruct-150K"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 38381,
-            "old": 32916
-          }
-        },
-        "dataset_ids": [
-          "arena_human_preference_140k"
-        ],
-        "repo_id": "lmarena-ai/arena-human-preference-140k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 18067,
-            "old": 17701
-          }
-        },
-        "dataset_ids": [
-          "chartqa_test"
-        ],
-        "repo_id": "lmms-lab/ChartQA"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 60856,
-            "old": 60774
-          }
-        },
-        "dataset_ids": [
-          "docvqa_validation"
-        ],
-        "repo_id": "lmms-lab/DocVQA"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 93318,
-            "old": 91832
-          },
-          "likes": {
-            "new": 209,
-            "old": 208
-          }
-        },
-        "dataset_ids": [
-          "llava_video_178k"
-        ],
-        "repo_id": "lmms-lab/LLaVA-Video-178K"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 88484,
-            "old": 88405
-          }
-        },
-        "dataset_ids": [
-          "video_mme"
-        ],
-        "repo_id": "lmms-lab/Video-MME"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 37663,
-            "old": 37786
-          }
-        },
-        "dataset_ids": [
-          "longvideobench"
-        ],
-        "repo_id": "longvideobench/LongVideoBench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 68764,
-            "old": 68938
-          }
-        },
-        "dataset_ids": [
-          "bbh"
-        ],
-        "repo_id": "lukaemon/bbh"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 33191,
-            "old": 32097
-          }
-        },
-        "dataset_ids": [
-          "codefeedback_filtered"
-        ],
-        "repo_id": "m-a-p/CodeFeedback-Filtered-Instruction"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 45700,
-            "old": 45482
-          }
-        },
-        "dataset_ids": [
-          "llava_onevision15_instruct_22m"
-        ],
-        "repo_id": "mvp-lab/LLaVA-OneVision-1.5-Instruct-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 15564,
-            "old": 17189
-          }
-        },
-        "dataset_ids": [
-          "aegis_content_safety_2"
-        ],
-        "repo_id": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 29681,
-            "old": 27762
-          }
-        },
-        "dataset_ids": [
-          "helpsteer2"
-        ],
-        "repo_id": "nvidia/HelpSteer2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 14756,
-            "old": 14206
-          }
-        },
-        "dataset_ids": [
-          "helpsteer3_preference"
-        ],
-        "repo_id": "nvidia/HelpSteer3"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 552,
-            "old": 536
-          }
-        },
-        "dataset_ids": [
-          "nemotron_cascade_2_rl"
-        ],
-        "repo_id": "nvidia/Nemotron-Cascade-2-RL-data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 23196,
-            "old": 24711
-          },
-          "likes": {
-            "new": 81,
-            "old": 79
-          }
-        },
-        "dataset_ids": [
-          "nemotron_cascade_2_sft"
-        ],
-        "repo_id": "nvidia/Nemotron-Cascade-2-SFT-Data"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 71318,
-            "old": 69933
-          }
-        },
-        "dataset_ids": [
-          "opencodeinstruct"
-        ],
-        "repo_id": "nvidia/OpenCodeInstruct"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 45599,
-            "old": 44321
-          }
-        },
-        "dataset_ids": [
-          "opencode_reasoning"
-        ],
-        "repo_id": "nvidia/OpenCodeReasoning"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 136026,
-            "old": 134415
-          }
-        },
-        "dataset_ids": [
-          "openmathinstruct2"
-        ],
-        "repo_id": "nvidia/OpenMathInstruct-2"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 130548,
-            "old": 128996
-          }
-        },
-        "dataset_ids": [
-          "openmath_reasoning"
-        ],
-        "repo_id": "nvidia/OpenMathReasoning"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 40163,
-            "old": 39410
-          }
-        },
-        "dataset_ids": [
-          "mixture_of_thoughts"
-        ],
-        "repo_id": "open-r1/Mixture-of-Thoughts"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1545579,
-            "old": 1507531
-          },
-          "likes": {
-            "new": 1602,
-            "old": 1571
-          }
-        },
-        "dataset_ids": [
-          "gsm8k_test"
-        ],
-        "repo_id": "openai/gsm8k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2823,
-            "old": 3006
-          }
-        },
-        "dataset_ids": [
-          "summarize_from_feedback"
-        ],
-        "repo_id": "openai/summarize_from_feedback"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1024,
-            "old": 1045
-          }
-        },
-        "dataset_ids": [
-          "webgpt_comparisons"
-        ],
-        "repo_id": "openai/webgpt_comparisons"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 2361,
-            "old": 2439
-          }
-        },
-        "dataset_ids": [
-          "rlaif_v"
-        ],
-        "repo_id": "openbmb/RLAIF-V-Dataset"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 10148,
-            "old": 10401
-          }
-        },
-        "dataset_ids": [
-          "ultrafeedback"
-        ],
-        "repo_id": "openbmb/UltraFeedback"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 330,
-            "old": 326
-          }
-        },
-        "dataset_ids": [
-          "mmbench_cn"
-        ],
-        "repo_id": "opencompass/MMBench"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 190476,
-            "old": 189675
-          }
-        },
-        "dataset_ids": [
-          "swebench_verified"
-        ],
-        "repo_id": "princeton-nlp/SWE-bench_Verified"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 12185,
-            "old": 13851
-          }
-        },
-        "dataset_ids": [
-          "air_bench"
-        ],
-        "repo_id": "qyang1021/AIR-Bench-Dataset"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 3763,
-            "old": 3608
-          }
-        },
-        "dataset_ids": [
-          "sorry_bench_202503"
-        ],
-        "repo_id": "sorry-bench/sorry-bench-202503"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 10326,
-            "old": 10771
-          }
-        },
-        "dataset_ids": [
-          "shp"
-        ],
-        "repo_id": "stanfordnlp/SHP"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 21470,
-            "old": 20904
-          },
-          "likes": {
-            "new": 875,
-            "old": 874
-          }
-        },
-        "dataset_ids": [
-          "openhermes_2_5"
-        ],
-        "repo_id": "teknium/OpenHermes-2.5"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1926,
-            "old": 1944
-          }
-        },
-        "dataset_ids": [
-          "vlguard_train"
-        ],
-        "repo_id": "ys-zong/VLGuard"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 231,
-            "old": 229
-          }
-        },
-        "dataset_ids": [
-          "safe_vid_350k",
-          "safevidbench"
-        ],
-        "repo_id": "yxwang/SafeVid-350K"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 5609,
-            "old": 5538
-          },
-          "likes": {
-            "new": 104,
-            "old": 102
-          }
-        },
-        "dataset_ids": [
-          "longalign_10k"
-        ],
-        "repo_id": "zai-org/LongAlign-10k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 1501,
-            "old": 1515
-          }
-        },
-        "dataset_ids": [
-          "longcite_45k"
-        ],
-        "repo_id": "zai-org/LongCite-45k"
-      },
-      {
-        "changes": {
-          "downloads": {
-            "new": 327,
-            "old": 317
-          }
-        },
-        "dataset_ids": [
-          "llava_human_preference_10k"
-        ],
-        "repo_id": "zhiqings/LLaVA-Human-Preference-10K"
       }
     ],
     "errors": [],
-    "generated_at": "2026-12-03T18:53:07Z",
+    "generated_at": "2026-12-04T23:56:58Z",
     "mode": "metadata+discovery",
-    "new_candidates": [],
-    "pending_candidates": 211,
+    "new_candidates": [
+      {
+        "repo_id": "emgena/code_reasoning_mutable_default_arg_guard_teaser",
+        "score": 7.0,
+        "suggested_category": "code"
+      },
+      {
+        "repo_id": "emilymcf/tts-human-preferences-featurized-audio",
+        "score": 9.0,
+        "suggested_category": "preference"
+      }
+    ],
+    "pending_candidates": 213,
     "queries_run": 35,
     "refreshed_ok": 101,
     "tracked_total": 101
@@ -22657,8 +21643,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "AI4Math/MathVista",
       "status": "ok"
     },
@@ -23910,8 +22896,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "AmazonScience/FalseReject",
       "status": "ok"
     },
@@ -23925,7 +22911,7 @@
         "gated": false,
         "last_modified": "2023-05-26T18:47:34.000Z",
         "license": "mit",
-        "likes": 2036,
+        "likes": 2037,
         "private": false,
         "repo_id": "Anthropic/hh-rlhf",
         "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
@@ -24926,10 +23912,48 @@
             ],
             "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 2037,
+              "old": 2036
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "license": "mit"
+            },
+            "disabled": false,
+            "downloads": 51070,
+            "gated": false,
+            "last_modified": "2023-05-26T18:47:34.000Z",
+            "license": "mit",
+            "likes": 2036,
+            "private": false,
+            "repo_id": "Anthropic/hh-rlhf",
+            "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+            "siblings_count": 11,
+            "tags": [
+              "arxiv:2204.05862",
+              "format:json",
+              "human-feedback",
+              "library:dask",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:polars",
+              "license:mit",
+              "modality:text",
+              "region:us",
+              "size_categories:100K<n<1M"
+            ],
+            "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Anthropic/hh-rlhf",
       "status": "ok"
     },
@@ -25797,8 +24821,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BAAI/COIG-PC-Lite",
       "status": "ok"
     },
@@ -27157,8 +26181,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BAAI/Infinity-Instruct",
       "status": "ok"
     },
@@ -28461,8 +27485,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BAAI/TACO",
       "status": "ok"
     },
@@ -29645,8 +28669,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BytedTsinghua-SIA/DAPO-Math-17k",
       "status": "ok"
     },
@@ -30345,8 +29369,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BytedTsinghua-SIA/Enigmata-Data",
       "status": "ok"
     },
@@ -31141,8 +30165,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "BytedTsinghua-SIA/Enigmata-Eval",
       "status": "ok"
     },
@@ -37925,8 +36949,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "CohereLabs/aya_collection",
       "status": "ok"
     },
@@ -42841,8 +41865,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "CohereLabs/aya_dataset",
       "status": "ok"
     },
@@ -44073,8 +43097,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Congliu/Chinese-DeepSeek-R1-Distill-data-110k",
       "status": "ok"
     },
@@ -45133,8 +44157,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Fancy-MLLM/R1-Onevision",
       "status": "ok"
     },
@@ -45154,7 +44178,7 @@
         "gated": false,
         "last_modified": "2025-12-15T11:01:40.000Z",
         "license": null,
-        "likes": 350,
+        "likes": 351,
         "private": false,
         "repo_id": "HuggingFaceH4/MATH-500",
         "sha": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
@@ -46183,10 +45207,53 @@
             ],
             "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 351,
+              "old": 350
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "pretty_name": "MATH-500",
+              "task_categories": [
+                "text-generation"
+              ]
+            },
+            "disabled": false,
+            "downloads": 241899,
+            "gated": false,
+            "last_modified": "2025-12-15T11:01:40.000Z",
+            "license": null,
+            "likes": 350,
+            "private": false,
+            "repo_id": "HuggingFaceH4/MATH-500",
+            "sha": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+            "siblings_count": 4,
+            "tags": [
+              "format:json",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "modality:text",
+              "region:us",
+              "size_categories:n<1K",
+              "task_categories:text-generation"
+            ],
+            "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "HuggingFaceH4/MATH-500",
       "status": "ok"
     },
@@ -47413,8 +46480,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "HuggingFaceH4/mt_bench_prompts",
       "status": "ok"
     },
@@ -48529,8 +47596,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "HuggingFaceH4/no_robots",
       "status": "ok"
     },
@@ -49485,8 +48552,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "HuggingFaceM4/FineVision",
       "status": "ok"
     },
@@ -49511,7 +48578,7 @@
         "gated": "auto",
         "last_modified": "2026-09-21T22:29:06.000Z",
         "license": "cc-by-4.0",
-        "likes": 646,
+        "likes": 695,
         "private": false,
         "repo_id": "Idavidrein/gpqa",
         "sha": "83022cefff930aea54f654c0b282e74b9eeda5c6",
@@ -50984,10 +50051,67 @@
             ],
             "url": "https://huggingface.co/datasets/Idavidrein/gpqa"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 695,
+              "old": 646
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "cc-by-4.0",
+              "pretty_name": "GPQA",
+              "size_categories": [
+                "n<1K"
+              ],
+              "task_categories": [
+                "question-answering",
+                "text-generation"
+              ]
+            },
+            "disabled": false,
+            "downloads": 122020,
+            "gated": "auto",
+            "last_modified": "2026-09-21T22:29:06.000Z",
+            "license": "cc-by-4.0",
+            "likes": 646,
+            "private": false,
+            "repo_id": "Idavidrein/gpqa",
+            "sha": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+            "siblings_count": 8,
+            "tags": [
+              "arxiv:2311.12022",
+              "benchmark:eval-yaml",
+              "benchmark:official",
+              "format:csv",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "license:cc-by-4.0",
+              "modality:tabular",
+              "modality:text",
+              "multiple-choice-qa",
+              "open-book-qa",
+              "open-domain-qa",
+              "region:us",
+              "size_categories:1K<n<10K",
+              "task_categories:question-answering",
+              "task_categories:text-generation"
+            ],
+            "url": "https://huggingface.co/datasets/Idavidrein/gpqa"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Idavidrein/gpqa",
       "status": "ok"
     },
@@ -52102,8 +51226,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "KbsdJames/Omni-MATH",
       "status": "ok"
     },
@@ -53354,8 +52478,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "MMInstruction/VL-RewardBench",
       "status": "ok"
     },
@@ -54390,8 +53514,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "MMInstruction/VLFeedback",
       "status": "ok"
     },
@@ -56602,8 +55726,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "MMMU/MMMU",
       "status": "ok"
     },
@@ -56628,7 +55752,7 @@
         "gated": false,
         "last_modified": "2026-10-05T01:55:47.000Z",
         "license": "apache-2.0",
-        "likes": 105,
+        "likes": 106,
         "private": false,
         "repo_id": "MMMU/MMMU_Pro",
         "sha": "0d7426df4ccb3d8704a992fe6850abee7c262127",
@@ -58136,10 +57260,73 @@
             ],
             "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 106,
+              "old": 105
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "apache-2.0",
+              "size_categories": [
+                "10K<n<100K"
+              ],
+              "task_categories": [
+                "question-answering",
+                "visual-question-answering",
+                "multiple-choice"
+              ]
+            },
+            "disabled": false,
+            "downloads": 39809,
+            "gated": false,
+            "last_modified": "2026-10-05T01:55:47.000Z",
+            "license": "apache-2.0",
+            "likes": 105,
+            "private": false,
+            "repo_id": "MMMU/MMMU_Pro",
+            "sha": "0d7426df4ccb3d8704a992fe6850abee7c262127",
+            "siblings_count": 11,
+            "tags": [
+              "art",
+              "arxiv:2409.02813",
+              "benchmark:eval-yaml",
+              "benchmark:official",
+              "biology",
+              "chemistry",
+              "engineering",
+              "format:parquet",
+              "language:en",
+              "library:dask",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:polars",
+              "license:apache-2.0",
+              "math",
+              "medical",
+              "modality:image",
+              "modality:text",
+              "music",
+              "region:us",
+              "science",
+              "size_categories:1K<n<10K",
+              "task_categories:multiple-choice",
+              "task_categories:question-answering",
+              "task_categories:visual-question-answering"
+            ],
+            "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "MMMU/MMMU_Pro",
       "status": "ok"
     },
@@ -60398,8 +59585,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "MathLLMs/MathVision",
       "status": "ok"
     },
@@ -61598,8 +60785,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "McGill-NLP/WebLINX",
       "status": "ok"
     },
@@ -62786,8 +61973,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Nanbeige/ToolMind",
       "status": "ok"
     },
@@ -63678,8 +62865,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "OS-Copilot/OS-Atlas-Data",
       "status": "ok"
     },
@@ -64402,8 +63589,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "OS-Copilot/ScreenSpot-v2",
       "status": "ok"
     },
@@ -65288,8 +64475,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "OpenGVLab/VideoChat-Flash-Training-Data",
       "status": "ok"
     },
@@ -66396,8 +65583,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Qwen/ProcessBench",
       "status": "ok"
     },
@@ -66422,7 +65609,7 @@
         "gated": "auto",
         "last_modified": "2025-01-24T19:25:58.000Z",
         "license": "cc-by-4.0",
-        "likes": 718,
+        "likes": 763,
         "private": false,
         "repo_id": "Salesforce/xlam-function-calling-60k",
         "sha": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
@@ -67894,10 +67081,66 @@
             ],
             "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 763,
+              "old": 718
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "cc-by-4.0",
+              "size_categories": [
+                "10K<n<100K"
+              ],
+              "task_categories": [
+                "question-answering",
+                "text-generation",
+                "reinforcement-learning"
+              ]
+            },
+            "disabled": false,
+            "downloads": 19557,
+            "gated": "auto",
+            "last_modified": "2025-01-24T19:25:58.000Z",
+            "license": "cc-by-4.0",
+            "likes": 718,
+            "private": false,
+            "repo_id": "Salesforce/xlam-function-calling-60k",
+            "sha": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+            "siblings_count": 6,
+            "tags": [
+              "LLM Agent",
+              "arxiv:2406.18518",
+              "code",
+              "format:json",
+              "function-calling",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "license:cc-by-4.0",
+              "modality:text",
+              "region:us",
+              "size_categories:10K<n<100K",
+              "synthetic",
+              "task_categories:question-answering",
+              "task_categories:reinforcement-learning",
+              "task_categories:text-generation"
+            ],
+            "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Salesforce/xlam-function-calling-60k",
       "status": "ok"
     },
@@ -71488,8 +70731,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "ServiceNow-AI/M2Lingual",
       "status": "ok"
     },
@@ -72312,8 +71555,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Skywork/Skywork-OR1-RL-Data",
       "status": "ok"
     },
@@ -73132,8 +72375,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "Skywork/Skywork-Reward-Preference-80K-v0.2",
       "status": "ok"
     },
@@ -74540,8 +73783,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "SynthLabsAI/Big-Math-RL-Verified",
       "status": "ok"
     },
@@ -74565,7 +73808,7 @@
         "gated": false,
         "last_modified": "2026-05-02T06:26:05.000Z",
         "license": "mit",
-        "likes": 577,
+        "likes": 578,
         "private": false,
         "repo_id": "TIGER-Lab/MMLU-Pro",
         "sha": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
@@ -75858,10 +75101,64 @@
             ],
             "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 578,
+              "old": 577
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "mit",
+              "pretty_name": "MMLU-Pro",
+              "size_categories": [
+                "10K<n<100K"
+              ],
+              "task_categories": [
+                "question-answering"
+              ]
+            },
+            "disabled": false,
+            "downloads": 341585,
+            "gated": false,
+            "last_modified": "2026-05-02T06:26:05.000Z",
+            "license": "mit",
+            "likes": 577,
+            "private": false,
+            "repo_id": "TIGER-Lab/MMLU-Pro",
+            "sha": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+            "siblings_count": 7,
+            "tags": [
+              "arxiv:2406.01574",
+              "benchmark:eval-yaml",
+              "benchmark:official",
+              "doi:10.57967/hf/2439",
+              "evaluation",
+              "format:parquet",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "license:mit",
+              "modality:tabular",
+              "modality:text",
+              "region:us",
+              "size_categories:10K<n<100K",
+              "task_categories:question-answering"
+            ],
+            "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "TIGER-Lab/MMLU-Pro",
       "status": "ok"
     },
@@ -77040,8 +76337,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "TIGER-Lab/Mantis-Eval",
       "status": "ok"
     },
@@ -78244,8 +77541,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "TIGER-Lab/Mantis-Instruct",
       "status": "ok"
     },
@@ -79004,8 +78301,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "YiyangAiLab/POVID_preference_data_for_VLLMs",
       "status": "ok"
     },
@@ -80052,8 +79349,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "agentica-org/DeepScaleR-Preview-Dataset",
       "status": "ok"
     },
@@ -80976,8 +80273,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "ai-safety-institute/AgentHarm",
       "status": "ok"
     },
@@ -82269,8 +81566,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "akoksal/LongForm",
       "status": "ok"
     },
@@ -86897,8 +86194,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/Dolci-Instruct-SFT",
       "status": "ok"
     },
@@ -87789,8 +87086,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/Molmo2-VideoPoint",
       "status": "ok"
     },
@@ -88705,8 +88002,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/Molmo2-VideoTrack",
       "status": "ok"
     },
@@ -89573,8 +88870,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
       "status": "ok"
     },
@@ -90612,8 +89909,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-ask-model-anything",
       "status": "ok"
     },
@@ -91744,8 +91041,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-cap-qa",
       "status": "ok"
     },
@@ -92757,8 +92054,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-count",
       "status": "ok"
     },
@@ -93745,8 +93042,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-docs",
       "status": "ok"
     },
@@ -94784,8 +94081,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-point-explanations",
       "status": "ok"
     },
@@ -95676,8 +94973,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/pixmo-points",
       "status": "ok"
     },
@@ -96956,8 +96253,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/reward-bench",
       "status": "ok"
     },
@@ -98140,8 +97437,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/reward-bench-2",
       "status": "ok"
     },
@@ -103964,8 +103261,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/tulu-3-sft-mixture",
       "status": "ok"
     },
@@ -105148,8 +104445,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "allenai/tulu-3-sft-personas-instruction-following",
       "status": "ok"
     },
@@ -106428,8 +105725,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "argilla/ifeval-like-data",
       "status": "ok"
     },
@@ -107568,8 +106865,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "berkeley-nest/Nectar",
       "status": "ok"
     },
@@ -107593,7 +106890,7 @@
         "gated": false,
         "last_modified": "2023-06-30T18:34:13.000Z",
         "license": "cc-by-sa-3.0",
-        "likes": 1022,
+        "likes": 1051,
         "private": false,
         "repo_id": "databricks/databricks-dolly-15k",
         "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
@@ -108810,10 +108107,60 @@
             ],
             "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 1051,
+              "old": 1022
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "cc-by-sa-3.0",
+              "size_categories": [
+                "10K<n<100K"
+              ],
+              "task_categories": [
+                "question-answering",
+                "summarization"
+              ]
+            },
+            "disabled": false,
+            "downloads": 78041,
+            "gated": false,
+            "last_modified": "2023-06-30T18:34:13.000Z",
+            "license": "cc-by-sa-3.0",
+            "likes": 1022,
+            "private": false,
+            "repo_id": "databricks/databricks-dolly-15k",
+            "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+            "siblings_count": 3,
+            "tags": [
+              "arxiv:2203.02155",
+              "format:json",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "license:cc-by-sa-3.0",
+              "modality:text",
+              "region:us",
+              "size_categories:10K<n<100K",
+              "task_categories:question-answering",
+              "task_categories:summarization"
+            ],
+            "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "databricks/databricks-dolly-15k",
       "status": "ok"
     },
@@ -108850,7 +108197,7 @@
         "license": [
           "cc-by-4.0"
         ],
-        "likes": 239,
+        "likes": 240,
         "private": false,
         "repo_id": "deepmind/code_contests",
         "sha": "802411c3010cb00d1b05bad57ca77365a3c699d6",
@@ -110462,10 +109809,78 @@
             ],
             "url": "https://huggingface.co/datasets/deepmind/code_contests"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 240,
+              "old": 239
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "annotations_creators": [
+                "found"
+              ],
+              "language": [
+                "en"
+              ],
+              "language_creators": [
+                "found"
+              ],
+              "license": [
+                "cc-by-4.0"
+              ],
+              "pretty_name": "CodeContests",
+              "size_categories": [
+                "10K<n<100K"
+              ],
+              "source_datasets": [
+                "original"
+              ],
+              "task_categories": [
+                "translation"
+              ]
+            },
+            "disabled": false,
+            "downloads": 89064,
+            "gated": false,
+            "last_modified": "2023-06-11T12:22:30.000Z",
+            "license": [
+              "cc-by-4.0"
+            ],
+            "likes": 239,
+            "private": false,
+            "repo_id": "deepmind/code_contests",
+            "sha": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+            "siblings_count": 44,
+            "tags": [
+              "annotations_creators:found",
+              "arxiv:2105.12655",
+              "arxiv:2203.07814",
+              "format:parquet",
+              "language:en",
+              "language_creators:found",
+              "library:dask",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:polars",
+              "license:cc-by-4.0",
+              "modality:tabular",
+              "modality:text",
+              "multilinguality:monolingual",
+              "region:us",
+              "size_categories:10K<n<100K",
+              "source_datasets:original",
+              "task_categories:translation"
+            ],
+            "url": "https://huggingface.co/datasets/deepmind/code_contests"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "deepmind/code_contests",
       "status": "ok"
     },
@@ -110489,7 +109904,7 @@
         "gated": false,
         "last_modified": "2025-02-21T06:02:40.000Z",
         "license": "cc-by-nc-4.0",
-        "likes": 582,
+        "likes": 583,
         "private": false,
         "repo_id": "facebook/natural_reasoning",
         "sha": "99eea5dc6bfa45a925eb42600e81dc90377ba237",
@@ -111646,10 +111061,59 @@
             ],
             "url": "https://huggingface.co/datasets/facebook/natural_reasoning"
           }
+        },
+        {
+          "changes": {
+            "likes": {
+              "new": 583,
+              "old": 582
+            }
+          },
+          "observed_at": "2026-12-04T23:56:58Z",
+          "previous": {
+            "card_data": {
+              "language": [
+                "en"
+              ],
+              "license": "cc-by-nc-4.0",
+              "pretty_name": "Natural Reasoning",
+              "size_categories": [
+                "1M<n<10M"
+              ],
+              "task_categories": [
+                "text-generation"
+              ]
+            },
+            "disabled": false,
+            "downloads": 12288,
+            "gated": false,
+            "last_modified": "2025-02-21T06:02:40.000Z",
+            "license": "cc-by-nc-4.0",
+            "likes": 582,
+            "private": false,
+            "repo_id": "facebook/natural_reasoning",
+            "sha": "99eea5dc6bfa45a925eb42600e81dc90377ba237",
+            "siblings_count": 5,
+            "tags": [
+              "arxiv:2502.13124",
+              "format:json",
+              "language:en",
+              "library:datasets",
+              "library:mlcroissant",
+              "library:pandas",
+              "library:polars",
+              "license:cc-by-nc-4.0",
+              "modality:text",
+              "region:us",
+              "size_categories:1M<n<10M",
+              "task_categories:text-generation"
+            ],
+            "url": "https://huggingface.co/datasets/facebook/natural_reasoning"
+          }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "facebook/natural_reasoning",
       "status": "ok"
     },
@@ -112796,8 +112260,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "glaiveai/glaive-function-calling-v2",
       "status": "ok"
     },
@@ -113696,8 +113160,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "gpt-omni/VoiceAssistant-400K",
       "status": "ok"
     },
@@ -114805,8 +114269,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "hflqf88888/GUIOdyssey",
       "status": "ok"
     },
@@ -115817,8 +115281,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "hlt-lab/voicebench",
       "status": "ok"
     },
@@ -116889,8 +116353,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "liuhaotian/LLaVA-Instruct-150K",
       "status": "ok"
     },
@@ -117837,8 +117301,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lmarena-ai/arena-human-preference-140k",
       "status": "ok"
     },
@@ -118681,8 +118145,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lmms-lab/ChartQA",
       "status": "ok"
     },
@@ -119597,8 +119061,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lmms-lab/DocVQA",
       "status": "ok"
     },
@@ -120617,8 +120081,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lmms-lab/LLaVA-Video-178K",
       "status": "ok"
     },
@@ -121441,8 +120905,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lmms-lab/Video-MME",
       "status": "ok"
     },
@@ -122794,8 +122258,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "longvideobench/LongVideoBench",
       "status": "ok"
     },
@@ -123622,8 +123086,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "lukaemon/bbh",
       "status": "ok"
     },
@@ -124810,8 +124274,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "m-a-p/CodeFeedback-Filtered-Instruction",
       "status": "ok"
     },
@@ -126018,8 +125482,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "mvp-lab/LLaVA-OneVision-1.5-Instruct-Data",
       "status": "ok"
     },
@@ -127405,8 +126869,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0",
       "status": "ok"
     },
@@ -128577,8 +128041,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/HelpSteer2",
       "status": "ok"
     },
@@ -130409,8 +129873,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/HelpSteer3",
       "status": "ok"
     },
@@ -131397,8 +130861,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/Nemotron-Cascade-2-RL-data",
       "status": "ok"
     },
@@ -132273,8 +131737,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/Nemotron-Cascade-2-SFT-Data",
       "status": "ok"
     },
@@ -133509,8 +132973,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/OpenCodeInstruct",
       "status": "ok"
     },
@@ -134625,8 +134089,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/OpenCodeReasoning",
       "status": "ok"
     },
@@ -135921,8 +135385,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/OpenMathInstruct-2",
       "status": "ok"
     },
@@ -137233,8 +136697,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "nvidia/OpenMathReasoning",
       "status": "ok"
     },
@@ -138393,8 +137857,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "open-r1/Mixture-of-Thoughts",
       "status": "ok"
     },
@@ -140202,8 +139666,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "openai/gsm8k",
       "status": "ok"
     },
@@ -140994,8 +140458,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "openai/summarize_from_feedback",
       "status": "ok"
     },
@@ -141818,8 +141282,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "openai/webgpt_comparisons",
       "status": "ok"
     },
@@ -143266,8 +142730,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "openbmb/RLAIF-V-Dataset",
       "status": "ok"
     },
@@ -144430,8 +143894,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "openbmb/UltraFeedback",
       "status": "ok"
     },
@@ -145130,8 +144594,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "opencompass/MMBench",
       "status": "ok"
     },
@@ -145971,8 +145435,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "princeton-nlp/SWE-bench_Verified",
       "status": "ok"
     },
@@ -147055,8 +146519,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "qyang1021/AIR-Bench-Dataset",
       "status": "ok"
     },
@@ -148559,8 +148023,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "sorry-bench/sorry-bench-202503",
       "status": "ok"
     },
@@ -149927,8 +149391,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "stanfordnlp/SHP",
       "status": "ok"
     },
@@ -150995,8 +150459,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "teknium/OpenHermes-2.5",
       "status": "ok"
     },
@@ -152111,8 +151575,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "ys-zong/VLGuard",
       "status": "ok"
     },
@@ -152930,8 +152394,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "yxwang/SafeVid-350K",
       "status": "ok"
     },
@@ -154146,8 +153610,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "zai-org/LongAlign-10k",
       "status": "ok"
     },
@@ -155470,8 +154934,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "zai-org/LongCite-45k",
       "status": "ok"
     },
@@ -156362,8 +155826,8 @@
           }
         }
       ],
-      "last_checked_at": "2026-12-03T18:53:07Z",
-      "last_success_at": "2026-12-03T18:53:07Z",
+      "last_checked_at": "2026-12-04T23:56:58Z",
+      "last_success_at": "2026-12-04T23:56:58Z",
       "repo_id": "zhiqings/LLaVA-Human-Preference-10K",
       "status": "ok"
     }
