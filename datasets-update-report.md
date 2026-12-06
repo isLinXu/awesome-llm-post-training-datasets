@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-05T23:17:22Z；模式：metadata+discovery。
+> 运行时间：2026-12-06T23:25:38Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -12,7 +12,7 @@
 | 刷新失败 | 0 |
 | 元数据变化 | 100 |
 | 本次新候选 | 4 |
-| 累计待审核候选 | 217 |
+| 累计待审核候选 | 221 |
 | 执行发现查询 | 35 |
 
 ## 元数据变化
@@ -23,12 +23,13 @@
 | [`AmazonScience/FalseReject`](https://huggingface.co/datasets/AmazonScience/FalseReject) | [`falsereject_train`](https://huggingface.co/datasets/AmazonScience/FalseReject), [`falsereject_test`](https://huggingface.co/datasets/AmazonScience/FalseReject) | `downloads` |
 | [`Anthropic/hh-rlhf`](https://huggingface.co/datasets/Anthropic/hh-rlhf) | [`hh_rlhf`](https://huggingface.co/datasets/Anthropic/hh-rlhf) | `downloads` |
 | [`BAAI/COIG-PC-Lite`](https://huggingface.co/datasets/BAAI/COIG-PC-Lite) | [`coig_pc_lite`](https://huggingface.co/datasets/BAAI/COIG-PC-Lite) | `downloads` |
-| [`BAAI/Infinity-Instruct`](https://huggingface.co/datasets/BAAI/Infinity-Instruct) | [`infinity_instruct`](https://huggingface.co/datasets/BAAI/Infinity-Instruct) | `downloads`, `likes` |
+| [`BAAI/Infinity-Instruct`](https://huggingface.co/datasets/BAAI/Infinity-Instruct) | [`infinity_instruct`](https://huggingface.co/datasets/BAAI/Infinity-Instruct) | `downloads` |
 | [`BAAI/TACO`](https://huggingface.co/datasets/BAAI/TACO) | [`taco`](https://huggingface.co/datasets/BAAI/TACO) | `downloads` |
 | [`BytedTsinghua-SIA/DAPO-Math-17k`](https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k) | [`dapo_math_17k`](https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k) | `downloads` |
 | [`BytedTsinghua-SIA/Enigmata-Data`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Data) | [`enigmata_data`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Data) | `downloads` |
+| [`BytedTsinghua-SIA/Enigmata-Eval`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Eval) | [`enigmata_eval`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Eval) | `downloads` |
 | [`CohereLabs/aya_collection`](https://huggingface.co/datasets/CohereLabs/aya_collection) | [`aya_collection`](https://huggingface.co/datasets/CohereLabs/aya_collection) | `downloads` |
-| [`CohereLabs/aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | [`aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | `downloads`, `likes` |
+| [`CohereLabs/aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | [`aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | `downloads` |
 | [`Congliu/Chinese-DeepSeek-R1-Distill-data-110k`](https://huggingface.co/datasets/Congliu/Chinese-DeepSeek-R1-Distill-data-110k) | [`chinese_r1_distill_110k`](https://huggingface.co/datasets/Congliu/Chinese-DeepSeek-R1-Distill-data-110k) | `downloads` |
 | [`Fancy-MLLM/R1-Onevision`](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) | [`r1_onevision`](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) | `downloads` |
 | [`HuggingFaceH4/MATH-500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | [`math_500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | `downloads` |
@@ -40,24 +41,24 @@
 | [`MMInstruction/VL-RewardBench`](https://huggingface.co/datasets/MMInstruction/VL-RewardBench) | [`vl_rewardbench`](https://huggingface.co/datasets/MMInstruction/VL-RewardBench) | `downloads` |
 | [`MMInstruction/VLFeedback`](https://huggingface.co/datasets/MMInstruction/VLFeedback) | [`vlfeedback`](https://huggingface.co/datasets/MMInstruction/VLFeedback) | `downloads` |
 | [`MMMU/MMMU`](https://huggingface.co/datasets/MMMU/MMMU) | [`mmmu_validation`](https://huggingface.co/datasets/MMMU/MMMU) | `downloads` |
-| [`MMMU/MMMU_Pro`](https://huggingface.co/datasets/MMMU/MMMU_Pro) | [`mmmu_pro_standard10`](https://huggingface.co/datasets/MMMU/MMMU_Pro) | `downloads` |
-| [`MathLLMs/MathVision`](https://huggingface.co/datasets/MathLLMs/MathVision) | [`mathvision_test`](https://huggingface.co/datasets/MathLLMs/MathVision) | `downloads`, `likes` |
+| [`MMMU/MMMU_Pro`](https://huggingface.co/datasets/MMMU/MMMU_Pro) | [`mmmu_pro_standard10`](https://huggingface.co/datasets/MMMU/MMMU_Pro) | `downloads`, `likes` |
+| [`MathLLMs/MathVision`](https://huggingface.co/datasets/MathLLMs/MathVision) | [`mathvision_test`](https://huggingface.co/datasets/MathLLMs/MathVision) | `downloads` |
 | [`McGill-NLP/WebLINX`](https://huggingface.co/datasets/McGill-NLP/WebLINX) | [`weblinx`](https://huggingface.co/datasets/McGill-NLP/WebLINX) | `downloads` |
 | [`Nanbeige/ToolMind`](https://huggingface.co/datasets/Nanbeige/ToolMind) | [`toolmind`](https://huggingface.co/datasets/Nanbeige/ToolMind) | `downloads` |
 | [`OS-Copilot/OS-Atlas-Data`](https://huggingface.co/datasets/OS-Copilot/OS-Atlas-Data) | [`os_atlas_action_sft`](https://huggingface.co/datasets/OS-Copilot/OS-Atlas-Data) | `downloads` |
 | [`OS-Copilot/ScreenSpot-v2`](https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2) | [`screenspot_v2`](https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2) | `downloads` |
 | [`OpenGVLab/VideoChat-Flash-Training-Data`](https://huggingface.co/datasets/OpenGVLab/VideoChat-Flash-Training-Data) | [`videochat_flash_training`](https://huggingface.co/datasets/OpenGVLab/VideoChat-Flash-Training-Data) | `downloads` |
 | [`Qwen/ProcessBench`](https://huggingface.co/datasets/Qwen/ProcessBench) | [`processbench`](https://huggingface.co/datasets/Qwen/ProcessBench) | `downloads` |
-| [`Salesforce/xlam-function-calling-60k`](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k) | [`xlam_function_calling`](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k) | `downloads`, `likes` |
+| [`Salesforce/xlam-function-calling-60k`](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k) | [`xlam_function_calling`](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k) | `downloads` |
 | [`ServiceNow-AI/M2Lingual`](https://huggingface.co/datasets/ServiceNow-AI/M2Lingual) | [`m2lingual`](https://huggingface.co/datasets/ServiceNow-AI/M2Lingual) | `downloads` |
 | [`Skywork/Skywork-OR1-RL-Data`](https://huggingface.co/datasets/Skywork/Skywork-OR1-RL-Data) | [`skywork_or1_rl`](https://huggingface.co/datasets/Skywork/Skywork-OR1-RL-Data) | `downloads` |
-| [`Skywork/Skywork-Reward-Preference-80K-v0.2`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | [`skywork_reward_preference_80k`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | `downloads`, `likes` |
+| [`Skywork/Skywork-Reward-Preference-80K-v0.2`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | [`skywork_reward_preference_80k`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | `downloads` |
 | [`SynthLabsAI/Big-Math-RL-Verified`](https://huggingface.co/datasets/SynthLabsAI/Big-Math-RL-Verified) | [`big_math_rl_verified`](https://huggingface.co/datasets/SynthLabsAI/Big-Math-RL-Verified) | `downloads` |
-| [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | [`mmlu_pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | `downloads` |
+| [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | [`mmlu_pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | `downloads`, `likes` |
 | [`TIGER-Lab/Mantis-Eval`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) | [`mantis_eval`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) | `downloads` |
 | [`TIGER-Lab/Mantis-Instruct`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Instruct) | [`mantis_instruct`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Instruct) | `downloads` |
 | [`YiyangAiLab/POVID_preference_data_for_VLLMs`](https://huggingface.co/datasets/YiyangAiLab/POVID_preference_data_for_VLLMs) | [`povid`](https://huggingface.co/datasets/YiyangAiLab/POVID_preference_data_for_VLLMs) | `downloads` |
-| [`agentica-org/DeepScaleR-Preview-Dataset`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | [`deepscaler_preview`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | `downloads`, `likes` |
+| [`agentica-org/DeepScaleR-Preview-Dataset`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | [`deepscaler_preview`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | `downloads` |
 | [`ai-safety-institute/AgentHarm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | [`agentharm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | `downloads` |
 | [`akoksal/LongForm`](https://huggingface.co/datasets/akoksal/LongForm) | [`longform`](https://huggingface.co/datasets/akoksal/LongForm), [`longform_test`](https://huggingface.co/datasets/akoksal/LongForm) | `downloads` |
 | [`allenai/Dolci-Instruct-SFT`](https://huggingface.co/datasets/allenai/Dolci-Instruct-SFT) | [`dolci_instruct_sft`](https://huggingface.co/datasets/allenai/Dolci-Instruct-SFT) | `downloads` |
@@ -75,15 +76,15 @@
 | [`allenai/tulu-3-sft-mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | [`tulu3_sft_mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | `downloads` |
 | [`allenai/tulu-3-sft-personas-instruction-following`](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) | [`tulu3_persona_if`](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) | `downloads` |
 | [`argilla/ifeval-like-data`](https://huggingface.co/datasets/argilla/ifeval-like-data) | [`ifeval_like_filtered`](https://huggingface.co/datasets/argilla/ifeval-like-data) | `downloads` |
-| [`berkeley-nest/Nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | [`nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | `downloads`, `likes` |
-| [`databricks/databricks-dolly-15k`](https://huggingface.co/datasets/databricks/databricks-dolly-15k) | [`dolly_15k`](https://huggingface.co/datasets/databricks/databricks-dolly-15k) | `downloads` |
+| [`berkeley-nest/Nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | [`nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | `downloads` |
+| [`databricks/databricks-dolly-15k`](https://huggingface.co/datasets/databricks/databricks-dolly-15k) | [`dolly_15k`](https://huggingface.co/datasets/databricks/databricks-dolly-15k) | `downloads`, `likes` |
 | [`deepmind/code_contests`](https://huggingface.co/datasets/deepmind/code_contests) | [`codecontests`](https://huggingface.co/datasets/deepmind/code_contests) | `downloads` |
-| [`facebook/natural_reasoning`](https://huggingface.co/datasets/facebook/natural_reasoning) | [`natural_reasoning`](https://huggingface.co/datasets/facebook/natural_reasoning) | `downloads` |
+| [`facebook/natural_reasoning`](https://huggingface.co/datasets/facebook/natural_reasoning) | [`natural_reasoning`](https://huggingface.co/datasets/facebook/natural_reasoning) | `downloads`, `likes` |
 | [`glaiveai/glaive-function-calling-v2`](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | [`glaive_function_calling_v2`](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | `downloads` |
 | [`gpt-omni/VoiceAssistant-400K`](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) | [`voice_assistant_400k`](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) | `downloads` |
 | [`hflqf88888/GUIOdyssey`](https://huggingface.co/datasets/hflqf88888/GUIOdyssey) | [`gui_odyssey_train`](https://huggingface.co/datasets/hflqf88888/GUIOdyssey), [`gui_odyssey_test`](https://huggingface.co/datasets/hflqf88888/GUIOdyssey) | `downloads` |
 | [`hlt-lab/voicebench`](https://huggingface.co/datasets/hlt-lab/voicebench) | [`voicebench`](https://huggingface.co/datasets/hlt-lab/voicebench) | `downloads` |
-| [`liuhaotian/LLaVA-Instruct-150K`](https://huggingface.co/datasets/liuhaotian/LLaVA-Instruct-150K) | [`llava_instruct_150k`](https://huggingface.co/datasets/liuhaotian/LLaVA-Instruct-150K) | `downloads` |
+| [`liuhaotian/LLaVA-Instruct-150K`](https://huggingface.co/datasets/liuhaotian/LLaVA-Instruct-150K) | [`llava_instruct_150k`](https://huggingface.co/datasets/liuhaotian/LLaVA-Instruct-150K) | `downloads`, `likes` |
 | [`lmarena-ai/arena-human-preference-140k`](https://huggingface.co/datasets/lmarena-ai/arena-human-preference-140k) | [`arena_human_preference_140k`](https://huggingface.co/datasets/lmarena-ai/arena-human-preference-140k) | `downloads` |
 | [`lmms-lab/ChartQA`](https://huggingface.co/datasets/lmms-lab/ChartQA) | [`chartqa_test`](https://huggingface.co/datasets/lmms-lab/ChartQA) | `downloads` |
 | [`lmms-lab/DocVQA`](https://huggingface.co/datasets/lmms-lab/DocVQA) | [`docvqa_validation`](https://huggingface.co/datasets/lmms-lab/DocVQA) | `downloads` |
@@ -99,7 +100,7 @@
 | [`nvidia/Nemotron-Cascade-2-RL-data`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-RL-data) | [`nemotron_cascade_2_rl`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-RL-data) | `downloads` |
 | [`nvidia/Nemotron-Cascade-2-SFT-Data`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) | [`nemotron_cascade_2_sft`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) | `downloads` |
 | [`nvidia/OpenCodeInstruct`](https://huggingface.co/datasets/nvidia/OpenCodeInstruct) | [`opencodeinstruct`](https://huggingface.co/datasets/nvidia/OpenCodeInstruct) | `downloads` |
-| [`nvidia/OpenCodeReasoning`](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) | [`opencode_reasoning`](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) | `downloads` |
+| [`nvidia/OpenCodeReasoning`](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) | [`opencode_reasoning`](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) | `downloads`, `likes` |
 | [`nvidia/OpenMathInstruct-2`](https://huggingface.co/datasets/nvidia/OpenMathInstruct-2) | [`openmathinstruct2`](https://huggingface.co/datasets/nvidia/OpenMathInstruct-2) | `downloads` |
 | [`nvidia/OpenMathReasoning`](https://huggingface.co/datasets/nvidia/OpenMathReasoning) | [`openmath_reasoning`](https://huggingface.co/datasets/nvidia/OpenMathReasoning) | `downloads` |
 | [`open-r1/Mixture-of-Thoughts`](https://huggingface.co/datasets/open-r1/Mixture-of-Thoughts) | [`mixture_of_thoughts`](https://huggingface.co/datasets/open-r1/Mixture-of-Thoughts) | `downloads` |
@@ -115,7 +116,6 @@
 | [`stanfordnlp/SHP`](https://huggingface.co/datasets/stanfordnlp/SHP) | [`shp`](https://huggingface.co/datasets/stanfordnlp/SHP) | `downloads` |
 | [`teknium/OpenHermes-2.5`](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | [`openhermes_2_5`](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | `downloads`, `likes` |
 | [`ys-zong/VLGuard`](https://huggingface.co/datasets/ys-zong/VLGuard) | [`vlguard_train`](https://huggingface.co/datasets/ys-zong/VLGuard) | `downloads` |
-| [`yxwang/SafeVid-350K`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | [`safe_vid_350k`](https://huggingface.co/datasets/yxwang/SafeVid-350K), [`safevidbench`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | `downloads` |
 | [`zai-org/LongAlign-10k`](https://huggingface.co/datasets/zai-org/LongAlign-10k) | [`longalign_10k`](https://huggingface.co/datasets/zai-org/LongAlign-10k) | `downloads`, `likes` |
 | [`zai-org/LongCite-45k`](https://huggingface.co/datasets/zai-org/LongCite-45k) | [`longcite_45k`](https://huggingface.co/datasets/zai-org/LongCite-45k) | `downloads` |
 | [`zhiqings/LLaVA-Human-Preference-10K`](https://huggingface.co/datasets/zhiqings/LLaVA-Human-Preference-10K) | [`llava_human_preference_10k`](https://huggingface.co/datasets/zhiqings/LLaVA-Human-Preference-10K) | `downloads` |
@@ -124,10 +124,10 @@
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`Samreth/math-reasoning-distillation-data`](https://huggingface.co/datasets/Samreth/math-reasoning-distillation-data) | `math` | 10.0 | pending_review |
-| [`emgena/code_reasoning_integer_overflow_bitshift_guard_teaser`](https://huggingface.co/datasets/emgena/code_reasoning_integer_overflow_bitshift_guard_teaser) | `code` | 7.0 | pending_review |
-| [`schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-thinking-r1`](https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-thinking-r1) | `tool` | 10.0 | pending_review |
-| [`schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1`](https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1) | `tool` | 10.0 | pending_review |
+| [`Samreth/math-reasoning-teacher-traces-v3`](https://huggingface.co/datasets/Samreth/math-reasoning-teacher-traces-v3) | `math` | 10.0 | pending_review |
+| [`Samreth/math-reasoning-eval-results`](https://huggingface.co/datasets/Samreth/math-reasoning-eval-results) | `math` | 10.0 | pending_review |
+| [`emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser`](https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser) | `code` | 7.0 | pending_review |
+| [`EngineeringWithJay/qwen4-function-calling-synthetic`](https://huggingface.co/datasets/EngineeringWithJay/qwen4-function-calling-synthetic) | `tool` | 10.5 | pending_review |
 
 ## 错误与限制
 
