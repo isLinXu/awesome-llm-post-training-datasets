@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-08T05:42:05Z；模式：metadata+discovery。
+> 运行时间：2026-12-09T02:42:26Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -10,9 +10,9 @@
 | 已跟踪 Hugging Face 仓库 | 101 |
 | 本次成功刷新 | 101 |
 | 刷新失败 | 0 |
-| 元数据变化 | 99 |
-| 本次新候选 | 3 |
-| 累计待审核候选 | 224 |
+| 元数据变化 | 101 |
+| 本次新候选 | 4 |
+| 累计待审核候选 | 228 |
 | 执行发现查询 | 35 |
 
 ## 元数据变化
@@ -30,10 +30,11 @@
 | [`BytedTsinghua-SIA/Enigmata-Eval`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Eval) | [`enigmata_eval`](https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Eval) | `downloads` |
 | [`CohereLabs/aya_collection`](https://huggingface.co/datasets/CohereLabs/aya_collection) | [`aya_collection`](https://huggingface.co/datasets/CohereLabs/aya_collection) | `downloads` |
 | [`CohereLabs/aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | [`aya_dataset`](https://huggingface.co/datasets/CohereLabs/aya_dataset) | `downloads` |
+| [`Congliu/Chinese-DeepSeek-R1-Distill-data-110k`](https://huggingface.co/datasets/Congliu/Chinese-DeepSeek-R1-Distill-data-110k) | [`chinese_r1_distill_110k`](https://huggingface.co/datasets/Congliu/Chinese-DeepSeek-R1-Distill-data-110k) | `downloads` |
 | [`Fancy-MLLM/R1-Onevision`](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) | [`r1_onevision`](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) | `downloads` |
-| [`HuggingFaceH4/MATH-500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | [`math_500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | `downloads`, `likes` |
+| [`HuggingFaceH4/MATH-500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | [`math_500`](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | `downloads` |
 | [`HuggingFaceH4/mt_bench_prompts`](https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts) | [`mt_bench`](https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts) | `downloads` |
-| [`HuggingFaceH4/no_robots`](https://huggingface.co/datasets/HuggingFaceH4/no_robots) | [`no_robots`](https://huggingface.co/datasets/HuggingFaceH4/no_robots) | `downloads` |
+| [`HuggingFaceH4/no_robots`](https://huggingface.co/datasets/HuggingFaceH4/no_robots) | [`no_robots`](https://huggingface.co/datasets/HuggingFaceH4/no_robots) | `downloads`, `likes` |
 | [`HuggingFaceM4/FineVision`](https://huggingface.co/datasets/HuggingFaceM4/FineVision) | [`finevision`](https://huggingface.co/datasets/HuggingFaceM4/FineVision) | `downloads` |
 | [`Idavidrein/gpqa`](https://huggingface.co/datasets/Idavidrein/gpqa) | [`gpqa_diamond`](https://huggingface.co/datasets/Idavidrein/gpqa) | `downloads`, `likes` |
 | [`KbsdJames/Omni-MATH`](https://huggingface.co/datasets/KbsdJames/Omni-MATH) | [`omni_math`](https://huggingface.co/datasets/KbsdJames/Omni-MATH) | `downloads` |
@@ -53,12 +54,12 @@
 | [`Skywork/Skywork-OR1-RL-Data`](https://huggingface.co/datasets/Skywork/Skywork-OR1-RL-Data) | [`skywork_or1_rl`](https://huggingface.co/datasets/Skywork/Skywork-OR1-RL-Data) | `downloads` |
 | [`Skywork/Skywork-Reward-Preference-80K-v0.2`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | [`skywork_reward_preference_80k`](https://huggingface.co/datasets/Skywork/Skywork-Reward-Preference-80K-v0.2) | `downloads` |
 | [`SynthLabsAI/Big-Math-RL-Verified`](https://huggingface.co/datasets/SynthLabsAI/Big-Math-RL-Verified) | [`big_math_rl_verified`](https://huggingface.co/datasets/SynthLabsAI/Big-Math-RL-Verified) | `downloads` |
-| [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | [`mmlu_pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | `downloads`, `likes` |
+| [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | [`mmlu_pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | `downloads` |
 | [`TIGER-Lab/Mantis-Eval`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) | [`mantis_eval`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Eval) | `downloads` |
 | [`TIGER-Lab/Mantis-Instruct`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Instruct) | [`mantis_instruct`](https://huggingface.co/datasets/TIGER-Lab/Mantis-Instruct) | `downloads` |
 | [`YiyangAiLab/POVID_preference_data_for_VLLMs`](https://huggingface.co/datasets/YiyangAiLab/POVID_preference_data_for_VLLMs) | [`povid`](https://huggingface.co/datasets/YiyangAiLab/POVID_preference_data_for_VLLMs) | `downloads` |
 | [`agentica-org/DeepScaleR-Preview-Dataset`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | [`deepscaler_preview`](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset) | `downloads` |
-| [`ai-safety-institute/AgentHarm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | [`agentharm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | `downloads`, `likes` |
+| [`ai-safety-institute/AgentHarm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | [`agentharm`](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | `downloads` |
 | [`akoksal/LongForm`](https://huggingface.co/datasets/akoksal/LongForm) | [`longform`](https://huggingface.co/datasets/akoksal/LongForm), [`longform_test`](https://huggingface.co/datasets/akoksal/LongForm) | `downloads` |
 | [`allenai/Dolci-Instruct-SFT`](https://huggingface.co/datasets/allenai/Dolci-Instruct-SFT) | [`dolci_instruct_sft`](https://huggingface.co/datasets/allenai/Dolci-Instruct-SFT) | `downloads` |
 | [`allenai/Molmo2-VideoPoint`](https://huggingface.co/datasets/allenai/Molmo2-VideoPoint) | [`molmo2_videopoint`](https://huggingface.co/datasets/allenai/Molmo2-VideoPoint) | `downloads` |
@@ -68,10 +69,11 @@
 | [`allenai/pixmo-cap-qa`](https://huggingface.co/datasets/allenai/pixmo-cap-qa) | [`pixmo_cap_qa`](https://huggingface.co/datasets/allenai/pixmo-cap-qa) | `downloads` |
 | [`allenai/pixmo-count`](https://huggingface.co/datasets/allenai/pixmo-count) | [`pixmo_count_train`](https://huggingface.co/datasets/allenai/pixmo-count), [`pixmo_count_test`](https://huggingface.co/datasets/allenai/pixmo-count) | `downloads` |
 | [`allenai/pixmo-docs`](https://huggingface.co/datasets/allenai/pixmo-docs) | [`pixmo_docs`](https://huggingface.co/datasets/allenai/pixmo-docs) | `downloads` |
+| [`allenai/pixmo-point-explanations`](https://huggingface.co/datasets/allenai/pixmo-point-explanations) | [`pixmo_point_explanations`](https://huggingface.co/datasets/allenai/pixmo-point-explanations) | `downloads` |
 | [`allenai/pixmo-points`](https://huggingface.co/datasets/allenai/pixmo-points) | [`pixmo_points`](https://huggingface.co/datasets/allenai/pixmo-points) | `downloads` |
 | [`allenai/reward-bench`](https://huggingface.co/datasets/allenai/reward-bench) | [`rewardbench`](https://huggingface.co/datasets/allenai/reward-bench) | `downloads` |
 | [`allenai/reward-bench-2`](https://huggingface.co/datasets/allenai/reward-bench-2) | [`rewardbench2`](https://huggingface.co/datasets/allenai/reward-bench-2) | `downloads` |
-| [`allenai/tulu-3-sft-mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | [`tulu3_sft_mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | `downloads` |
+| [`allenai/tulu-3-sft-mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | [`tulu3_sft_mixture`](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture) | `downloads`, `likes` |
 | [`allenai/tulu-3-sft-personas-instruction-following`](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) | [`tulu3_persona_if`](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) | `downloads` |
 | [`argilla/ifeval-like-data`](https://huggingface.co/datasets/argilla/ifeval-like-data) | [`ifeval_like_filtered`](https://huggingface.co/datasets/argilla/ifeval-like-data) | `downloads` |
 | [`berkeley-nest/Nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | [`nectar`](https://huggingface.co/datasets/berkeley-nest/Nectar) | `downloads` |
@@ -94,7 +96,7 @@
 | [`mvp-lab/LLaVA-OneVision-1.5-Instruct-Data`](https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Instruct-Data) | [`llava_onevision15_instruct_22m`](https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Instruct-Data) | `downloads` |
 | [`nvidia/Aegis-AI-Content-Safety-Dataset-2.0`](https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-2.0) | [`aegis_content_safety_2`](https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-2.0) | `downloads` |
 | [`nvidia/HelpSteer2`](https://huggingface.co/datasets/nvidia/HelpSteer2) | [`helpsteer2`](https://huggingface.co/datasets/nvidia/HelpSteer2) | `downloads` |
-| [`nvidia/HelpSteer3`](https://huggingface.co/datasets/nvidia/HelpSteer3) | [`helpsteer3_preference`](https://huggingface.co/datasets/nvidia/HelpSteer3) | `downloads`, `likes` |
+| [`nvidia/HelpSteer3`](https://huggingface.co/datasets/nvidia/HelpSteer3) | [`helpsteer3_preference`](https://huggingface.co/datasets/nvidia/HelpSteer3) | `downloads` |
 | [`nvidia/Nemotron-Cascade-2-RL-data`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-RL-data) | [`nemotron_cascade_2_rl`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-RL-data) | `downloads` |
 | [`nvidia/Nemotron-Cascade-2-SFT-Data`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) | [`nemotron_cascade_2_sft`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) | `downloads` |
 | [`nvidia/OpenCodeInstruct`](https://huggingface.co/datasets/nvidia/OpenCodeInstruct) | [`opencodeinstruct`](https://huggingface.co/datasets/nvidia/OpenCodeInstruct) | `downloads` |
@@ -108,7 +110,7 @@
 | [`openbmb/RLAIF-V-Dataset`](https://huggingface.co/datasets/openbmb/RLAIF-V-Dataset) | [`rlaif_v`](https://huggingface.co/datasets/openbmb/RLAIF-V-Dataset) | `downloads` |
 | [`openbmb/UltraFeedback`](https://huggingface.co/datasets/openbmb/UltraFeedback) | [`ultrafeedback`](https://huggingface.co/datasets/openbmb/UltraFeedback) | `downloads` |
 | [`opencompass/MMBench`](https://huggingface.co/datasets/opencompass/MMBench) | [`mmbench_cn`](https://github.com/open-compass/MMBench) | `downloads` |
-| [`princeton-nlp/SWE-bench_Verified`](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | [`swebench_verified`](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | `downloads` |
+| [`princeton-nlp/SWE-bench_Verified`](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | [`swebench_verified`](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | `downloads`, `likes` |
 | [`qyang1021/AIR-Bench-Dataset`](https://huggingface.co/datasets/qyang1021/AIR-Bench-Dataset) | [`air_bench`](https://huggingface.co/datasets/qyang1021/AIR-Bench-Dataset) | `downloads` |
 | [`sorry-bench/sorry-bench-202503`](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) | [`sorry_bench_202503`](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) | `downloads` |
 | [`stanfordnlp/SHP`](https://huggingface.co/datasets/stanfordnlp/SHP) | [`shp`](https://huggingface.co/datasets/stanfordnlp/SHP) | `downloads` |
@@ -123,9 +125,10 @@
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`emgena/code_reasoning_python_late_binding_closure_guard_teaser`](https://huggingface.co/datasets/emgena/code_reasoning_python_late_binding_closure_guard_teaser) | `code` | 7.0 | pending_review |
-| [`emgena/code_reasoning_python_generator_exhaust_guard_teaser`](https://huggingface.co/datasets/emgena/code_reasoning_python_generator_exhaust_guard_teaser) | `code` | 7.0 | pending_review |
-| [`Throwedworldwide-del/glm5-flash-function-calling-1k`](https://huggingface.co/datasets/Throwedworldwide-del/glm5-flash-function-calling-1k) | `tool` | 9.0 | pending_review |
+| [`LumiOpen/synth-long-context-SFT`](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT) | `long_context` | 9.0 | pending_review |
+| [`benzoin16/jee-main-math-reasoning-sft`](https://huggingface.co/datasets/benzoin16/jee-main-math-reasoning-sft) | `math` | 11.0 | pending_review |
+| [`nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1) | `tool` | 11.5 | pending_review |
+| [`datapointai/multi-step-image-edit-human-preferences-475k`](https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k) | `preference` | 13.5 | pending_review |
 
 ## 错误与限制
 
