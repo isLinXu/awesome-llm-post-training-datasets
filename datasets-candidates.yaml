@@ -1,5 +1,5 @@
 schema_version: '1.0'
-generated_at: '2026-12-23T21:58:17Z'
+generated_at: '2026-12-24T22:01:19Z'
 policy:
   default_status: pending_review
   auto_training_allowed: false
@@ -11,14 +11,14 @@ policy:
   - 加入 datasets-list.yaml 后通过完整性校验
 candidates:
 - first_seen_at: '2026-11-11T23:29:53Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: 96kevinli29/Multilingual-Math-Reasoning-Eval
     url: https://huggingface.co/datasets/96kevinli29/Multilingual-Math-Reasoning-Eval
     last_modified: '2026-12-05T21:51:58.000Z'
     sha: 85b7d0bc02b7da7328eca1f1fe2153e8971ebd92
-    downloads: 394
+    downloads: 373
     likes: 0
     gated: false
     private: false
@@ -87,7 +87,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 42
+  seen_count: 43
   status: pending_review
   suggested_categories:
   - category: math
@@ -129,14 +129,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/96kevinli29/Multilingual-Math-Reasoning-Eval
 - first_seen_at: '2026-12-15T13:20:29Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: AJ-Gonzalez/reasoning-code-plus-sec-ds41-1214
     url: https://huggingface.co/datasets/AJ-Gonzalez/reasoning-code-plus-sec-ds41-1214
     last_modified: '2026-12-14T15:42:07.000Z'
     sha: b533e14b621c8c4426a4eeb7fbbe57989ab283d1
-    downloads: 103
+    downloads: 115
     likes: 1
     gated: false
     private: false
@@ -192,7 +192,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 6.5
-  seen_count: 10
+  seen_count: 11
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -210,14 +210,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/AJ-Gonzalez/reasoning-code-plus-sec-ds41-1214
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning
     url: https://huggingface.co/datasets/AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning
     last_modified: '2026-11-02T07:37:08.000Z'
     sha: 6ff7d9a0ec38f46fcd408907328f99e77609820a
-    downloads: 90
+    downloads: 95
     likes: 19
     gated: false
     private: false
@@ -256,7 +256,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 15.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -274,8 +274,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-javascript
     url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-javascript
@@ -324,7 +324,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -348,14 +348,14 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-javascript
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-python
     url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-python
     last_modified: '2026-03-10T05:30:40.000Z'
     sha: 0196647557163c279997e70d7d41426144aa28b4
-    downloads: 180
+    downloads: 177
     likes: 0
     gated: false
     private: false
@@ -398,7 +398,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -421,37 +421,15 @@ candidates:
       location: body
   suggested_category: agent_search
   url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-python
-- repo_id: ArxhAI/math-reasoning-collection
-  url: https://huggingface.co/datasets/ArxhAI/math-reasoning-collection
-  status: pending_review
-  first_seen_at: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
-  suggested_category: math
-  score: 11.5
-  suggested_categories:
-  - category: math
-    score: 11.5
-    matched:
-    - keyword: math reasoning
-      strength: strong
-      location: title
-    - keyword: math
-      strength: medium
-      location: title
-    - keyword: gsm8k
-      strength: medium
-      location: body
-    - keyword: reasoning
-      strength: weak
-      location: title
-  queries:
-  - math reasoning
+- first_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ArxhAI/math-reasoning-collection
     url: https://huggingface.co/datasets/ArxhAI/math-reasoning-collection
     last_modified: '2026-12-23T05:08:25.000Z'
     sha: abcaaa2dde5063908d9157910ee87e6acc61abe6
-    downloads: 34
+    downloads: 72
     likes: 1
     gated: false
     private: false
@@ -484,17 +462,39 @@ candidates:
       size_categories:
       - n<1K
       pretty_name: Math Reasoning Collection
+  queries:
+  - math reasoning
+  repo_id: ArxhAI/math-reasoning-collection
   review:
     text_modality_confirmed: false
     license_approved: false
     revision_pinned: false
     decontaminated: false
     sample_inspected: false
-  seen_count: 1
-  last_counted_run: '2026-12-23T21:58:17Z'
+  score: 11.5
+  seen_count: 2
+  status: pending_review
+  suggested_categories:
+  - category: math
+    score: 11.5
+    matched:
+    - keyword: math reasoning
+      strength: strong
+      location: title
+    - keyword: math
+      strength: medium
+      location: title
+    - keyword: gsm8k
+      strength: medium
+      location: body
+    - keyword: reasoning
+      strength: weak
+      location: title
+  suggested_category: math
+  url: https://huggingface.co/datasets/ArxhAI/math-reasoning-collection
 - first_seen_at: '2026-11-12T22:45:59Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: BH-Language-AI/bs-agent-function-calling-v01
     url: https://huggingface.co/datasets/BH-Language-AI/bs-agent-function-calling-v01
@@ -539,7 +539,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 40
+  seen_count: 41
   status: pending_review
   suggested_categories:
   - category: tool
@@ -699,14 +699,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/BeardedMonster/glaive-function-calling-v2
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Benthemen1999/glm-5.3-flash-function-calling-multiturn
     url: https://huggingface.co/datasets/Benthemen1999/glm-5.3-flash-function-calling-multiturn
     last_modified: '2026-12-19T01:47:42.000Z'
     sha: 6ca3330d2ca1795cb40cee3db56c008dc4b28897
-    downloads: 85
+    downloads: 94
     likes: 0
     gated: false
     private: false
@@ -751,7 +751,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 6
+  seen_count: 7
   status: pending_review
   suggested_categories:
   - category: tool
@@ -1159,14 +1159,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/Davd-b01/thinkingcap-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: DuoNeural/cdm-reasoning-traces-v4
     url: https://huggingface.co/datasets/DuoNeural/cdm-reasoning-traces-v4
     last_modified: '2026-11-04T06:13:48.000Z'
     sha: 07a977a941d38539aa33b4c7eff98d63a7ae7d79
-    downloads: 45
+    downloads: 46
     likes: 0
     gated: false
     private: false
@@ -1210,7 +1210,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -1234,14 +1234,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/DuoNeural/cdm-reasoning-traces-v4
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: EastonS/conlang-reasoning-traces
     url: https://huggingface.co/datasets/EastonS/conlang-reasoning-traces
     last_modified: '2026-12-11T06:10:37.000Z'
     sha: b5eedc080a69e195be304ccb563ee91f522f7b5a
-    downloads: 218
+    downloads: 223
     likes: 1
     gated: false
     private: false
@@ -1286,7 +1286,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -1304,14 +1304,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/EastonS/conlang-reasoning-traces
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: EngineeringWithJay/qwen4-function-calling-synthetic
     url: https://huggingface.co/datasets/EngineeringWithJay/qwen4-function-calling-synthetic
     last_modified: '2026-12-06T12:18:35.000Z'
     sha: 3646a43af6088292cb76e3977980f6a14fa1a13c
-    downloads: 107
+    downloads: 108
     likes: 0
     gated: false
     private: false
@@ -1337,7 +1337,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: tool
@@ -1406,14 +1406,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/Entity-27th/odin-c1-code-reasoning-mix
 - first_seen_at: '2026-12-17T21:17:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: FlaneAI/Claude-Code-Opus-5.5-Reasoning-summaries-Scientific-Research-Agents
     url: https://huggingface.co/datasets/FlaneAI/Claude-Code-Opus-5.5-Reasoning-summaries-Scientific-Research-Agents
     last_modified: '2026-12-17T14:01:08.000Z'
     sha: 4277742e1d9592a30decf2f2c1185bdfb9d9a77d
-    downloads: 170
+    downloads: 181
     likes: 0
     gated: false
     private: false
@@ -1462,7 +1462,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 7
+  seen_count: 8
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -1595,14 +1595,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/FranckAbgrall/glm53-flash-function-calling
 - first_seen_at: '2026-11-14T21:33:04Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/JetBrains-Research__agent-trajectories-swe-bench-test-minus-verified
     url: https://huggingface.co/datasets/HYUKI5/JetBrains-Research__agent-trajectories-swe-bench-test-minus-verified
     last_modified: '2026-11-14T02:41:57.000Z'
     sha: c037b69209b813bbbf192a4595f06892095484a2
-    downloads: 204
+    downloads: 202
     likes: 0
     gated: false
     private: false
@@ -1653,7 +1653,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 39
+  seen_count: 40
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -1671,14 +1671,14 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/HYUKI5/JetBrains-Research__agent-trajectories-swe-bench-test-minus-verified
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/Kwai-Klear__SWE-smith-mini_swe_agent_plus-trajectories-66k
     url: https://huggingface.co/datasets/HYUKI5/Kwai-Klear__SWE-smith-mini_swe_agent_plus-trajectories-66k
     last_modified: '2026-11-16T11:37:30.000Z'
     sha: ba3704c1e29c5f338d183dd56a04127511d243fa
-    downloads: 452
+    downloads: 444
     likes: 0
     gated: false
     private: false
@@ -1719,7 +1719,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 37
+  seen_count: 38
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -1814,14 +1814,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/NousResearch__hermes-function-calling-v1
 - first_seen_at: '2026-11-11T23:29:53Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/SWE-Factory__DeepSWE-Agent-Kimi-K2-Trajectories-2.8K
     url: https://huggingface.co/datasets/HYUKI5/SWE-Factory__DeepSWE-Agent-Kimi-K2-Trajectories-2.8K
     last_modified: '2026-11-12T07:12:50.000Z'
     sha: 0c9922f0874486a0c1573fb731349cf8fc7be53b
-    downloads: 122
+    downloads: 118
     likes: 0
     gated: false
     private: false
@@ -1862,7 +1862,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 42
+  seen_count: 43
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -2016,14 +2016,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/gorilla-llm__Berkeley-Function-Calling-Leaderboard
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/lambda__hermes-agent-reasoning-traces
     url: https://huggingface.co/datasets/HYUKI5/lambda__hermes-agent-reasoning-traces
     last_modified: '2026-11-16T11:38:50.000Z'
     sha: 5d62e052eeef7c27ac6f09b515f61784034bc31f
-    downloads: 238
+    downloads: 249
     likes: 0
     gated: false
     private: false
@@ -2074,7 +2074,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 37
+  seen_count: 38
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -2237,14 +2237,14 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/HYUKI5/lmsys__lmsys-arena-human-preference-55k
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/nebius__SWE-agent-trajectories
     url: https://huggingface.co/datasets/HYUKI5/nebius__SWE-agent-trajectories
     last_modified: '2026-11-16T11:08:06.000Z'
     sha: 405cfb7abb8aaa5a937c070cfde5cc9ed1361b86
-    downloads: 136
+    downloads: 132
     likes: 0
     gated: false
     private: false
@@ -2287,7 +2287,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 37
+  seen_count: 38
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -2371,14 +2371,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-RL-Agentic-Function-Calling-Pivot-v1
 - first_seen_at: '2026-11-18T23:25:18Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
     url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
     last_modified: '2026-11-18T20:40:57.000Z'
     sha: 9ba84f74a08cb8f00789b3d119b2c40a74a8520f
-    downloads: 147
+    downloads: 146
     likes: 0
     gated: false
     private: false
@@ -2420,7 +2420,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.5
-  seen_count: 35
+  seen_count: 36
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -2441,14 +2441,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
 - first_seen_at: '2026-11-18T23:25:18Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
     url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
     last_modified: '2026-11-18T20:45:33.000Z'
     sha: 98ef7e14b35913f85844961f53fdef8a9ff11f6b
-    downloads: 58
+    downloads: 56
     likes: 0
     gated: false
     private: false
@@ -2505,7 +2505,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.5
-  seen_count: 35
+  seen_count: 36
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -2529,16 +2529,17 @@ candidates:
   last_counted_run: '2026-12-23T21:58:17Z'
   last_seen_at: '2026-12-23T21:58:17Z'
   metadata:
-    repo_id: Hemgg/non-math-reasoning-1m
-    url: https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m
-    last_modified: '2026-11-03T08:13:59.000Z'
-    sha: ac2656d373072a77e07acea8ebcd24419c309ca0
-    downloads: 21
-    likes: 0
-    gated: false
-    private: false
+    card_data: {}
     disabled: false
+    downloads: 21
+    gated: false
+    last_modified: '2026-11-03T08:13:59.000Z'
     license: null
+    likes: 0
+    private: false
+    repo_id: Hemgg/non-math-reasoning-1m
+    sha: ac2656d373072a77e07acea8ebcd24419c309ca0
+    siblings_count: 0
     tags:
     - format:json
     - library:datasets
@@ -2548,44 +2549,43 @@ candidates:
     - modality:text
     - region:us
     - size_categories:1M<n<10M
-    siblings_count: 0
-    card_data: {}
+    url: https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m
   queries:
   - math reasoning
   repo_id: Hemgg/non-math-reasoning-1m
   review:
-    text_modality_confirmed: false
+    decontaminated: false
     license_approved: false
     revision_pinned: false
-    decontaminated: false
     sample_inspected: false
+    text_modality_confirmed: false
   score: 10.0
   seen_count: 44
   status: pending_review
   suggested_categories:
   - category: math
-    score: 10.0
     matched:
     - keyword: math reasoning
+      location: title
       strength: strong
-      location: title
     - keyword: math
+      location: title
       strength: medium
-      location: title
     - keyword: reasoning
-      strength: weak
       location: title
+      strength: weak
+    score: 10.0
   suggested_category: math
   url: https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: IFM/Code-Reasoning
     url: https://huggingface.co/datasets/IFM/Code-Reasoning
     last_modified: '2026-09-02T07:01:01.000Z'
     sha: e971bd7801485b24bb217dcde9d46f4bad42ea00
-    downloads: 77844
+    downloads: 76718
     likes: 79
     gated: false
     private: false
@@ -2622,7 +2622,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: code
@@ -2717,14 +2717,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/IFM/Math-Reasoning
 - first_seen_at: '2026-11-22T22:30:27Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ITLL/deep-reasoning-traces
     url: https://huggingface.co/datasets/ITLL/deep-reasoning-traces
     last_modified: '2026-11-22T21:52:01.000Z'
     sha: 15dbb6c2cd1f3c542c2ca06ce3e703f278d414fe
-    downloads: 93
+    downloads: 86
     likes: 1
     gated: false
     private: false
@@ -2767,7 +2767,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 15.0
-  seen_count: 31
+  seen_count: 32
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -2841,14 +2841,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Ilia2003Mah/open-math-reasoning-cot-clean-v2
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: KrynexLabs/KrynexAI-Code-Reasoning-60k
     url: https://huggingface.co/datasets/KrynexLabs/KrynexAI-Code-Reasoning-60k
     last_modified: '2026-12-10T15:13:29.000Z'
     sha: a189927419f24db08030493700ad5b1f4d25c530
-    downloads: 212
+    downloads: 215
     likes: 1
     gated: false
     private: false
@@ -2888,7 +2888,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: code
@@ -2903,14 +2903,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/KrynexLabs/KrynexAI-Code-Reasoning-60k
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: KrynexLabs/KrynexAI-Math-Logic-Reasoning-55k
     url: https://huggingface.co/datasets/KrynexLabs/KrynexAI-Math-Logic-Reasoning-55k
     last_modified: '2026-12-11T07:57:36.000Z'
     sha: 9f84d31741616d1f2a6fd9b31d49de136624c477
-    downloads: 205
+    downloads: 212
     likes: 1
     gated: false
     private: false
@@ -2958,7 +2958,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 8.5
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: math
@@ -3063,14 +3063,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/Lab-MSP/comparative-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: LexyJawa/Code-Reasoning
     url: https://huggingface.co/datasets/LexyJawa/Code-Reasoning
     last_modified: '2026-09-18T12:20:45.000Z'
     sha: a4d5754247599ba11da7d042b122b48466b137b7
-    downloads: 2065
+    downloads: 1971
     likes: 0
     gated: false
     private: false
@@ -3107,7 +3107,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: code
@@ -3182,14 +3182,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/Lucien-shark/Linny-Code-Reasoning-Shrunken
 - first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: LumiOpen/synth-long-context-SFT
     url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
     last_modified: '2026-12-15T18:40:41.000Z'
     sha: 1a930b825ea290ad1bcd322b1a60dfab1263f53b
-    downloads: 1034
+    downloads: 1639
     likes: 1
     gated: false
     private: false
@@ -3227,7 +3227,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 16
+  seen_count: 17
   status: pending_review
   suggested_categories:
   - category: long_context
@@ -3360,14 +3360,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MaksKroha/capgemini-deepseek-math-reasoning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: MarshootLab/beam-verified-reasoning-traces
     url: https://huggingface.co/datasets/MarshootLab/beam-verified-reasoning-traces
     last_modified: '2026-10-27T18:12:49.000Z'
     sha: 651d27e5295632f4d9694fcbbbd55f6dfb1bc9ce
-    downloads: 1306
+    downloads: 1251
     likes: 2
     gated: false
     private: false
@@ -3414,7 +3414,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -3432,14 +3432,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/MarshootLab/beam-verified-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: MatouK98/math_rlvr_filtered_audited
     url: https://huggingface.co/datasets/MatouK98/math_rlvr_filtered_audited
     last_modified: '2026-11-04T08:55:45.000Z'
     sha: 40b7c1ccd98f5eb70e91b148e5ee7819429111a6
-    downloads: 522
+    downloads: 427
     likes: 1
     gated: false
     private: false
@@ -3479,7 +3479,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -3568,8 +3568,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/MiaKim/math-rlvr-mini-sa-smollm2-0.4b-v3
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: MrDomirr/Math-Reasoning-RU-EN-10K
     url: https://huggingface.co/datasets/MrDomirr/Math-Reasoning-RU-EN-10K
@@ -3615,7 +3615,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 14.5
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: math
@@ -3639,14 +3639,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MrDomirr/Math-Reasoning-RU-EN-10K
 - first_seen_at: '2026-11-29T23:11:08Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: MrDomirr/math-reasoning-ru-en
     url: https://huggingface.co/datasets/MrDomirr/math-reasoning-ru-en
     last_modified: '2026-11-30T08:02:25.000Z'
     sha: 9ea7c95516efcb2605d063b7042b10391f47317a
-    downloads: 347
+    downloads: 353
     likes: 3
     gated: false
     private: false
@@ -3687,7 +3687,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 24
+  seen_count: 25
   status: pending_review
   suggested_categories:
   - category: math
@@ -3714,14 +3714,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MrDomirr/math-reasoning-ru-en
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Neurips-2026-MLIntern-Repro/neurips26-explainer-reasoning-traces-2601.23163-outputs
     url: https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/neurips26-explainer-reasoning-traces-2601.23163-outputs
     last_modified: '2026-12-02T00:33:39.000Z'
     sha: b889ea5be25c7a3d3db0793b93bccf5a7469310c
-    downloads: 155
+    downloads: 164
     likes: 0
     gated: false
     private: false
@@ -3741,7 +3741,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -3824,14 +3824,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Offlin33er/glm-5.3-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: OpenFormosa/barbet-long-context-sft
     url: https://huggingface.co/datasets/OpenFormosa/barbet-long-context-sft
     last_modified: '2026-11-05T05:14:30.000Z'
     sha: a5a7ba51e3d8b857668501ec67ca5d63a30728b5
-    downloads: 80112
+    downloads: 78830
     likes: 3
     gated: false
     private: false
@@ -3878,7 +3878,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: long_context
@@ -3893,14 +3893,14 @@ candidates:
   suggested_category: long_context
   url: https://huggingface.co/datasets/OpenFormosa/barbet-long-context-sft
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
     url: https://huggingface.co/datasets/OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
     last_modified: '2026-09-08T13:16:13.000Z'
     sha: 0bd71caa7a933f49c2607b5655b0ef25dfc8536b
-    downloads: 505
+    downloads: 520
     likes: 0
     gated: false
     private: false
@@ -3929,7 +3929,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -3993,14 +3993,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Phettae/function-tool-calling-claude
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PlumbDataset/plumb-reasoning-traces
     url: https://huggingface.co/datasets/PlumbDataset/plumb-reasoning-traces
     last_modified: '2026-12-16T04:30:02.000Z'
     sha: e5c14f99672b4f04730112162b89bde5dc6d5f21
-    downloads: 633
+    downloads: 660
     likes: 2
     gated: false
     private: false
@@ -4043,7 +4043,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -4082,14 +4082,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/PlumbDataset/plumb-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PoSTMEDIA/rosetta-ko-code-synth-rlvr
     url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-code-synth-rlvr
     last_modified: '2026-09-11T15:28:53.000Z'
     sha: cec3d8f2ea6e518deed4a6e7faeceacb4ad4c545
-    downloads: 25
+    downloads: 24
     likes: 0
     gated: auto
     private: false
@@ -4132,7 +4132,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -4153,14 +4153,14 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-code-synth-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PoSTMEDIA/rosetta-ko-instruction-following-synth-rlvr
     url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-rlvr
     last_modified: '2026-09-11T15:29:06.000Z'
     sha: f7333d12f89f85249d1a73831d6ebf482cd7c146
-    downloads: 71
+    downloads: 69
     likes: 0
     gated: auto
     private: false
@@ -4204,7 +4204,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -4222,14 +4222,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-rlvr
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PoSTMEDIA/rosetta-ko-instruction-following-synth-sft
     url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft
     last_modified: '2026-09-11T15:29:07.000Z'
     sha: e015bf3f675ce33808970f3af6580a467629751f
-    downloads: 137
+    downloads: 141
     likes: 0
     gated: auto
     private: false
@@ -4275,7 +4275,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -4293,14 +4293,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PoSTMEDIA/rosetta-ko-instruction-following-synth-sft-think
     url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft-think
     last_modified: '2026-09-11T15:29:08.000Z'
     sha: 0c1ecfebeeec051b0ba84b5b0dc1e92f8fa2cc20
-    downloads: 45
+    downloads: 44
     likes: 0
     gated: auto
     private: false
@@ -4344,7 +4344,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -4362,14 +4362,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft-think
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PoSTMEDIA/rosetta-ko-math-synth-rlvr
     url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-math-synth-rlvr
     last_modified: '2026-09-11T15:29:20.000Z'
     sha: 440ddbb9b426f7a7cb38295f590c0f40fd1ee889
-    downloads: 124
+    downloads: 47
     likes: 0
     gated: auto
     private: false
@@ -4406,7 +4406,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -4424,14 +4424,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-math-synth-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ProCreations/Beam-Reasoning-Traces
     url: https://huggingface.co/datasets/ProCreations/Beam-Reasoning-Traces
     last_modified: '2026-11-02T01:29:15.000Z'
     sha: 318a5ceb102d10a2c55694f1d05faa65bca5f353
-    downloads: 718
+    downloads: 702
     likes: 6
     gated: false
     private: false
@@ -4479,7 +4479,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -4503,14 +4503,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/ProCreations/Beam-Reasoning-Traces
 - first_seen_at: '2026-12-16T08:05:05Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: PrometheusML1256/hermes-function-calling-v1-curated
     url: https://huggingface.co/datasets/PrometheusML1256/hermes-function-calling-v1-curated
     last_modified: '2026-12-15T21:59:06.000Z'
     sha: 140c6596be02c8fd63da1f25ba9ec809d5065b4b
-    downloads: 135
+    downloads: 142
     likes: 1
     gated: false
     private: false
@@ -4603,7 +4603,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 14.5
-  seen_count: 9
+  seen_count: 10
   status: pending_review
   suggested_categories:
   - category: tool
@@ -4648,14 +4648,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/PrometheusML1256/hermes-function-calling-v1-curated
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Raftico/instructional-dialogues-multilingual
     url: https://huggingface.co/datasets/Raftico/instructional-dialogues-multilingual
     last_modified: '2025-06-14T18:32:16.000Z'
     sha: 11ddda73e515ed0f936091ba02215cf4b6e2f2af
-    downloads: 122
+    downloads: 159
     likes: 2
     gated: false
     private: false
@@ -4695,7 +4695,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -4928,14 +4928,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/SPAISS6F1/spai-ss6-corpus-thai-instruction-sft-suraponn
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: SZLHOLDINGS/ancient-math-reasoning-sft-v1
     url: https://huggingface.co/datasets/SZLHOLDINGS/ancient-math-reasoning-sft-v1
-    last_modified: '2026-12-21T19:32:55.000Z'
-    sha: 5b25a3e3562699767bc3312e858baa02d2d1131e
-    downloads: 684
+    last_modified: '2026-12-24T13:22:37.000Z'
+    sha: a29bec92144309b4d035f1cb684ca99921713476
+    downloads: 667
     likes: 0
     gated: false
     private: false
@@ -4963,7 +4963,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: math
@@ -4984,8 +4984,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/SZLHOLDINGS/ancient-math-reasoning-sft-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: SalutefaceAAC/chain-of-thought-reasoning-traces
     url: https://huggingface.co/datasets/SalutefaceAAC/chain-of-thought-reasoning-traces
@@ -5039,7 +5039,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 15.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -5057,14 +5057,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/SalutefaceAAC/chain-of-thought-reasoning-traces
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Samreth/math-reasoning-distillation-data
     url: https://huggingface.co/datasets/Samreth/math-reasoning-distillation-data
     last_modified: '2026-12-05T17:57:52.000Z'
     sha: 6291ad628c99cdb3444356ad85a3b62b84ab9835
-    downloads: 159
+    downloads: 170
     likes: 0
     gated: false
     private: false
@@ -5092,7 +5092,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 19
+  seen_count: 20
   status: pending_review
   suggested_categories:
   - category: math
@@ -5110,14 +5110,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-distillation-data
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Samreth/math-reasoning-eval-results
     url: https://huggingface.co/datasets/Samreth/math-reasoning-eval-results
     last_modified: '2026-12-08T15:22:45.000Z'
     sha: 8cc9a75be87b78f191f5f723a1c9802088f0a2e7
-    downloads: 438
+    downloads: 444
     likes: 0
     gated: false
     private: false
@@ -5137,7 +5137,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: math
@@ -5155,14 +5155,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-eval-results
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Samreth/math-reasoning-teacher-traces-v3
     url: https://huggingface.co/datasets/Samreth/math-reasoning-teacher-traces-v3
     last_modified: '2026-12-05T21:33:34.000Z'
     sha: 4b2d5ee1f881ee31a88b3b0e5181d241a53f5193
-    downloads: 120
+    downloads: 146
     likes: 0
     gated: false
     private: false
@@ -5183,7 +5183,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: math
@@ -5201,14 +5201,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-teacher-traces-v3
 - first_seen_at: '2026-11-24T03:21:52Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ScalarPrime/math-reasoning-traces-100
     url: https://huggingface.co/datasets/ScalarPrime/math-reasoning-traces-100
     last_modified: '2026-11-24T03:20:48.000Z'
     sha: 7d22eb31ba9edc8366160bce0287978a0d870056
-    downloads: 107
+    downloads: 82
     likes: 0
     gated: false
     private: false
@@ -5256,7 +5256,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 30
+  seen_count: 31
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -5349,14 +5349,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Sergiogpn/glm5.3-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Snaseem2026/synthetic-multilingual-instructions
     url: https://huggingface.co/datasets/Snaseem2026/synthetic-multilingual-instructions
     last_modified: '2026-01-14T11:27:09.000Z'
     sha: a15f62ba9b7edc2284e7d83659161b363874a619
-    downloads: 121
+    downloads: 120
     likes: 0
     gated: false
     private: false
@@ -5414,7 +5414,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -5668,14 +5668,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-currency-exchange
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: SoniciumQuantumLab/function-calling-email-drafting
     url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-email-drafting
     last_modified: '2026-11-30T19:21:18.000Z'
     sha: f9ff7db65478fddffe9af053bfd41d0ceb85d463
-    downloads: 84
+    downloads: 87
     likes: 0
     gated: false
     private: false
@@ -5723,7 +5723,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: tool
@@ -5750,16 +5750,23 @@ candidates:
   last_counted_run: '2026-12-23T21:58:17Z'
   last_seen_at: '2026-12-23T21:58:17Z'
   metadata:
-    repo_id: SoniciumQuantumLab/function-calling-event-ticketing
-    url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-event-ticketing
-    last_modified: '2026-11-30T19:20:26.000Z'
-    sha: 9afbccbb4b60186c8599fd8f19f8c0c1cf36ad1f
-    downloads: 72
-    likes: 0
-    gated: false
-    private: false
+    card_data:
+      language:
+      - en
+      license: cc-by-nc-sa-4.0
+      pretty_name: 'Function-Calling SFT: Event Ticketing Tools'
+      task_categories:
+      - text-generation
     disabled: false
+    downloads: 72
+    gated: false
+    last_modified: '2026-11-30T19:20:26.000Z'
     license: cc-by-nc-sa-4.0
+    likes: 0
+    private: false
+    repo_id: SoniciumQuantumLab/function-calling-event-ticketing
+    sha: 9afbccbb4b60186c8599fd8f19f8c0c1cf36ad1f
+    siblings_count: 0
     tags:
     - artificial-intelligence
     - business
@@ -5784,45 +5791,38 @@ candidates:
     - task_categories:text-generation
     - text-generation
     - tool-use
-    siblings_count: 0
-    card_data:
-      language:
-      - en
-      license: cc-by-nc-sa-4.0
-      task_categories:
-      - text-generation
-      pretty_name: 'Function-Calling SFT: Event Ticketing Tools'
+    url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-event-ticketing
   queries:
   - function calling
   repo_id: SoniciumQuantumLab/function-calling-event-ticketing
   review:
-    text_modality_confirmed: false
+    decontaminated: false
     license_approved: false
     revision_pinned: false
-    decontaminated: false
     sample_inspected: false
+    text_modality_confirmed: false
   score: 12.0
   seen_count: 23
   status: pending_review
   suggested_categories:
   - category: tool
-    score: 12.0
     matched:
     - keyword: function calling
+      location: title
       strength: strong
-      location: title
     - keyword: function call
-      strength: medium
       location: title
+      strength: medium
     - keyword: tool use
+      location: body
       strength: medium
-      location: body
     - keyword: agent
-      strength: weak
       location: body
-    - keyword: sft
       strength: weak
+    - keyword: sft
       location: title
+      strength: weak
+    score: 12.0
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-event-ticketing
 - first_seen_at: '2026-12-01T07:46:15Z'
@@ -6853,14 +6853,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-tutoring-session
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: SoniciumQuantumLab/function-calling-utility-bill
     url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-utility-bill
     last_modified: '2026-11-30T19:20:26.000Z'
     sha: d4e89fee744e9c13e3affe967ac6967a54c46546
-    downloads: 72
+    downloads: 81
     likes: 0
     gated: false
     private: false
@@ -6908,7 +6908,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: tool
@@ -7011,14 +7011,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-video-queue
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: SoniciumQuantumLab/function-calling-vpn-service
     url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-vpn-service
     last_modified: '2026-11-30T19:21:19.000Z'
     sha: 76c046db05122854e6ddcd54e89bda524093f5f2
-    downloads: 68
+    downloads: 69
     likes: 0
     gated: false
     private: false
@@ -7066,7 +7066,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: tool
@@ -7090,8 +7090,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-vpn-service
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Stralb/adversarial-swe-agents
     url: https://huggingface.co/datasets/Stralb/adversarial-swe-agents
@@ -7125,7 +7125,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -7194,14 +7194,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SwapnilS-15/xlam-function-calling-59k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ThanThoai9x/multilingual-instruction-emotion-voice
     url: https://huggingface.co/datasets/ThanThoai9x/multilingual-instruction-emotion-voice
     last_modified: '2025-05-12T16:30:00.000Z'
     sha: c539b2549581a6c12fe803151009830b7f4b0c87
-    downloads: 47
+    downloads: 53
     likes: 1
     gated: manual
     private: false
@@ -7229,7 +7229,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -7250,8 +7250,8 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/ThanThoai9x/multilingual-instruction-emotion-voice
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: Throwedworldwide-del/glm5-flash-function-calling-1k
     url: https://huggingface.co/datasets/Throwedworldwide-del/glm5-flash-function-calling-1k
@@ -7284,7 +7284,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 17
+  seen_count: 18
   status: pending_review
   suggested_categories:
   - category: tool
@@ -7376,8 +7376,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Uunan/turkish-math-reasoning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ZhengLiu33/pii_instruction_dataset_multilingual
     url: https://huggingface.co/datasets/ZhengLiu33/pii_instruction_dataset_multilingual
@@ -7410,7 +7410,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -7476,14 +7476,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/abdurrehman456/combined-r1-code-reasoning-dataset
 - first_seen_at: '2026-11-13T22:41:41Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ai4he/procedural-math-reasoning-robustness
     url: https://huggingface.co/datasets/ai4he/procedural-math-reasoning-robustness
     last_modified: '2026-11-12T22:53:00.000Z'
     sha: c98c6c050d7d083da0c679dcc00a1f4e084d2d6a
-    downloads: 106
+    downloads: 105
     likes: 0
     gated: false
     private: false
@@ -7524,7 +7524,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.5
-  seen_count: 40
+  seen_count: 41
   status: pending_review
   suggested_categories:
   - category: math
@@ -7545,14 +7545,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/ai4he/procedural-math-reasoning-robustness
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: akhilgautam/hermes-function-calling-v1
     url: https://huggingface.co/datasets/akhilgautam/hermes-function-calling-v1
     last_modified: '2026-12-13T15:10:18.000Z'
     sha: 4ddd4b580431540be08fc25d1a5a2a5a10fdeb2d
-    downloads: 132
+    downloads: 134
     likes: 1
     gated: false
     private: false
@@ -7595,7 +7595,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: tool
@@ -7616,26 +7616,19 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/akhilgautam/hermes-function-calling-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-22T22:06:21Z'
-  last_seen_at: '2026-12-22T22:06:21Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
-    card_data:
-      language:
-      - en
-      - pt
-      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 62
-    gated: false
-    last_modified: '2026-06-30T09:23:38.000Z'
-    license: null
-    likes: 0
-    private: false
     repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+    url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+    last_modified: '2026-06-30T09:23:38.000Z'
     sha: da4a72bd04ce6adb87ceb6bd845ca113ca170e4b
-    siblings_count: 0
+    downloads: 67
+    likes: 0
+    gated: false
+    private: false
+    disabled: false
+    license: null
     tags:
     - arxiv:2603.26511
     - format:json
@@ -7649,38 +7642,45 @@ candidates:
     - region:eu
     - size_categories:10K<n<100K
     - task_categories:text-generation
-    url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+    siblings_count: 0
+    card_data:
+      language:
+      - en
+      - pt
+      task_categories:
+      - text-generation
+      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2
   queries:
   - instruction sft
   repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
   review:
-    decontaminated: false
+    text_modality_confirmed: false
     license_approved: false
     revision_pinned: false
+    decontaminated: false
     sample_inspected: false
-    text_modality_confirmed: false
   score: 16.0
-  seen_count: 43
+  seen_count: 44
   status: pending_review
   suggested_categories:
   - category: general_sft
+    score: 16.0
     matched:
     - keyword: instruction following
-      location: title
       strength: strong
+      location: title
     - keyword: supervised fine tuning
-      location: body
       strength: strong
+      location: body
     - keyword: instruction
-      location: title
       strength: medium
+      location: title
     - keyword: chat
-      location: title
       strength: medium
-    - keyword: llm
       location: title
+    - keyword: llm
       strength: weak
-    score: 16.0
+      location: title
   suggested_category: general_sft
   url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
@@ -7754,14 +7754,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/amphora/math-intuition-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: antontuzovAI/swe-agent-successful-raw-1000
     url: https://huggingface.co/datasets/antontuzovAI/swe-agent-successful-raw-1000
     last_modified: '2026-09-23T11:59:01.000Z'
     sha: 5b611dee158951b231dd799721d44375e2aa3dac
-    downloads: 110
+    downloads: 114
     likes: 1
     gated: false
     private: false
@@ -7795,7 +7795,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -7952,14 +7952,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/ar0cket1/qwen3-30b-a3b-base-reasoning-sft-nemotron-math-v4-cot4k12k-500m-supervised
 - first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: aungkomyint/reasoning-traces-puzzles
     url: https://huggingface.co/datasets/aungkomyint/reasoning-traces-puzzles
     last_modified: '2026-11-28T19:34:18.000Z'
     sha: aedac3b3a8e938b1f332ec22109fd4bb59e86fc5
-    downloads: 847
+    downloads: 853
     likes: 0
     gated: false
     private: false
@@ -8011,7 +8011,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 25
+  seen_count: 26
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -8029,14 +8029,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/aungkomyint/reasoning-traces-puzzles
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: axiomorph-research/arena-human-preference-55k-weights-v1
     url: https://huggingface.co/datasets/axiomorph-research/arena-human-preference-55k-weights-v1
     last_modified: '2026-12-18T18:37:25.000Z'
     sha: bd1881021662948352878e95aaf4ce8760677d64
-    downloads: 57
+    downloads: 61
     likes: 0
     gated: false
     private: false
@@ -8079,7 +8079,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 6
+  seen_count: 7
   status: pending_review
   suggested_categories:
   - category: preference
@@ -8266,14 +8266,14 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/beatsprom/ai-code-generation-swe-agents-2026
 - first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: benzoin16/jee-main-math-reasoning-sft
     url: https://huggingface.co/datasets/benzoin16/jee-main-math-reasoning-sft
     last_modified: '2026-12-08T18:58:09.000Z'
     sha: 8c82b4ffa9954ce0678d151c8a46a29191c19882
-    downloads: 79
+    downloads: 80
     likes: 0
     gated: false
     private: false
@@ -8300,7 +8300,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 16
+  seen_count: 17
   status: pending_review
   suggested_categories:
   - category: math
@@ -8321,14 +8321,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/benzoin16/jee-main-math-reasoning-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits
     url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits
     last_modified: '2026-07-01T11:51:32.000Z'
     sha: 93cb14e4ad410af5d76481d72d749f819bca320e
-    downloads: 31
+    downloads: 33
     likes: 0
     gated: false
     private: false
@@ -8355,7 +8355,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -8376,14 +8376,14 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
     url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
     last_modified: '2026-07-01T11:52:54.000Z'
     sha: 46d129c8765bb612ba635c6b021ec6d75f83c600
-    downloads: 906
+    downloads: 921
     likes: 0
     gated: false
     private: false
@@ -8410,7 +8410,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -8504,14 +8504,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/birgermoell/medqa-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: birgermoell/oellm-code-rlvr
     url: https://huggingface.co/datasets/birgermoell/oellm-code-rlvr
     last_modified: '2026-08-24T06:46:14.000Z'
     sha: e1cae7711049e3b5ff021fb3e9c752424882998c
-    downloads: 135
+    downloads: 140
     likes: 0
     gated: false
     private: false
@@ -8560,7 +8560,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 17.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -8587,14 +8587,14 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/birgermoell/oellm-code-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: birgermoell/oellm-math-rlvr
     url: https://huggingface.co/datasets/birgermoell/oellm-math-rlvr
     last_modified: '2026-08-21T07:10:39.000Z'
     sha: 0ffc9d6dc82717c25733b3172f4dbd63e48bab68
-    downloads: 157
+    downloads: 158
     likes: 0
     gated: false
     private: false
@@ -8686,7 +8686,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 16.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -8731,14 +8731,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/birgermoell/oellm-math-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: bunnycore/code-reasoning-distillation
     url: https://huggingface.co/datasets/bunnycore/code-reasoning-distillation
     last_modified: '2026-11-17T23:30:43.000Z'
     sha: a4c54f22b51deb089f1f529f4ff164fe1a7da450
-    downloads: 164
+    downloads: 158
     likes: 1
     gated: false
     private: false
@@ -8781,7 +8781,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: code
@@ -8799,14 +8799,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/bunnycore/code-reasoning-distillation
 - first_seen_at: '2026-11-24T03:21:52Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: campobertin/financial-algorithmic-trading-function-calling
     url: https://huggingface.co/datasets/campobertin/financial-algorithmic-trading-function-calling
     last_modified: '2026-12-03T22:16:37.000Z'
     sha: 7191ca13b89cec6774745f007ebfa345c7ae7342
-    downloads: 136
+    downloads: 122
     likes: 0
     gated: false
     private: false
@@ -8850,7 +8850,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.5
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: tool
@@ -8942,14 +8942,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/closestfriend/glm-5.3-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: clyu/math_rlvr_filtered
     url: https://huggingface.co/datasets/clyu/math_rlvr_filtered
     last_modified: '2026-10-25T04:29:03.000Z'
     sha: c2c43ca628491152c81c4b71d4e2008d9a2d19e9
-    downloads: 319
+    downloads: 326
     likes: 0
     gated: false
     private: false
@@ -8991,7 +8991,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9027,14 +9027,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/clyu/math_rlvr_filtered
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini
     last_modified: '2026-10-15T05:58:03.000Z'
     sha: d90b58cb2db8c5682a1643f8ca26268094ef7ba6
-    downloads: 108
+    downloads: 110
     likes: 0
     gated: false
     private: false
@@ -9072,7 +9072,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 15.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9099,8 +9099,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini
 - first_seen_at: '2026-11-13T22:41:41Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-llama3-3.2b
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-llama3-3.2b
@@ -9144,7 +9144,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 40
+  seen_count: 41
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9162,14 +9162,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-llama3-3.2b
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v0
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v0
     last_modified: '2026-09-12T09:50:41.000Z'
     sha: 974caab63f5b18006ff42f06d09d181eafe8bb36
-    downloads: 175
+    downloads: 185
     likes: 0
     gated: false
     private: false
@@ -9196,7 +9196,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9214,14 +9214,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v1
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v1
     last_modified: '2026-09-12T09:52:45.000Z'
     sha: ca0773d3efc03a29e40232ac28f99502d3e54a4f
-    downloads: 185
+    downloads: 180
     likes: 0
     gated: false
     private: false
@@ -9248,7 +9248,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9266,14 +9266,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v2
     last_modified: '2026-09-12T09:54:18.000Z'
     sha: 3de73812072676843741d8dd8c32d6111380b0a1
-    downloads: 150
+    downloads: 165
     likes: 0
     gated: false
     private: false
@@ -9300,7 +9300,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9318,14 +9318,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v0
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v0
     last_modified: '2026-09-11T10:40:43.000Z'
     sha: c79a5c2ed455d4af3e891a4a6cab4ca137774c03
-    downloads: 148
+    downloads: 158
     likes: 0
     gated: false
     private: false
@@ -9352,7 +9352,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9370,14 +9370,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v1
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v1
     last_modified: '2026-09-11T10:42:54.000Z'
     sha: f171d789ff1b3ce003e571af3dc41b5ff7a14a56
-    downloads: 330
+    downloads: 345
     likes: 0
     gated: false
     private: false
@@ -9404,7 +9404,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9422,8 +9422,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v2
@@ -9456,7 +9456,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9474,14 +9474,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v0
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v0
     last_modified: '2026-09-17T14:22:13.000Z'
     sha: b4c789deb61e70dcf1051b7d021ba48d2f031c01
-    downloads: 175
+    downloads: 157
     likes: 0
     gated: false
     private: false
@@ -9508,7 +9508,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9526,14 +9526,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v1
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v1
     last_modified: '2026-09-17T14:24:02.000Z'
     sha: 9575c7b50c343085cca5fa8b9c6aa28c4aa4cf63
-    downloads: 191
+    downloads: 190
     likes: 0
     gated: false
     private: false
@@ -9560,7 +9560,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9578,14 +9578,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v2
     last_modified: '2026-09-17T14:26:22.000Z'
     sha: 972a81f02c0f4ab8c215ee6537e6548fe737904e
-    downloads: 107
+    downloads: 114
     likes: 0
     gated: false
     private: false
@@ -9612,7 +9612,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9630,14 +9630,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-smollm2-0.1b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.1b-v2
     last_modified: '2026-09-03T09:13:16.000Z'
     sha: 710dc7cf90cb0d19302a7c06eed3429a76ad2270
-    downloads: 166
+    downloads: 176
     likes: 0
     gated: false
     private: false
@@ -9664,7 +9664,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9682,14 +9682,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.1b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-smollm2-0.4b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.4b-v2
     last_modified: '2026-09-03T09:13:20.000Z'
     sha: 3d49cd7ed5aa3b0959d98cf8b5d5ea1aa24af4ad
-    downloads: 84
+    downloads: 102
     likes: 1
     gated: false
     private: false
@@ -9716,7 +9716,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9734,14 +9734,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.4b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: cs-giung/math-rlvr-mini-smollm2-1.7b-v2
     url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-1.7b-v2
     last_modified: '2026-09-04T08:51:26.000Z'
     sha: 6e2b41eb0e956bc665ee158b3af96dae4f0f98cd
-    downloads: 156
+    downloads: 130
     likes: 0
     gated: false
     private: false
@@ -9768,7 +9768,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -9894,14 +9894,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/damjanovskia/open-code-reasoning-selected
 - first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: datapointai/multi-step-image-edit-human-preferences-475k
     url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
     last_modified: '2026-12-08T16:17:46.000Z'
     sha: bfa5bfd68bd80792476a938a2db84dc3b271a52e
-    downloads: 1533
+    downloads: 1590
     likes: 0
     gated: manual
     private: false
@@ -9960,7 +9960,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 16
+  seen_count: 17
   status: pending_review
   suggested_categories:
   - category: preference
@@ -9984,14 +9984,14 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: dawidmajewski/Nemotron-SFT-Instruction-Following-Chat-v4-Polish
     url: https://huggingface.co/datasets/dawidmajewski/Nemotron-SFT-Instruction-Following-Chat-v4-Polish
     last_modified: '2026-12-02T10:29:37.000Z'
     sha: 163e67cfd108211cdd8e65ea7c7e141b07f1238a
-    downloads: 288
+    downloads: 311
     likes: 1
     gated: false
     private: false
@@ -10026,7 +10026,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -10044,14 +10044,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/dawidmajewski/Nemotron-SFT-Instruction-Following-Chat-v4-Polish
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: djroytburg/legible-reasoning-traces
     url: https://huggingface.co/datasets/djroytburg/legible-reasoning-traces
     last_modified: '2026-11-06T07:01:54.000Z'
     sha: 1eebd7e2a34125a4e937536d57b3862a69d714ad
-    downloads: 98
+    downloads: 99
     likes: 0
     gated: manual
     private: false
@@ -10089,7 +10089,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -10107,14 +10107,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/djroytburg/legible-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: dkqkxx/chinese_instruction_sample
     url: https://huggingface.co/datasets/dkqkxx/chinese_instruction_sample
     last_modified: '2023-06-23T08:39:57.000Z'
     sha: 0a9c6ee37abaf6cbe0dda36d50093235ce32fe5b
-    downloads: 86
+    downloads: 84
     likes: 2
     gated: false
     private: false
@@ -10134,7 +10134,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: chinese
@@ -10152,14 +10152,14 @@ candidates:
   suggested_category: chinese
   url: https://huggingface.co/datasets/dkqkxx/chinese_instruction_sample
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: dlface/code_instructions_120k_alpaca_chinese
     url: https://huggingface.co/datasets/dlface/code_instructions_120k_alpaca_chinese
     last_modified: '2024-05-14T14:18:19.000Z'
     sha: 56e3369bc22b05bbb936768e50301aa61ff5e250
-    downloads: 145
+    downloads: 172
     likes: 2
     gated: false
     private: false
@@ -10186,7 +10186,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 6.0
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: code
@@ -10413,14 +10413,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/elpillin/local-llm-function-calling-json-sample
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_integer_overflow_bitshift_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_integer_overflow_bitshift_guard_teaser
     last_modified: '2026-12-05T08:40:40.000Z'
     sha: 53e122addbfc911a702dab16fad2572c898a12db
-    downloads: 62
+    downloads: 63
     likes: 0
     gated: false
     private: false
@@ -10454,7 +10454,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 19
+  seen_count: 20
   status: pending_review
   suggested_categories:
   - category: code
@@ -10469,14 +10469,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_integer_overflow_bitshift_guard_teaser
 - first_seen_at: '2026-12-04T23:56:58Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_mutable_default_arg_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_mutable_default_arg_guard_teaser
     last_modified: '2026-12-04T15:15:23.000Z'
     sha: 20602361aec1d510002613b8ac5875a35edde097
-    downloads: 72
+    downloads: 77
     likes: 0
     gated: false
     private: false
@@ -10510,7 +10510,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 20
+  seen_count: 21
   status: pending_review
   suggested_categories:
   - category: code
@@ -10525,14 +10525,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_mutable_default_arg_guard_teaser
 - first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_off_by_one_loop_bound_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_loop_bound_guard_teaser
     last_modified: '2026-11-28T09:10:11.000Z'
     sha: 74deb71d9d4242c83270b5fd65c011b1e700c0cd
-    downloads: 54
+    downloads: 55
     likes: 0
     gated: false
     private: false
@@ -10566,7 +10566,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 25
+  seen_count: 26
   status: pending_review
   suggested_categories:
   - category: code
@@ -10581,14 +10581,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_loop_bound_guard_teaser
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser
     last_modified: '2026-12-06T07:01:25.000Z'
     sha: 78414e4abf46ef463b4979a4718c98b1c1726618
-    downloads: 54
+    downloads: 58
     likes: 0
     gated: false
     private: false
@@ -10622,7 +10622,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: code
@@ -10637,14 +10637,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser
 - first_seen_at: '2026-12-15T13:20:29Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_dict_iteration_mut_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_dict_iteration_mut_teaser
     last_modified: '2026-12-15T07:04:22.000Z'
     sha: 9381753241269738c1feb925969380ce5991c30d
-    downloads: 89
+    downloads: 95
     likes: 0
     gated: false
     private: false
@@ -10678,7 +10678,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 10
+  seen_count: 11
   status: pending_review
   suggested_categories:
   - category: code
@@ -10693,14 +10693,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_dict_iteration_mut_teaser
 - first_seen_at: '2026-12-13T06:53:18Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_float_equality_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_float_equality_guard_teaser
     last_modified: '2026-12-12T10:57:03.000Z'
     sha: 24ad024bc25d220c6669f952a7e98ab19c40724a
-    downloads: 141
+    downloads: 146
     likes: 0
     gated: false
     private: false
@@ -10734,7 +10734,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 12
+  seen_count: 13
   status: pending_review
   suggested_categories:
   - category: code
@@ -10749,14 +10749,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_float_equality_guard_teaser
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_generator_exhaust_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_generator_exhaust_guard_teaser
     last_modified: '2026-12-07T07:18:15.000Z'
     sha: 76a9dbe4ba5825e21de935a00c85872a647769e8
-    downloads: 93
+    downloads: 97
     likes: 0
     gated: false
     private: false
@@ -10790,7 +10790,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 17
+  seen_count: 18
   status: pending_review
   suggested_categories:
   - category: code
@@ -10805,14 +10805,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_generator_exhaust_guard_teaser
 - first_seen_at: '2026-12-16T08:05:05Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_is_vs_eq_interning_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_is_vs_eq_interning_teaser
     last_modified: '2026-12-16T05:09:52.000Z'
     sha: 6c65f1f61ff217dc2cae2483cc2a92f2ba8bbf91
-    downloads: 75
+    downloads: 87
     likes: 0
     gated: false
     private: false
@@ -10846,7 +10846,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 9
+  seen_count: 10
   status: pending_review
   suggested_categories:
   - category: code
@@ -10861,14 +10861,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_is_vs_eq_interning_teaser
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_late_binding_closure_guard_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_late_binding_closure_guard_teaser
     last_modified: '2026-12-08T04:23:56.000Z'
     sha: 4efef99bc4171a5ef7c0edc42655520a834b2d59
-    downloads: 136
+    downloads: 137
     likes: 0
     gated: false
     private: false
@@ -10902,7 +10902,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 17
+  seen_count: 18
   status: pending_review
   suggested_categories:
   - category: code
@@ -10917,14 +10917,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_late_binding_closure_guard_teaser
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/code_reasoning_python_shallow_copy_mutation_teaser
     url: https://huggingface.co/datasets/emgena/code_reasoning_python_shallow_copy_mutation_teaser
     last_modified: '2026-12-13T14:50:34.000Z'
     sha: 9c925d0b09e41c63c94d4fe3c044b59f1d23cefa
-    downloads: 87
+    downloads: 88
     likes: 0
     gated: false
     private: false
@@ -10958,7 +10958,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: code
@@ -10973,14 +10973,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_shallow_copy_mutation_teaser
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/emgena_r1_prm_process_reward_verifier_mcp_teaser
     url: https://huggingface.co/datasets/emgena/emgena_r1_prm_process_reward_verifier_mcp_teaser
     last_modified: '2026-11-21T08:18:22.000Z'
     sha: 8db88dcb21eadb2c8da10045582e2ab700d2e5ed
-    downloads: 71
+    downloads: 67
     likes: 0
     gated: false
     private: false
@@ -11024,7 +11024,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: process_reward
@@ -11042,14 +11042,14 @@ candidates:
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/emgena_r1_prm_process_reward_verifier_mcp_teaser
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emgena/prm_process_reward_step_anomaly_healer_teaser
     url: https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser
     last_modified: '2026-11-21T09:02:17.000Z'
     sha: aea5c607475eac16528acc577b589e976b276161
-    downloads: 58
+    downloads: 60
     likes: 0
     gated: false
     private: false
@@ -11093,7 +11093,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: process_reward
@@ -11108,8 +11108,8 @@ candidates:
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser
 - first_seen_at: '2026-12-04T23:56:58Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emilymcf/tts-human-preferences-featurized-audio
     url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
@@ -11144,7 +11144,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 20
+  seen_count: 21
   status: pending_review
   suggested_categories:
   - category: preference
@@ -11159,14 +11159,14 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
 - first_seen_at: '2026-11-29T23:11:08Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emilymcf/tts-human-preferences-joined
     url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
     last_modified: '2026-11-28T23:55:21.000Z'
     sha: a428f9127e34945ca9c2cc3106b1a43cda197397
-    downloads: 353
+    downloads: 354
     likes: 0
     gated: false
     private: false
@@ -11194,7 +11194,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 24
+  seen_count: 25
   status: pending_review
   suggested_categories:
   - category: preference
@@ -11209,14 +11209,14 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
 - first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: emilymcf/tts-human-preferences-joined-with-audios
     url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
     last_modified: '2026-11-28T04:43:08.000Z'
     sha: 720552331b42ccfaaa122a7f05dae0bcb9435b7c
-    downloads: 259
+    downloads: 274
     likes: 0
     gated: false
     private: false
@@ -11236,7 +11236,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 25
+  seen_count: 26
   status: pending_review
   suggested_categories:
   - category: preference
@@ -11251,14 +11251,14 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
     url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
     last_modified: '2026-10-16T13:50:18.000Z'
     sha: 5b38b2a92a3093cf025b14c43cdbf0e19b89315b
-    downloads: 448
+    downloads: 440
     likes: 2
     gated: false
     private: false
@@ -11294,7 +11294,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -11315,14 +11315,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: fieldsmodelorg/FM-Pochi-32B-Reasoning-Traces
     url: https://huggingface.co/datasets/fieldsmodelorg/FM-Pochi-32B-Reasoning-Traces
     last_modified: '2026-11-05T20:01:52.000Z'
     sha: 6b5beb032208fac83dc5a102001b59cf05e93d5a
-    downloads: 1436
+    downloads: 1434
     likes: 0
     gated: false
     private: false
@@ -11349,7 +11349,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -11447,14 +11447,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/golden-eaglet/gsm8k-math-reasoning
 - first_seen_at: '2026-11-10T22:24:51Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: goodgentleman918/ai-data-quality-llm-evaluation-benchmark
     url: https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark
     last_modified: '2026-11-10T14:10:18.000Z'
     sha: 9ad9fcace2887fff1cc7991141978ad4674d014a
-    downloads: 29
+    downloads: 27
     likes: 1
     gated: false
     private: false
@@ -11493,7 +11493,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.0
-  seen_count: 43
+  seen_count: 44
   status: pending_review
   suggested_categories:
   - category: evaluation
@@ -11513,6 +11513,93 @@ candidates:
       location: title
   suggested_category: evaluation
   url: https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark
+- repo_id: guell00/math-reasoning-ptbr-400
+  url: https://huggingface.co/datasets/guell00/math-reasoning-ptbr-400
+  status: pending_review
+  first_seen_at: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
+  suggested_category: math
+  score: 12.0
+  suggested_categories:
+  - category: math
+    score: 12.0
+    matched:
+    - keyword: math reasoning
+      strength: strong
+      location: title
+    - keyword: math
+      strength: medium
+      location: title
+    - keyword: gsm8k
+      strength: medium
+      location: body
+    - keyword: reasoning
+      strength: weak
+      location: title
+    - keyword: sft
+      strength: weak
+      location: body
+  - category: reasoning
+    score: 6.5
+    matched:
+    - keyword: chain of thought
+      strength: strong
+      location: body
+    - keyword: reasoning
+      strength: medium
+      location: title
+    - keyword: sft
+      strength: weak
+      location: body
+  queries:
+  - math reasoning
+  metadata:
+    repo_id: guell00/math-reasoning-ptbr-400
+    url: https://huggingface.co/datasets/guell00/math-reasoning-ptbr-400
+    last_modified: '2026-12-24T07:04:03.000Z'
+    sha: 2c4ce98cb753307f54a78534faf2aa7eba3dce16
+    downloads: 21
+    likes: 0
+    gated: false
+    private: false
+    disabled: false
+    license: cc-by-nc-4.0
+    tags:
+    - chain-of-thought
+    - format:imagefolder
+    - language:pt
+    - library:datasets
+    - library:mlcroissant
+    - license:cc-by-nc-4.0
+    - matematica
+    - modality:image
+    - pt-br
+    - raciocinio
+    - reasoning
+    - region:us
+    - sft
+    - size_categories:n<1K
+    - task_categories:question-answering
+    - task_categories:text-generation
+    siblings_count: 0
+    card_data:
+      language:
+      - pt
+      license: cc-by-nc-4.0
+      task_categories:
+      - text-generation
+      - question-answering
+      size_categories:
+      - n<1K
+      pretty_name: Math Reasoning PT-BR 400
+  review:
+    text_modality_confirmed: false
+    license_approved: false
+    revision_pinned: false
+    decontaminated: false
+    sample_inspected: false
+  seen_count: 1
+  last_counted_run: '2026-12-24T22:01:19Z'
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-11-21T22:13:03Z'
   last_seen_at: '2026-11-21T22:13:03Z'
@@ -11587,8 +11674,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/gwejgteheg/bigmath-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: hamishivi/code_rlvr_mixture_dpo
     url: https://huggingface.co/datasets/hamishivi/code_rlvr_mixture_dpo
@@ -11622,7 +11709,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -11640,14 +11727,14 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/hamishivi/code_rlvr_mixture_dpo
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: hamishivi/code_rlvr_mixture_sft
     url: https://huggingface.co/datasets/hamishivi/code_rlvr_mixture_sft
     last_modified: '2025-09-30T20:06:19.000Z'
     sha: 87c3eff7ac889e96cdf555a86d7c226e88ff1110
-    downloads: 24
+    downloads: 25
     likes: 0
     gated: false
     private: false
@@ -11675,7 +11762,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -11976,14 +12063,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/harsh8001/weather-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: heyalexchoi/qwen3-math-rlvr-results
     url: https://huggingface.co/datasets/heyalexchoi/qwen3-math-rlvr-results
     last_modified: '2026-10-15T10:10:26.000Z'
     sha: 0240e8942720021bb846901dd2744af3283a9a07
-    downloads: 185
+    downloads: 224
     likes: 0
     gated: false
     private: false
@@ -12003,7 +12090,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -12066,14 +12153,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/hij/math_reasoning_robustness
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: hikewa/dialectic-reasoning-traces
     url: https://huggingface.co/datasets/hikewa/dialectic-reasoning-traces
     last_modified: '2026-11-30T00:49:05.000Z'
     sha: fd79c8b5cee7e34ec1f0258a0b9dda49c27ddc37
-    downloads: 247
+    downloads: 254
     likes: 0
     gated: false
     private: false
@@ -12110,7 +12197,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -12180,14 +12267,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/hussainbillah/sonicium-function-calling-dataset
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: irsotarriva/deepseek-v4.1-flash-top20-swe-agent
     url: https://huggingface.co/datasets/irsotarriva/deepseek-v4.1-flash-top20-swe-agent
     last_modified: '2026-10-12T17:38:50.000Z'
     sha: da44499b01250fee6c6074681a28c1c1b6d192a9
-    downloads: 152
+    downloads: 147
     likes: 0
     gated: false
     private: false
@@ -12238,7 +12325,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -12256,15 +12343,15 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/irsotarriva/deepseek-v4.1-flash-top20-swe-agent
 - first_seen_at: '2026-12-17T21:17:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces
     url: https://huggingface.co/datasets/jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces
     last_modified: '2026-12-22T03:17:52.000Z'
     sha: 2a5dab00f254122fc383a637e340f948a64fc9e1
-    downloads: 954
-    likes: 46
+    downloads: 1137
+    likes: 81
     gated: false
     private: false
     disabled: false
@@ -12308,7 +12395,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 7
+  seen_count: 8
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -12326,14 +12413,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
     url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
     last_modified: '2026-07-01T15:46:43.000Z'
     sha: 92280d3832d67eb4ab7a393f36ce70a404ab55e2
-    downloads: 49
+    downloads: 52
     likes: 0
     gated: false
     private: false
@@ -12368,7 +12455,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -12386,14 +12473,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
     url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
     last_modified: '2026-07-01T13:38:48.000Z'
     sha: 5f8d52ea09f2eac9e424acb13ffaef37de4c17f9
-    downloads: 26
+    downloads: 27
     likes: 0
     gated: false
     private: false
@@ -12420,7 +12507,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -12592,14 +12679,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/jddqd/xlam-function-calling-60k-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: jean1/45k_python_code_chinese_instruction
     url: https://huggingface.co/datasets/jean1/45k_python_code_chinese_instruction
     last_modified: '2024-04-19T00:00:57.000Z'
     sha: 39cfffc0023b2dc42e329bfb00a3fd5ac7e601ba
-    downloads: 207
+    downloads: 245
     likes: 6
     gated: false
     private: false
@@ -12626,7 +12713,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: chinese
@@ -12647,14 +12734,14 @@ candidates:
   suggested_category: chinese
   url: https://huggingface.co/datasets/jean1/45k_python_code_chinese_instruction
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: joshzastrow/tune-math-reasoning-rl
     url: https://huggingface.co/datasets/joshzastrow/tune-math-reasoning-rl
     last_modified: '2026-12-10T06:40:14.000Z'
     sha: 4fc401f75d583fa44bf30c4e95da2f08bbef1643
-    downloads: 103
+    downloads: 108
     likes: 0
     gated: false
     private: false
@@ -12693,7 +12780,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: math
@@ -12711,14 +12798,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/joshzastrow/tune-math-reasoning-rl
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: junkim100/multilingual_instruction_tuning_lima_bactrian
     url: https://huggingface.co/datasets/junkim100/multilingual_instruction_tuning_lima_bactrian
     last_modified: '2025-06-01T17:26:29.000Z'
     sha: 05deb09264483572b572a8e4c135dbd6f5f85643
-    downloads: 76
+    downloads: 77
     likes: 0
     gated: false
     private: false
@@ -12745,7 +12832,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -12834,8 +12921,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/justinin1/hermes-function-calling-v1
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: karanverma19/multilingual-indian-instruction-dataset
     url: https://huggingface.co/datasets/karanverma19/multilingual-indian-instruction-dataset
@@ -12871,7 +12958,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -13064,14 +13151,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/kilicai/turkish-sft-instruction-following-30k
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: kirankunapuli/verified-reasoning-traces
     url: https://huggingface.co/datasets/kirankunapuli/verified-reasoning-traces
     last_modified: '2026-12-02T11:38:07.000Z'
     sha: 336097ddd7ecf2f8ea0f1c5a3764572c3b068acd
-    downloads: 211
+    downloads: 215
     likes: 0
     gated: false
     private: false
@@ -13110,7 +13197,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -13125,14 +13212,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/kirankunapuli/verified-reasoning-traces
 - first_seen_at: '2026-11-28T00:34:22Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: knowledge-education-research-datasets/University-Entrance-Exam-Multi-Concept-Math-QA-and-Reasoning-Dataset
     url: https://huggingface.co/datasets/knowledge-education-research-datasets/University-Entrance-Exam-Multi-Concept-Math-QA-and-Reasoning-Dataset
     last_modified: '2026-11-27T11:12:43.000Z'
     sha: 7106aea1218658f5a37df7e236eb1be0c3d53cca
-    downloads: 101
+    downloads: 113
     likes: 0
     gated: false
     private: false
@@ -13173,7 +13260,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 26
+  seen_count: 27
   status: pending_review
   suggested_categories:
   - category: math
@@ -13212,8 +13299,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/knowledge-education-research-datasets/University-Entrance-Exam-Multi-Concept-Math-QA-and-Reasoning-Dataset
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: kumar2235/kannada-sft-instruction-pool
     url: https://huggingface.co/datasets/kumar2235/kannada-sft-instruction-pool
@@ -13263,7 +13350,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.5
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -13287,14 +13374,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/kumar2235/kannada-sft-instruction-pool
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: kuyesu22/multilingual_instruction_tuning
     url: https://huggingface.co/datasets/kuyesu22/multilingual_instruction_tuning
     last_modified: '2025-04-16T05:59:43.000Z'
     sha: 05ce7b1e540b3efbddb17ead66c950c4cf4fe204
-    downloads: 90
+    downloads: 95
     likes: 0
     gated: false
     private: false
@@ -13321,7 +13408,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -13520,14 +13607,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/minpeter/hermes-function-calling-v1-parsed
 - first_seen_at: '2026-12-22T22:06:21Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: mithulaartigala/Nvidia-Math-Reasoning-14M
     url: https://huggingface.co/datasets/mithulaartigala/Nvidia-Math-Reasoning-14M
     last_modified: '2026-12-22T06:10:59.000Z'
     sha: 214c2808859eccf430c0ffb9d2495db8ef2b7c04
-    downloads: 175
+    downloads: 177
     likes: 0
     gated: false
     private: false
@@ -13569,7 +13656,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: math
@@ -13599,14 +13686,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/mithulaartigala/Nvidia-Math-Reasoning-14M
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: mithulaartigala/math-reasoning-mix
     url: https://huggingface.co/datasets/mithulaartigala/math-reasoning-mix
     last_modified: '2026-12-18T12:58:29.000Z'
     sha: a3eec898a66d91403247c2ab8c0a1a2c1fc40a24
-    downloads: 127
+    downloads: 139
     likes: 1
     gated: false
     private: false
@@ -13646,7 +13733,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.0
-  seen_count: 6
+  seen_count: 7
   status: pending_review
   suggested_categories:
   - category: math
@@ -13669,51 +13756,51 @@ candidates:
       location: title
   suggested_category: math
   url: https://huggingface.co/datasets/mithulaartigala/math-reasoning-mix
-- repo_id: moltherm2/tulu-3-sft-personas-instruction-following
-  url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
-  status: pending_review
-  first_seen_at: '2026-12-23T21:58:17Z'
+- first_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-23T21:58:17Z'
   last_seen_at: '2026-12-23T21:58:17Z'
-  suggested_category: general_sft
-  score: 9.0
-  suggested_categories:
-  - category: general_sft
-    score: 9.0
-    matched:
-    - keyword: instruction following
-      strength: strong
-      location: title
-    - keyword: instruction
-      strength: medium
-      location: title
-  queries:
-  - instruction sft
   metadata:
-    repo_id: moltherm2/tulu-3-sft-personas-instruction-following
-    url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
-    last_modified: '2026-12-23T08:24:01.000Z'
-    sha: 581f62b2c4315f13ba093138e27843a796548068
-    downloads: 5
-    likes: 0
-    gated: false
-    private: false
+    card_data: {}
     disabled: false
+    downloads: 5
+    gated: false
+    last_modified: '2026-12-23T08:24:01.000Z'
     license: null
+    likes: 0
+    private: false
+    repo_id: moltherm2/tulu-3-sft-personas-instruction-following
+    sha: 581f62b2c4315f13ba093138e27843a796548068
+    siblings_count: 0
     tags:
     - region:us
-    siblings_count: 0
-    card_data: {}
+    url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
+  queries:
+  - instruction sft
+  repo_id: moltherm2/tulu-3-sft-personas-instruction-following
   review:
-    text_modality_confirmed: false
+    decontaminated: false
     license_approved: false
     revision_pinned: false
-    decontaminated: false
     sample_inspected: false
+    text_modality_confirmed: false
+  score: 9.0
   seen_count: 1
-  last_counted_run: '2026-12-23T21:58:17Z'
+  status: pending_review
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: mortadagzar/function-calling-synthetic-glm53-flash-5k
     url: https://huggingface.co/datasets/mortadagzar/function-calling-synthetic-glm53-flash-5k
@@ -13739,7 +13826,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: tool
@@ -13964,14 +14051,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/nphearum/Code-Reasoning-4k
 - first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
     url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
     last_modified: '2026-12-08T20:53:53.000Z'
     sha: 6a001bae8b0558031c346e815fbb54ed18b3b772
-    downloads: 2427
+    downloads: 2492
     likes: 16
     gated: false
     private: false
@@ -14002,7 +14089,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.5
-  seen_count: 16
+  seen_count: 17
   status: pending_review
   suggested_categories:
   - category: tool
@@ -14023,14 +14110,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
     url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
     last_modified: '2026-12-07T21:58:42.000Z'
     sha: c08303acb41ec81431cac9a6672782025324917f
-    downloads: 1901
+    downloads: 1948
     likes: 17
     gated: false
     private: false
@@ -14064,7 +14151,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -14085,15 +14172,15 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
 - first_seen_at: '2026-12-22T22:06:21Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
     url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
     last_modified: '2026-12-07T21:58:49.000Z'
     sha: a1c6c0533a9975d4ba0986ba7be8ca574f397ff0
-    downloads: 2774
-    likes: 37
+    downloads: 2892
+    likes: 38
     gated: false
     private: false
     disabled: false
@@ -14121,7 +14208,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14139,15 +14226,15 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
     url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
     last_modified: '2026-12-08T20:55:16.000Z'
     sha: e75cb65e447778d136d0a64ecc08f33b200e5b4c
-    downloads: 12420
-    likes: 32
+    downloads: 11146
+    likes: 33
     gated: false
     private: false
     disabled: false
@@ -14197,7 +14284,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 15.0
-  seen_count: 34
+  seen_count: 35
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14218,14 +14305,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
 - first_seen_at: '2026-11-27T01:02:03Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
     url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
     last_modified: '2026-11-26T04:00:17.000Z'
     sha: 53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6
-    downloads: 20336
+    downloads: 21208
     likes: 11
     gated: false
     private: false
@@ -14261,7 +14348,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14362,14 +14449,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/oddadmix/arabic-math-reasoning-synth
 - first_seen_at: '2026-12-19T20:19:10Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: open-athena/glm52-datagen-r11-100-agentic-function-calling-pivot-v2-traces
     url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-100-agentic-function-calling-pivot-v2-traces
     last_modified: '2026-12-19T14:28:23.000Z'
     sha: 51b62032c22829b5e79915561c81710693d59411
-    downloads: 133
+    downloads: 181
     likes: 1
     gated: false
     private: false
@@ -14398,7 +14485,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 5
+  seen_count: 6
   status: pending_review
   suggested_categories:
   - category: tool
@@ -14416,8 +14503,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-100-agentic-function-calling-pivot-v2-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-sft-serveparity
     url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-sft-serveparity
@@ -14452,7 +14539,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14546,14 +14633,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/openeurollm/function-calling-sft-oellm-64k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: openeurollm/oellm-code-rlvr
     url: https://huggingface.co/datasets/openeurollm/oellm-code-rlvr
     last_modified: '2026-09-24T14:12:28.000Z'
     sha: ef3c674ce28617d14e8b265e6106d1c36d2c8c3c
-    downloads: 404
+    downloads: 412
     likes: 0
     gated: false
     private: false
@@ -14602,7 +14689,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 17.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -14629,14 +14716,14 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/openeurollm/oellm-code-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: openeurollm/oellm-math-rlvr
     url: https://huggingface.co/datasets/openeurollm/oellm-math-rlvr
     last_modified: '2026-09-24T14:12:31.000Z'
     sha: de5df504325781a5d78e236446bebdaa4a92424e
-    downloads: 245
+    downloads: 261
     likes: 0
     gated: false
     private: false
@@ -14728,7 +14815,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 16.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -14773,14 +14860,14 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/openeurollm/oellm-math-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: placeholderlabs/pretrain-reasoning-traces-mix
     url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix
     last_modified: '2026-10-26T05:42:14.000Z'
     sha: d1d3f7544e5485fe1d81a442e5b9c891f2a1e601
-    downloads: 151
+    downloads: 147
     likes: 0
     gated: false
     private: false
@@ -14809,7 +14896,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -14824,14 +14911,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: placeholderlabs/pretrain-reasoning-traces-mix-long-context
     url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix-long-context
     last_modified: '2026-10-26T05:42:13.000Z'
     sha: 2f626c85300ddc916b9893afca9870b1ca7985d8
-    downloads: 49
+    downloads: 48
     likes: 0
     gated: false
     private: false
@@ -14860,7 +14947,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -14875,14 +14962,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix-long-context
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: roisincrtai/llm-instruction-following-sft-tulu-3-mixture
     url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
     last_modified: '2026-08-13T19:58:46.000Z'
     sha: 4db2008f9ec88988c84ce3734e621883ee4ac595
-    downloads: 161
+    downloads: 162
     likes: 0
     gated: false
     private: false
@@ -14909,7 +14996,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14927,8 +15014,8 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
     url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
@@ -14961,7 +15048,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 9.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14976,8 +15063,8 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: rootacess/Code-RLVR-dataset
     url: https://huggingface.co/datasets/rootacess/Code-RLVR-dataset
@@ -15011,7 +15098,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -15029,14 +15116,14 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/rootacess/Code-RLVR-dataset
 - first_seen_at: '2026-11-26T01:00:39Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: sag-uniroma2/FrameLLaMA-Multilingual-Instructions
     url: https://huggingface.co/datasets/sag-uniroma2/FrameLLaMA-Multilingual-Instructions
     last_modified: '2026-11-26T10:03:54.000Z'
     sha: db5c48bafa97bc21bae5b290578629cd62a73b6a
-    downloads: 157
+    downloads: 162
     likes: 0
     gated: false
     private: false
@@ -15082,7 +15169,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 28
+  seen_count: 29
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -15154,14 +15241,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/sagea-ai/SAGE-Code-Reasoning
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: saidutta69/mini-swe-agent-tooluse-sft
     url: https://huggingface.co/datasets/saidutta69/mini-swe-agent-tooluse-sft
     last_modified: '2026-12-11T08:05:28.000Z'
     sha: 3d19ced7b253ac2633a714c73467073086183ebd
-    downloads: 487
+    downloads: 502
     likes: 0
     gated: false
     private: false
@@ -15226,7 +15313,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.5
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15271,14 +15358,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/saidutta69/mini-swe-agent-tooluse-sft
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: saurabh5/code_rlvr_mixture_dpo
     url: https://huggingface.co/datasets/saurabh5/code_rlvr_mixture_dpo
     last_modified: '2025-11-11T22:31:11.000Z'
     sha: ea641f212c72ccc4d5747ce270eb8cd57b249100
-    downloads: 41
+    downloads: 42
     likes: 0
     gated: false
     private: false
@@ -15306,7 +15393,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -15324,8 +15411,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/saurabh5/code_rlvr_mixture_dpo
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: saurabh5/klear-code-rlvr
     url: https://huggingface.co/datasets/saurabh5/klear-code-rlvr
@@ -15361,7 +15448,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -15379,8 +15466,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/saurabh5/klear-code-rlvr
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1
     url: https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1
@@ -15416,7 +15503,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 19
+  seen_count: 20
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15434,14 +15521,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-thinking-r1
     url: https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-thinking-r1
     last_modified: '2026-12-05T10:01:00.000Z'
     sha: 3db5438d4a18ddecf79088ea7a4ae8d2df46b02d
-    downloads: 97
+    downloads: 101
     likes: 0
     gated: false
     private: false
@@ -15471,7 +15558,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 19
+  seen_count: 20
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15624,14 +15711,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/shangshang/math-reasoning-zh
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: skarnati20/nebius-swe-agent-small-qwen7b-activations
     url: https://huggingface.co/datasets/skarnati20/nebius-swe-agent-small-qwen7b-activations
     last_modified: '2026-10-28T01:43:25.000Z'
     sha: 1d8a46ab30f9ff8e4556b6c68304d06e717cda26
-    downloads: 38
+    downloads: 40
     likes: 0
     gated: false
     private: false
@@ -15659,7 +15746,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 7.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -15674,14 +15761,14 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/skarnati20/nebius-swe-agent-small-qwen7b-activations
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: smshahbaj/verifiable-code-reasoning
     url: https://huggingface.co/datasets/smshahbaj/verifiable-code-reasoning
     last_modified: '2026-09-16T15:33:00.000Z'
     sha: cf443853fa7c50a05785c2c1fd998e850c7aa9d8
-    downloads: 757
+    downloads: 686
     likes: 4
     gated: false
     private: false
@@ -15727,7 +15814,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -15818,14 +15905,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/somsom317/pilates-function-calling-datasets-korean
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: springofwindslabs/function-calling-en-trial
     url: https://huggingface.co/datasets/springofwindslabs/function-calling-en-trial
     last_modified: '2026-12-17T08:01:13.000Z'
     sha: 3a482a751ae661e95236bd7fb0d6ea9ea5e49dea
-    downloads: 176
+    downloads: 157
     likes: 0
     gated: false
     private: false
@@ -15868,7 +15955,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 28
+  seen_count: 29
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15889,14 +15976,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/springofwindslabs/function-calling-en-trial
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: springofwindslabs/function-calling-ja-trial
     url: https://huggingface.co/datasets/springofwindslabs/function-calling-ja-trial
     last_modified: '2026-12-17T08:03:54.000Z'
     sha: 5b9aa2cc9a6ade88700ec200b7bb46eb97238721
-    downloads: 128
+    downloads: 112
     likes: 0
     gated: false
     private: false
@@ -15940,7 +16027,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 11.0
-  seen_count: 28
+  seen_count: 29
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15961,14 +16048,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/springofwindslabs/function-calling-ja-trial
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: stindardlogic/instruction-following-hard-sft-100k
     url: https://huggingface.co/datasets/stindardlogic/instruction-following-hard-sft-100k
     last_modified: '2026-12-01T19:41:13.000Z'
     sha: dd22b33329f91ef663ac245c1071c81f21d8cd39
-    downloads: 1067
+    downloads: 1087
     likes: 0
     gated: false
     private: false
@@ -16014,7 +16101,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 14.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -16053,14 +16140,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/stindardlogic/instruction-following-hard-sft-100k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: stindardlogic/math-reasoning-sft-100k
     url: https://huggingface.co/datasets/stindardlogic/math-reasoning-sft-100k
     last_modified: '2026-12-01T19:42:02.000Z'
     sha: 60de56d47de10071b0e19d20f78598672d484464
-    downloads: 145
+    downloads: 153
     likes: 1
     gated: false
     private: false
@@ -16113,7 +16200,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 14.0
-  seen_count: 36
+  seen_count: 37
   status: pending_review
   suggested_categories:
   - category: math
@@ -16140,14 +16227,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/stindardlogic/math-reasoning-sft-100k
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: stindardlogic/openai-function-calling-5k
     url: https://huggingface.co/datasets/stindardlogic/openai-function-calling-5k
     last_modified: '2026-12-01T19:41:19.000Z'
     sha: 2d0e3deb5d0fc181e8d46af7122c6ca4292640ac
-    downloads: 1054
+    downloads: 1106
     likes: 0
     gated: false
     private: false
@@ -16193,7 +16280,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: tool
@@ -16270,14 +16357,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/suryatmodulus/glaive-function-calling-v2
 - first_seen_at: '2026-12-19T20:19:10Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: thanthienhai/dvc-function-calling-v3
     url: https://huggingface.co/datasets/thanthienhai/dvc-function-calling-v3
     last_modified: '2026-12-20T09:16:45.000Z'
     sha: 92f0e242ae2905b3713e1160f7b42e9a13b133a2
-    downloads: 172
+    downloads: 179
     likes: 0
     gated: false
     private: false
@@ -16315,7 +16402,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.5
-  seen_count: 5
+  seen_count: 6
   status: pending_review
   suggested_categories:
   - category: tool
@@ -16420,14 +16507,14 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/thenukegun10x/LFM2.5-24B-A2B-BF16-Reasoning-Traces
 - first_seen_at: '2026-12-20T20:36:06Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: toiar/Nemotron-SFT-Instruction-Following-Chat-v3
     url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
     last_modified: '2026-12-20T14:41:51.000Z'
     sha: d42b690e7ea597fb1f515b9061e040727cb988cd
-    downloads: 52
+    downloads: 54
     likes: 0
     gated: manual
     private: false
@@ -16456,7 +16543,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 4
+  seen_count: 5
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -16477,14 +16564,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: treasure4l/multilingual_instruction_tuning
     url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning
     last_modified: '2026-08-18T14:27:07.000Z'
     sha: 4ab35fc0b52fb597c4ab80a9ea0924e8040ee410
-    downloads: 33
+    downloads: 34
     likes: 0
     gated: false
     private: false
@@ -16511,7 +16598,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -16529,14 +16616,14 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: treasure4l/multilingual_instruction_tuning_plus
     url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning_plus
     last_modified: '2026-08-26T13:19:36.000Z'
     sha: 00d9a403e45c09a281bb940b7f0048abd17d4950
-    downloads: 63
+    downloads: 61
     likes: 0
     gated: false
     private: false
@@ -16563,7 +16650,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 10.0
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -16580,15 +16667,77 @@ candidates:
       location: title
   suggested_category: multilingual
   url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning_plus
+- repo_id: turkishai/turkish-function-calling-20k
+  url: https://huggingface.co/datasets/turkishai/turkish-function-calling-20k
+  status: pending_review
+  first_seen_at: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
+  suggested_category: tool
+  score: 9.0
+  suggested_categories:
+  - category: tool
+    score: 9.0
+    matched:
+    - keyword: function calling
+      strength: strong
+      location: title
+    - keyword: function call
+      strength: medium
+      location: title
+  queries:
+  - function calling
+  metadata:
+    repo_id: turkishai/turkish-function-calling-20k
+    url: https://huggingface.co/datasets/turkishai/turkish-function-calling-20k
+    last_modified: '2026-12-24T05:47:53.000Z'
+    sha: b19552d7ec3f7d621425d70d610523ff5da5a18b
+    downloads: 19
+    likes: 0
+    gated: false
+    private: false
+    disabled: false
+    license: mit
+    tags:
+    - format:parquet
+    - function-calling
+    - language:tr
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:mit
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    - task_categories:text-generation
+    - tools
+    siblings_count: 0
+    card_data:
+      language:
+      - tr
+      license: mit
+      task_categories:
+      - text-generation
+      size_categories:
+      - 1K<n<10K
+      pretty_name: turkish-function-calling-20k
+  review:
+    text_modality_confirmed: false
+    license_approved: false
+    revision_pinned: false
+    decontaminated: false
+    sample_inspected: false
+  seen_count: 1
+  last_counted_run: '2026-12-24T22:01:19Z'
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: vishalxyzabc7527/gemma4-swe-agent-sft-harness
     url: https://huggingface.co/datasets/vishalxyzabc7527/gemma4-swe-agent-sft-harness
     last_modified: '2026-11-06T19:46:19.000Z'
     sha: 7b3c7d619fa3c2f5d24a33bce5b413dcc48b2680
-    downloads: 407
+    downloads: 418
     likes: 1
     gated: false
     private: false
@@ -16627,7 +16776,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 13.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -16716,14 +16865,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/vxltxrllc/audio-function-calling-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: wflying/code-rlvr-15k
     url: https://huggingface.co/datasets/wflying/code-rlvr-15k
     last_modified: '2026-10-11T06:53:59.000Z'
     sha: 1586d5ed5f114bfae88423ef78d95add9b3080be
-    downloads: 77
+    downloads: 78
     likes: 0
     gated: false
     private: false
@@ -16766,7 +16915,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 14.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -16894,14 +17043,14 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/whitecircle/math-reasoning-sft
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-24T22:01:19Z'
+  last_seen_at: '2026-12-24T22:01:19Z'
   metadata:
     repo_id: williamTLmiller/swe-bench-coding-agent-tasks
     url: https://huggingface.co/datasets/williamTLmiller/swe-bench-coding-agent-tasks
     last_modified: '2026-11-12T03:58:29.000Z'
     sha: bd5f048f28a2d799d8a5308c64f6f9127fccb226
-    downloads: 327
+    downloads: 321
     likes: 0
     gated: false
     private: false
@@ -16969,7 +17118,7 @@ candidates:
     decontaminated: false
     sample_inspected: false
   score: 6.5
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: evaluation
