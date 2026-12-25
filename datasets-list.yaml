@@ -69,9 +69,9 @@ provenance:
   - r2e_gym
   - search_r1
   previous_assets_retained: 42
-  text_assets_retained: 121
+  text_assets_retained: 127
   multimodal_extension: datasets-multimodal.yaml
-  multimodal_assets_added: 62
+  multimodal_assets_added: 63
 datasets:
 - id: dolci_instruct_sft
   name: Dolci-Instruct-SFT
@@ -3451,6 +3451,246 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-12-25'
+- id: nemotron_sft_if_chat_v4
+  name: Nemotron SFT Instruction Following Chat v4
+  category: general_sft
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: conversations
+    note: 多轮对话与指令遵循合成 SFT；官方卡片注明由 Kimi-K2.6/Gemma4-E4B-it/Qwen3.5-397B-A17B 生成，规模标签 1M–10M
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6
+  data_format: multiturn_chat_messages
+  capabilities:
+  - general_chat
+  - multiturn
+  - precise_if
+  license:
+    id: OpenMDW-1.1
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 自定义 OpenMDW-1.1 许可需法务复核
+  - 多教师模型服务条款与上游提示谱系
+  - 与 v2/v3 同系列可能存在重叠
+  recommendation:
+  - 作为新版英文多轮 IF SFT 候选；与 v3 分开消融并复核 OpenMDW-1.1 与教师条款
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_sft_if_chat_v3
+  name: Nemotron SFT Instruction Following Chat v3
+  category: general_sft
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: conversations
+    note: 英文多轮对话与精确指令遵循 SFT（Nemotron 3 Ultra）；规模标签 100K–1M，按许可标签混合四类许可
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: e75cb65e447778d136d0a64ecc08f33b200e5b4c
+  data_format: multiturn_chat_messages
+  capabilities:
+  - general_chat
+  - multiturn
+  - precise_if
+  license:
+    id: ODC-By + CC-BY-4.0 + Apache-2.0 + other
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 含 other 子集与多上游许可，须逐子集审查
+  - 与 v4 同系列不得无去重直接相加
+  recommendation:
+  - 优先抽样并逐子集审许可；与 v4 独立对照消融
+  train_prohibited: false
+  eval_isolation_required: false
+  relations:
+  - type: overlap
+    target: nemotron_sft_if_chat_v4
+    action: source_level_deduplicate
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_if_freeform_formatting_v1
+  name: Nemotron RL IF Free-Form Formatting v1
+  category: rlvr_if
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: rl_prompts
+    note: 面向标题、列表、表格、分隔符与混合自由格式约束的正则/程序可验证 RL 提示集
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 69c527b3aaf695f02b3752618444a58389f183b5
+  data_format: formatting_constraint_rl_tasks
+  capabilities:
+  - precise_if
+  license:
+    id: CC-BY-4.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 表面格式约束易过拟合
+  - 上游与 Nemotron 合成条款需复核
+  recommendation:
+  - 作为精确格式 RLVR 补充，与语义质量评测联合验收
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_if_citation_formatting_v1
+  name: Nemotron RL IF Citation Formatting v1
+  category: rlvr_if
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: rl_prompts
+    note: 面向单标记/多标记引用语法（如 [ref:N]、[N]）的 RL 提示集（NeMo Gym 格式）
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: f57b0a176359597821e2b4f6ec0a81b86f51624c
+  data_format: citation_syntax_rl_tasks
+  capabilities:
+  - precise_if
+  - grounded_citation
+  license:
+    id: CC-BY-4.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 格式验证不等于引用事实支持正确
+  - 上游与合成条款需复核
+  recommendation:
+  - 配合引用忠实性抽检使用；不得仅用引用格式奖励替代 grounded 验收
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_sft_long_context_transduction_v1
+  name: Nemotron SFT Long-Context Transduction v1
+  category: long_context
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: 10000
+    unit: instruction_answer_pairs
+    note: 官方卡片明确为 10,000 条英文程序化长上下文序列追踪与变换 SFT 样本（4 类任务族）
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 90fa9816dd6e9a6bdb123a73fc1a2ed6408783e0
+  data_format: synthetic_long_context_pairs
+  capabilities:
+  - long_context
+  - precise_if
+  license:
+    id: OpenMDW-1.1
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 合成规则任务不等于真实业务长文档
+  - 自定义 OpenMDW-1.1 许可需复核
+  recommendation:
+  - 作为长输入位置追踪与保真转换补充；须搭配真实长文引用集与 RULER 验收
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_sft_long_context_translation_pg19_v1
+  name: Nemotron SFT Long-Context Translation PG19 v1
+  category: long_context
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: translation_pairs
+    note: 官方卡片口径超 4,300 条长上下文翻译（PG19 源文本→de/es/fr/it/ja/zh 等，DeepSeek V4 Flash 译文）
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 4b601663c57c9d83c667df7e40ca46c3ee98f2f6
+  data_format: long_context_translation_pairs
+  capabilities:
+  - long_context
+  - multilingual
+  - chinese
+  license:
+    id: OpenMDW-1.1 + Apache-2.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - OpenMDW-1.1、PG19 书籍版权与 DeepSeek 教师条款需复核
+  - 译文事实忠实性与中文流畅度需抽检
+  recommendation:
+  - 用于多语言长输出翻译专项消融；固定语种比例并做长度分桶
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: ifeval
   name: IFEval
   category: evaluation
@@ -6007,6 +6247,46 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: audioset_audio_instructions
+  name: AudioSet-Audio-Instructions
+  category: audio_sft
+  stages:
+  - sft
+  usage_tier: research_only
+  modalities:
+  - text
+  - audio
+  scale:
+    value: null
+    unit: audio_instruction_rows
+    note: 基于 AudioSet 标签与 Whisper 转写构造的音频指令集（en/ms）；规模标签 100K–1M，HF 卡片未声明统一许可
+  source:
+    provider: huggingface
+    repo_id: mesolitica/AudioSet-Audio-Instructions
+    url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: c70dd87c61b13453e68f4a1693119f1f204ba9a7
+  data_format: audio_event_and_whisper_instruction_pairs
+  capabilities:
+  - audio_instruction
+  license:
+    id: no-explicit-license-in-card + upstream-audioset-terms
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 无统一许可且继承 AudioSet/YouTube 上游权利
+  - Whisper 转写噪声与标签偏差
+  - 非真实多轮语音对话分布
+  recommendation:
+  - 仅在许可与上游媒体权利确认后用于声学事件/转写指令研究
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: vlguard_train
   name: VLGuard train
   category: multimodal_safety
@@ -7430,6 +7710,8 @@ coverage_requirements:
     - wildchat
     - openhermes_2_5
     - infinity_instruct
+    - nemotron_sft_if_chat_v3
+    - nemotron_sft_if_chat_v4
     - local_domain_zh_sft
     eval_ids:
     - mt_bench
@@ -7457,6 +7739,7 @@ coverage_requirements:
     - oasst2
     - dolci_instruct_sft
     - wildchat
+    - nemotron_sft_long_context_translation_pg19_v1
     eval_ids:
     - mgsm
     - sorry_bench_202503
@@ -7472,6 +7755,7 @@ coverage_requirements:
     - chinese_r1_distill_110k
     - dolci_instruct_sft
     - longcite_45k
+    - nemotron_sft_long_context_translation_pg19_v1
     - local_domain_zh_sft
     eval_ids:
     - local_private_time_eval
@@ -7489,6 +7773,8 @@ coverage_requirements:
     - weblinx
     - toolace
     - nemotron_rl_if_multiturn_chat_v1
+    - nemotron_sft_if_chat_v3
+    - nemotron_sft_if_chat_v4
     eval_ids:
     - mt_bench
     - tau_bench_2_text
@@ -7504,6 +7790,11 @@ coverage_requirements:
     - tulu3_sft_mixture
     - nemotron_rl_if_structured_outputs_v2
     - nemotron_rl_if_multiturn_chat_v1
+    - nemotron_rl_if_freeform_formatting_v1
+    - nemotron_rl_if_citation_formatting_v1
+    - nemotron_sft_if_chat_v3
+    - nemotron_sft_if_chat_v4
+    - nemotron_sft_long_context_transduction_v1
     eval_ids:
     - ifeval
     - rewardbench2
@@ -7514,6 +7805,8 @@ coverage_requirements:
     - longalign_10k
     - longcite_45k
     - nemotron_cascade_2_sft
+    - nemotron_sft_long_context_transduction_v1
+    - nemotron_sft_long_context_translation_pg19_v1
     eval_ids:
     - longbench_chat
     - longbench_cite
@@ -7524,6 +7817,7 @@ coverage_requirements:
     training_candidates:
     - longcite_45k
     - webgpt_comparisons
+    - nemotron_rl_if_citation_formatting_v1
     - local_domain_zh_sft
     eval_ids:
     - longbench_cite
@@ -7862,6 +8156,7 @@ coverage_requirements:
     required: true
     training_candidates:
     - voice_assistant_400k
+    - audioset_audio_instructions
     - local_multimodal_sft
     eval_ids:
     - voicebench

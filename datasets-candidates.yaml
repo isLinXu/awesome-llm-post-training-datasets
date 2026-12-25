@@ -14898,64 +14898,6 @@ candidates:
     score: 7.0
   suggested_category: agent_browser
   url: https://huggingface.co/datasets/lukakuma/web-agent-rollouts
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      - ms
-      pretty_name: AudioSet-Audio-Instructions
-      task_categories:
-      - text2text-generation
-    disabled: false
-    downloads: 624
-    gated: false
-    last_modified: '2025-04-02T01:55:32.000Z'
-    license: null
-    likes: 3
-    private: false
-    repo_id: mesolitica/AudioSet-Audio-Instructions
-    sha: c70dd87c61b13453e68f4a1693119f1f204ba9a7
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - language:en
-    - language:ms
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:audio
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
-  queries:
-  - audio instruction
-  repo_id: mesolitica/AudioSet-Audio-Instructions
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 6.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction dataset
-      location: body
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    score: 6.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-11-15T21:52:10Z'
   last_seen_at: '2026-11-15T21:52:10Z'
@@ -15536,152 +15478,6 @@ candidates:
   last_seen_at: '2026-12-25T06:25:06Z'
   metadata:
     card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      size_categories:
-      - 1K<n<10K
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 666
-    gated: false
-    last_modified: '2026-12-08T20:54:30.000Z'
-    license: cc-by-4.0
-    likes: 4
-    private: false
-    repo_id: nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
-    sha: f57b0a176359597821e2b4f6ec0a81b86f51624c
-    siblings_count: 0
-    tags:
-    - Multi-marker citation tasks
-    - Nemotron_3_Ultra
-    - Reinforcement Learning
-    - Single-marker citation tasks
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - nemo data designer
-    - nemo-gym
-    - region:us
-    - size_categories:1K<n<10K
-    - synthetic
-    - task_categories:text-generation
-    - text
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
-  queries:
-  - instruction following
-  repo_id: nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      size_categories:
-      - 1K<n<10K
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 1170
-    gated: false
-    last_modified: '2026-12-08T20:54:31.000Z'
-    license: cc-by-4.0
-    likes: 4
-    private: false
-    repo_id: nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
-    sha: 69c527b3aaf695f02b3752618444a58389f183b5
-    siblings_count: 0
-    tags:
-    - Bullet/list formatting
-    - Delimiter/separator formatting
-    - Heading formatting
-    - Inline text formatting
-    - Key-value formatting
-    - Mixed formatting constraints
-    - Nemotron_3_Ultra
-    - Numbered-list formatting
-    - Reinforcement Learning
-    - Table formatting
-    - Text
-    - Web-style sections/steps
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - nemo data designer
-    - nemo-gym
-    - region:us
-    - size_categories:1K<n<10K
-    - synthetic
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
-  queries:
-  - instruction following
-  repo_id: nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: body
-      strength: medium
-    score: 10.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
       license: odc-by
     disabled: false
     downloads: 2396
@@ -15842,303 +15638,6 @@ candidates:
     score: 12.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - odc-by
-      - cc-by-4.0
-      - apache-2.0
-      - other
-      size_categories:
-      - 100K<n<1M
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 11146
-    gated: false
-    last_modified: '2026-12-08T20:55:16.000Z'
-    license:
-    - odc-by
-    - cc-by-4.0
-    - apache-2.0
-    - other
-    likes: 33
-    private: false
-    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-    sha: e75cb65e447778d136d0a64ecc08f33b200e5b4c
-    siblings_count: 0
-    tags:
-    - Nemotron_3_Ultra
-    - chat
-    - format:json
-    - instruction-following
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:apache-2.0
-    - license:cc-by-4.0
-    - license:odc-by
-    - license:other
-    - modality:text
-    - region:us
-    - sft
-    - size_categories:100K<n<1M
-    - supervised-fine-tuning
-    - synthetic
-    - task_categories:text-generation
-    - text
-    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-  queries:
-  - instruction following
-  - instruction sft
-  repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 18.0
-  seen_count: 36
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    score: 18.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-- first_seen_at: '2026-11-27T01:02:03Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - openmdw-1.1
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 21208
-    gated: false
-    last_modified: '2026-11-26T04:00:17.000Z'
-    license:
-    - openmdw-1.1
-    likes: 11
-    private: false
-    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
-    sha: 53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6
-    siblings_count: 0
-    tags:
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:openmdw-1.1
-    - modality:text
-    - region:us
-    - size_categories:1M<n<10M
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
-  queries:
-  - instruction sft
-  repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.5
-  seen_count: 29
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: conversation
-      location: body
-      strength: medium
-    score: 13.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: openmdw-1.1
-      pretty_name: Nemotron-SFT-Long-Context-Transduction-v1
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 1146
-    gated: false
-    last_modified: '2026-10-14T20:02:18.000Z'
-    license: openmdw-1.1
-    likes: 23
-    private: false
-    repo_id: nvidia/Nemotron-SFT-Long-Context-Transduction-v1
-    sha: 90fa9816dd6e9a6bdb123a73fc1a2ed6408783e0
-    siblings_count: 0
-    tags:
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:openmdw-1.1
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1
-  queries:
-  - long context sft
-  repo_id: nvidia/Nemotron-SFT-Long-Context-Transduction-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 8.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: instruction
-      location: body
-      strength: medium
-    - keyword: language model
-      location: body
-      strength: weak
-    score: 8.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      - de
-      - es
-      - fr
-      - it
-      - ja
-      - zh
-      license:
-      - openmdw-1.1
-      - apache-2.0
-      pretty_name: Nemotron-SFT-Long-Context-Translation-PG19-v1
-      task_categories:
-      - translation
-      - text-generation
-    disabled: false
-    downloads: 878
-    gated: false
-    last_modified: '2026-10-14T20:19:16.000Z'
-    license:
-    - openmdw-1.1
-    - apache-2.0
-    likes: 22
-    private: false
-    repo_id: nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
-    sha: 4b601663c57c9d83c667df7e40ca46c3ee98f2f6
-    siblings_count: 0
-    tags:
-    - arxiv:1911.05507
-    - format:json
-    - language:de
-    - language:en
-    - language:es
-    - language:fr
-    - language:it
-    - language:ja
-    - language:zh
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:apache-2.0
-    - license:openmdw-1.1
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    - task_categories:text-generation
-    - task_categories:translation
-    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
-  queries:
-  - long context sft
-  repo_id: nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: instruction
-      location: body
-      strength: medium
-    score: 7.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-01T07:46:15Z'
   last_seen_at: '2026-12-01T07:46:15Z'
@@ -17381,79 +16880,6 @@ candidates:
     score: 9.0
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix-long-context
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: apache-2.0
-      pretty_name: MultiImage
-      size_categories:
-      - 10K<n<100K
-      task_categories:
-      - image-to-text
-    disabled: false
-    downloads: 311
-    gated: false
-    last_modified: '2026-10-24T10:54:35.000Z'
-    license: apache-2.0
-    likes: 3
-    private: false
-    repo_id: prithivMLmods/MultiImage-Caption
-    sha: 542fc9e83afb3ba3f8bc0b15a80537fa7a820252
-    siblings_count: 0
-    tags:
-    - computer-vision
-    - deep-caption
-    - dense-captioning
-    - format:parquet
-    - image
-    - image-captioning
-    - language:en
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:apache-2.0
-    - modality:image
-    - modality:text
-    - multimodal
-    - region:us
-    - size_categories:10K<n<100K
-    - synthetic-captions
-    - task_categories:image-to-text
-    - traces
-    - vlm
-    url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption
-  queries:
-  - multi image
-  repo_id: prithivMLmods/MultiImage-Caption
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 6.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: language model
-      location: body
-      strength: weak
-    score: 6.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -20680,6 +20106,66 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
 - canonical_dataset_ids:
+  - audioset_audio_instructions
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      - ms
+      pretty_name: AudioSet-Audio-Instructions
+      task_categories:
+      - text2text-generation
+    disabled: false
+    downloads: 624
+    gated: false
+    last_modified: '2025-04-02T01:55:32.000Z'
+    license: null
+    likes: 3
+    private: false
+    repo_id: mesolitica/AudioSet-Audio-Instructions
+    sha: c70dd87c61b13453e68f4a1693119f1f204ba9a7
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - language:en
+    - language:ms
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:audio
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
+  queries:
+  - audio instruction
+  repo_id: mesolitica/AudioSet-Audio-Instructions
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 6.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction dataset
+      location: body
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 6.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
+- canonical_dataset_ids:
   - zebra_cot
   first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
@@ -20881,6 +20367,156 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
 - canonical_dataset_ids:
+  - nemotron_rl_if_citation_formatting_v1
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      size_categories:
+      - 1K<n<10K
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 666
+    gated: false
+    last_modified: '2026-12-08T20:54:30.000Z'
+    license: cc-by-4.0
+    likes: 4
+    private: false
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+    sha: f57b0a176359597821e2b4f6ec0a81b86f51624c
+    siblings_count: 0
+    tags:
+    - Multi-marker citation tasks
+    - Nemotron_3_Ultra
+    - Reinforcement Learning
+    - Single-marker citation tasks
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - nemo data designer
+    - nemo-gym
+    - region:us
+    - size_categories:1K<n<10K
+    - synthetic
+    - task_categories:text-generation
+    - text
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+  queries:
+  - instruction following
+  repo_id: nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1
+- canonical_dataset_ids:
+  - nemotron_rl_if_freeform_formatting_v1
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      size_categories:
+      - 1K<n<10K
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 1170
+    gated: false
+    last_modified: '2026-12-08T20:54:31.000Z'
+    license: cc-by-4.0
+    likes: 4
+    private: false
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+    sha: 69c527b3aaf695f02b3752618444a58389f183b5
+    siblings_count: 0
+    tags:
+    - Bullet/list formatting
+    - Delimiter/separator formatting
+    - Heading formatting
+    - Inline text formatting
+    - Key-value formatting
+    - Mixed formatting constraints
+    - Nemotron_3_Ultra
+    - Numbered-list formatting
+    - Reinforcement Learning
+    - Table formatting
+    - Text
+    - Web-style sections/steps
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - nemo data designer
+    - nemo-gym
+    - region:us
+    - size_categories:1K<n<10K
+    - synthetic
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+  queries:
+  - instruction following
+  repo_id: nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: body
+      strength: medium
+    score: 10.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
+- canonical_dataset_ids:
   - nemotron_rl_if_multiturn_chat_v1
   first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
@@ -21023,3 +20659,382 @@ candidates:
     score: 9.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+- canonical_dataset_ids:
+  - nemotron_sft_if_chat_v3
+  first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - odc-by
+      - cc-by-4.0
+      - apache-2.0
+      - other
+      size_categories:
+      - 100K<n<1M
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 11146
+    gated: false
+    last_modified: '2026-12-08T20:55:16.000Z'
+    license:
+    - odc-by
+    - cc-by-4.0
+    - apache-2.0
+    - other
+    likes: 33
+    private: false
+    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    sha: e75cb65e447778d136d0a64ecc08f33b200e5b4c
+    siblings_count: 0
+    tags:
+    - Nemotron_3_Ultra
+    - chat
+    - format:json
+    - instruction-following
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:apache-2.0
+    - license:cc-by-4.0
+    - license:odc-by
+    - license:other
+    - modality:text
+    - region:us
+    - sft
+    - size_categories:100K<n<1M
+    - supervised-fine-tuning
+    - synthetic
+    - task_categories:text-generation
+    - text
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+  queries:
+  - instruction following
+  - instruction sft
+  repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 18.0
+  seen_count: 36
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    score: 18.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+- canonical_dataset_ids:
+  - nemotron_sft_if_chat_v4
+  first_seen_at: '2026-11-27T01:02:03Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - openmdw-1.1
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 21208
+    gated: false
+    last_modified: '2026-11-26T04:00:17.000Z'
+    license:
+    - openmdw-1.1
+    likes: 11
+    private: false
+    repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+    sha: 53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6
+    siblings_count: 0
+    tags:
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:openmdw-1.1
+    - modality:text
+    - region:us
+    - size_categories:1M<n<10M
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+  queries:
+  - instruction sft
+  repo_id: nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.5
+  seen_count: 29
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: conversation
+      location: body
+      strength: medium
+    score: 13.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4
+- canonical_dataset_ids:
+  - nemotron_sft_long_context_transduction_v1
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: openmdw-1.1
+      pretty_name: Nemotron-SFT-Long-Context-Transduction-v1
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 1146
+    gated: false
+    last_modified: '2026-10-14T20:02:18.000Z'
+    license: openmdw-1.1
+    likes: 23
+    private: false
+    repo_id: nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+    sha: 90fa9816dd6e9a6bdb123a73fc1a2ed6408783e0
+    siblings_count: 0
+    tags:
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:openmdw-1.1
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+  queries:
+  - long context sft
+  repo_id: nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 8.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: instruction
+      location: body
+      strength: medium
+    - keyword: language model
+      location: body
+      strength: weak
+    score: 8.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1
+- canonical_dataset_ids:
+  - nemotron_sft_long_context_translation_pg19_v1
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      - de
+      - es
+      - fr
+      - it
+      - ja
+      - zh
+      license:
+      - openmdw-1.1
+      - apache-2.0
+      pretty_name: Nemotron-SFT-Long-Context-Translation-PG19-v1
+      task_categories:
+      - translation
+      - text-generation
+    disabled: false
+    downloads: 878
+    gated: false
+    last_modified: '2026-10-14T20:19:16.000Z'
+    license:
+    - openmdw-1.1
+    - apache-2.0
+    likes: 22
+    private: false
+    repo_id: nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+    sha: 4b601663c57c9d83c667df7e40ca46c3ee98f2f6
+    siblings_count: 0
+    tags:
+    - arxiv:1911.05507
+    - format:json
+    - language:de
+    - language:en
+    - language:es
+    - language:fr
+    - language:it
+    - language:ja
+    - language:zh
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:apache-2.0
+    - license:openmdw-1.1
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    - task_categories:text-generation
+    - task_categories:translation
+    url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+  queries:
+  - long context sft
+  repo_id: nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: instruction
+      location: body
+      strength: medium
+    score: 7.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1
+- first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: apache-2.0
+      pretty_name: MultiImage
+      size_categories:
+      - 10K<n<100K
+      task_categories:
+      - image-to-text
+    disabled: false
+    downloads: 311
+    gated: false
+    last_modified: '2026-10-24T10:54:35.000Z'
+    license: apache-2.0
+    likes: 3
+    private: false
+    repo_id: prithivMLmods/MultiImage-Caption
+    sha: 542fc9e83afb3ba3f8bc0b15a80537fa7a820252
+    siblings_count: 0
+    tags:
+    - computer-vision
+    - deep-caption
+    - dense-captioning
+    - format:parquet
+    - image
+    - image-captioning
+    - language:en
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:apache-2.0
+    - modality:image
+    - modality:text
+    - multimodal
+    - region:us
+    - size_categories:10K<n<100K
+    - synthetic-captions
+    - task_categories:image-to-text
+    - traces
+    - vlm
+    url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption
+  queries:
+  - multi image
+  rejection_reason: configured_blocklist
+  repo_id: prithivMLmods/MultiImage-Caption
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 6.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: language model
+      location: body
+      strength: weak
+    score: 6.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption

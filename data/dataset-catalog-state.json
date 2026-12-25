@@ -20084,6 +20084,9 @@
       "url": "https://huggingface.co/datasets/lukakuma/web-agent-rollouts"
     },
     "mesolitica/AudioSet-Audio-Instructions": {
+      "canonical_dataset_ids": [
+        "audioset_audio_instructions"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -20136,7 +20139,7 @@
       },
       "score": 6.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21187,6 +21190,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1"
     },
     "nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_if_citation_formatting_v1"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21250,7 +21256,7 @@
       },
       "score": 9.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21273,6 +21279,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1"
     },
     "nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_if_freeform_formatting_v1"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21343,7 +21352,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21773,6 +21782,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v2"
     },
     "nvidia/Nemotron-SFT-Instruction-Following-Chat-v3": {
+      "canonical_dataset_ids": [
+        "nemotron_sft_if_chat_v3"
+      ],
       "first_seen_at": "2026-11-10T00:43:48Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21848,7 +21860,7 @@
       },
       "score": 18.0,
       "seen_count": 36,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21886,6 +21898,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3"
     },
     "nvidia/Nemotron-SFT-Instruction-Following-Chat-v4": {
+      "canonical_dataset_ids": [
+        "nemotron_sft_if_chat_v4"
+      ],
       "first_seen_at": "2026-11-27T01:02:03Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21941,7 +21956,7 @@
       },
       "score": 13.5,
       "seen_count": 29,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21974,6 +21989,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4"
     },
     "nvidia/Nemotron-SFT-Long-Context-Transduction-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_sft_long_context_transduction_v1"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -22026,7 +22044,7 @@
       },
       "score": 8.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -22059,6 +22077,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1"
     },
     "nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_sft_long_context_translation_pg19_v1"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -22133,7 +22154,7 @@
       },
       "score": 7.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -23845,6 +23866,7 @@
       "queries": [
         "multi image"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "prithivMLmods/MultiImage-Caption",
       "review": {
         "decontaminated": false,
@@ -23855,7 +23877,7 @@
       },
       "score": 6.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -27555,17 +27577,17 @@
   },
   "generated_at": "2026-12-25T06:25:06Z",
   "last_run": {
-    "assets": 183,
+    "assets": 190,
     "changes": [],
     "errors": [],
     "generated_at": "2026-12-25T06:25:06Z",
     "history_pruned": 0,
     "mode": "offline",
     "new_candidates": [],
-    "pending_candidates": 303,
+    "pending_candidates": 295,
     "queries_run": 0,
     "refreshed_ok": 0,
-    "tracked_total": 109
+    "tracked_total": 116
   },
   "repositories": {
     "AI4Math/MathVista": {
@@ -33534,6 +33556,6 @@
   "schema_version": "1.0",
   "source_catalog": {
     "path": "datasets-list.yaml",
-    "sha256": "fb8cd7b6e94a0f3d0729a0698033a326974f63d236c1a83362fe14fec6a3fbd4"
+    "sha256": "0c512d0b3deae0dc2f480d76eeea01eaa2b29184b8840ca0d12010856da3f5ea"
   }
 }

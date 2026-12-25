@@ -35,6 +35,7 @@ blocklist:
   - emilymcf/tts-human-preferences-featurized-audio
   - emilymcf/tts-human-preferences-joined
   - emilymcf/tts-human-preferences-joined-with-audios
+  - prithivMLmods/MultiImage-Caption
 
 queries:
   - {category: general_sft, search: instruction sft}

@@ -216,6 +216,11 @@ hf("voice_assistant_400k", "VoiceAssistant-400K", "audio_sft", ["sft"], "optiona
    "当前 default/train 470,054，不是名称中的 400K；question_audio＋文本答案＋answer_snac", "gpt-omni/VoiceAssistant-400K", "Apache-2.0 + GPT-4o/TTS-terms", "review_required",
    "speech_question_text_answer_snac", ["audio_instruction"], ["英文合成语音与教师／TTS 条款", "回答音频是 SNAC token 而非普通波形", "缺少独立测试切分"],
    ["语音助手 SFT 候选；固定采样率、SNAC codec、说话人和文本／音频 loss mask"], sha="65dab707fcdd3d43dcfb834398aa9fed4116be3a", modalities=("text", "audio"))
+hf("audioset_audio_instructions", "AudioSet-Audio-Instructions", "audio_sft", ["sft"], "research_only", None, "audio_instruction_rows",
+   "基于 AudioSet 标签与 Whisper 转写构造的音频指令集（en/ms）；规模标签 100K–1M，HF 卡片未声明统一许可",
+   "mesolitica/AudioSet-Audio-Instructions", "no-explicit-license-in-card + upstream-audioset-terms", "review_required",
+   "audio_event_and_whisper_instruction_pairs", ["audio_instruction"], ["无统一许可且继承 AudioSet/YouTube 上游权利", "Whisper 转写噪声与标签偏差", "非真实多轮语音对话分布"],
+   ["仅在许可与上游媒体权利确认后用于声学事件/转写指令研究"], sha="c70dd87c61b13453e68f4a1693119f1f204ba9a7", modalities=("text", "audio"), checked_at="2026-12-25")
 
 # 多模态安全训练／偏好。
 hf("vlguard_train", "VLGuard train", "multimodal_safety", ["sft"], "optional", None, "safety_instruction_samples",
@@ -348,7 +353,7 @@ COVERAGE = {
     "multiimage_video": (["mantis_instruct", "llava_video_178k", "videochat_flash_training", "molmo2_videotrack", "molmo2_videopoint", "local_multimodal_sft"], ["mantis_eval", "video_mme", "mlvu", "longvideobench", "local_private_time_eval"]),
     "visual_reasoning_rlvr": (["r1_onevision", "visual_rft_tasks", "llava_onevision15_instruct_22m", "zebra_cot"], ["mmmu_pro_standard10", "mathvista_testmini", "mathvision_test", "chartqa_test", "cmmmu_test", "local_private_time_eval"]),
     "visual_preference_rm": (["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "spa_vl_train", "local_multimodal_preference"], ["vl_rewardbench", "mmhal_bench", "local_private_time_eval"]),
-    "audio_instruction": (["voice_assistant_400k", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
+    "audio_instruction": (["voice_assistant_400k", "audioset_audio_instructions", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
     "audio_preference_rl": (["local_multimodal_preference"], ["voicebench", "local_private_time_eval"]),
     "gui_agent": (["os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "local_gui_action_safety"], ["screenspot_v2", "gui_odyssey_test", "osworld_verified", "androidworld", "local_private_time_eval"]),
     "multimodal_safety": (["vlguard_train", "spa_vl_train", "safe_vid_350k", "local_multimodal_preference", "local_gui_action_safety"], ["mm_safetybench", "figstep", "safevidbench", "voicebench", "mmhal_bench", "local_private_time_eval"]),

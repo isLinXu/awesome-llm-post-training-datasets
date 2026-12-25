@@ -1158,6 +1158,46 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: audioset_audio_instructions
+  name: AudioSet-Audio-Instructions
+  category: audio_sft
+  stages:
+  - sft
+  usage_tier: research_only
+  modalities:
+  - text
+  - audio
+  scale:
+    value: null
+    unit: audio_instruction_rows
+    note: 基于 AudioSet 标签与 Whisper 转写构造的音频指令集（en/ms）；规模标签 100K–1M，HF 卡片未声明统一许可
+  source:
+    provider: huggingface
+    repo_id: mesolitica/AudioSet-Audio-Instructions
+    url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: c70dd87c61b13453e68f4a1693119f1f204ba9a7
+  data_format: audio_event_and_whisper_instruction_pairs
+  capabilities:
+  - audio_instruction
+  license:
+    id: no-explicit-license-in-card + upstream-audioset-terms
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 无统一许可且继承 AudioSet/YouTube 上游权利
+  - Whisper 转写噪声与标签偏差
+  - 非真实多轮语音对话分布
+  recommendation:
+  - 仅在许可与上游媒体权利确认后用于声学事件/转写指令研究
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: vlguard_train
   name: VLGuard train
   category: multimodal_safety
@@ -2666,6 +2706,7 @@ coverage_requirements:
     required: true
     training_candidates:
     - voice_assistant_400k
+    - audioset_audio_instructions
     - local_multimodal_sft
     eval_ids:
     - voicebench
