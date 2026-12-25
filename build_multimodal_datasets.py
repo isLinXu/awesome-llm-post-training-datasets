@@ -20,7 +20,7 @@ ASSETS = []
 
 def add(id, name, category, stages, tier, value, unit, note, url, repo, lic, comm,
         access, fmt, caps, risks, rec, modalities, split="train", config=None,
-        sha=None, verified="official_checked", relations=None):
+        sha=None, verified="official_checked", relations=None, checked_at=TODAY):
     assert set(caps) <= MM_CAPS, (id, set(caps) - MM_CAPS)
     source = {
         "provider": "huggingface" if repo else ("local" if access == "local" else "official_project"),
@@ -41,16 +41,17 @@ def add(id, name, category, stages, tier, value, unit, note, url, repo, lic, com
         "access": access, "risks": risks, "recommendation": rec,
         "train_prohibited": tier == "eval_only", "eval_isolation_required": tier == "eval_only",
         "relations": relations or [],
-        "verification": {"status": verified, "checked_at": TODAY},
+        "verification": {"status": verified, "checked_at": checked_at},
     })
 
 
 def hf(id, name, category, stages, tier, value, unit, note, repo, lic, comm, fmt,
        caps, risks, rec, modalities=("text", "image"), split="train", config=None,
-       sha=None, access="public", verified="official_checked", relations=None):
+       sha=None, access="public", verified="official_checked", relations=None,
+       checked_at=TODAY):
     add(id, name, category, stages, tier, value, unit, note,
         f"https://huggingface.co/datasets/{repo}", repo, lic, comm, access, fmt,
-        caps, risks, rec, list(modalities), split, config, sha, verified, relations)
+        caps, risks, rec, list(modalities), split, config, sha, verified, relations, checked_at)
 
 
 def project(id, name, category, stages, tier, value, unit, note, url, lic, comm,
@@ -183,6 +184,13 @@ hf("r1_onevision", "R1-Onevision", "multimodal_reasoning", ["sft", "rlvr"], "opt
    "自然场景、科学、数学、OCR 和图表；SFT 与 RL 文件／配置必须分别固定", "Fancy-MLLM/R1-Onevision", "Apache-2.0 + mixed-upstream", "review_required",
    "image_formalized_reasoning_and_verifier_tasks", ["visual_reasoning_rlvr"], ["蒸馏轨迹不等于 RLVR 题集", "不同任务验证器和上游许可不同"],
    ["按任务拆分 SFT 与 RL；数学、OCR、检测等奖励分别重跑"], sha="904e96cb76d92ae40746e84c6b9809eb839937fd")
+hf("zebra_cot", "Zebra-CoT", "multimodal_reasoning", ["sft"], "research_only", 182000, "interleaved_reasoning_samples_approx",
+   "arXiv:2507.16746 官方口径超 182K 条图文交错 CoT 推理轨迹（科学、2D/3D、逻辑与博弈）；属于推理 SFT，而非在线 RLVR 验证任务集",
+   "multimodal-reasoning-lab/Zebra-CoT", "CC-BY-NC-4.0", "noncommercial",
+   "interleaved_image_text_reasoning_traces", ["visual_reasoning_rlvr", "visual_instruction"],
+   ["非商用许可", "图文交错输出需模型与 processor 支持，不可直接套用纯文本模板", "推理轨迹不等于可验证 RLVR 题集"],
+   ["仅作非商用多模态交错推理 SFT 研究候选；固定 revision 并核验上游图像来源"],
+   sha="f6d1defc169d19180a69f517925ed6cbb06a1c97", checked_at="2026-12-25")
 project("visual_rft_tasks", "Visual-RFT task data", "multimodal_rlvr", ["rlvr"], "research_only", None, "task_specific_rl_configs",
    "分类、检测、grounding 等任务分别使用官方数据与奖励；不是一个无差别全量包", "https://arxiv.org/html/2503.01785v1", "mixed-see-task-upstream", "review_required",
    "image_task_prompt_rule_verifier", ["visual_reasoning_rlvr", "visual_grounding"], ["COCO／LVIS／LISA 等上游许可不同", "IoU、分类和格式奖励不可混作通用正确性"],
@@ -333,12 +341,12 @@ ev("mmbench_cn", "MMBench-CN", None, "chinese_multimodal_questions", "dev-CN 与
 
 
 COVERAGE = {
-    "visual_instruction": (["pixmo_ask_model_anything", "pixmo_cap_qa", "llava_onevision15_instruct_22m", "finevision", "llava_instruct_150k", "llava15_mix665k", "local_multimodal_sft"], ["mmmu_validation", "mmstar", "mmbench_cn", "local_private_time_eval"]),
+    "visual_instruction": (["pixmo_ask_model_anything", "pixmo_cap_qa", "llava_onevision15_instruct_22m", "finevision", "llava_instruct_150k", "llava15_mix665k", "zebra_cot", "local_multimodal_sft"], ["mmmu_validation", "mmstar", "mmbench_cn", "local_private_time_eval"]),
     "visual_grounding": (["pixmo_points", "pixmo_point_explanations", "molmo2_videopoint", "os_atlas_action_sft", "visual_rft_tasks"], ["screenspot_v2", "pixmo_count_test", "local_private_time_eval"]),
     "visual_counting": (["pixmo_count_train", "pixmo_points", "molmo2_videopoint", "llava_onevision15_instruct_22m"], ["pixmo_count_test", "local_private_time_eval"]),
     "document_chart_ocr": (["pixmo_docs", "pixmo_cap_qa", "llava_onevision15_instruct_22m", "finevision", "mantis_instruct", "local_multimodal_sft"], ["docvqa_validation", "chartqa_test", "ocrbench", "mathvista_testmini", "local_private_time_eval"]),
     "multiimage_video": (["mantis_instruct", "llava_video_178k", "videochat_flash_training", "molmo2_videotrack", "molmo2_videopoint", "local_multimodal_sft"], ["mantis_eval", "video_mme", "mlvu", "longvideobench", "local_private_time_eval"]),
-    "visual_reasoning_rlvr": (["r1_onevision", "visual_rft_tasks", "llava_onevision15_instruct_22m"], ["mmmu_pro_standard10", "mathvista_testmini", "mathvision_test", "chartqa_test", "cmmmu_test", "local_private_time_eval"]),
+    "visual_reasoning_rlvr": (["r1_onevision", "visual_rft_tasks", "llava_onevision15_instruct_22m", "zebra_cot"], ["mmmu_pro_standard10", "mathvista_testmini", "mathvision_test", "chartqa_test", "cmmmu_test", "local_private_time_eval"]),
     "visual_preference_rm": (["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "spa_vl_train", "local_multimodal_preference"], ["vl_rewardbench", "mmhal_bench", "local_private_time_eval"]),
     "audio_instruction": (["voice_assistant_400k", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
     "audio_preference_rl": (["local_multimodal_preference"], ["voicebench", "local_private_time_eval"]),

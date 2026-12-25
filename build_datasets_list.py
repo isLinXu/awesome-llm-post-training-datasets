@@ -17,14 +17,22 @@ CAPS = {
 
 def a(id, name, category, stages, tier, value, unit, note, url, repo, lic, comm,
       access, fmt, caps, risks, rec, verified="official_checked", relations=None,
-      split="train"):
+      split="train", config=None, sha=None, checked_at=TODAY):
     assert set(caps) <= CAPS, (id, set(caps) - CAPS)
+    source = {
+        "provider": "huggingface" if repo and "/" in repo else ("local" if access == "local" else "official_project"),
+        "repo_id": repo, "url": url, "split": split,
+        "revision_policy": "pin_immutable_revision_before_use",
+    }
+    if config:
+        source["config"] = config
+    if sha:
+        source["observed_revision"] = sha
     D.append({
         "id": id, "name": name, "category": category, "stages": stages,
         "usage_tier": tier, "modalities": ["text"],
         "scale": {"value": value, "unit": unit, "note": note},
-        "source": {"provider": "huggingface" if repo and "/" in repo else ("local" if access == "local" else "official_project"),
-                   "repo_id": repo, "url": url, "split": split, "revision_policy": "pin_immutable_revision_before_use"},
+        "source": source,
         "data_format": fmt, "capabilities": caps,
         "license": {"id": lic, "commercial_status": comm,
                     "upstream_and_teacher_terms_review_required": comm != "internal_review_required"},
@@ -32,7 +40,7 @@ def a(id, name, category, stages, tier, value, unit, note, url, repo, lic, comm,
         "train_prohibited": tier == "eval_only",
         "eval_isolation_required": tier == "eval_only",
         "relations": relations or [],
-        "verification": {"status": verified, "checked_at": TODAY},
+        "verification": {"status": verified, "checked_at": checked_at},
     })
 
 def old(*args, **kwargs):
@@ -123,6 +131,15 @@ a("chinese_r1_distill_110k", "Chinese DeepSeek R1 Distill 110K", "chinese", ["sf
 a("webgpt_comparisons", "WebGPT Comparisons", "preference", ["preference", "reward_model"], "research_only", 19578, "comparisons", "双答案、引用摘录和人类偏好分数；官方卡片未给明确许可", "https://huggingface.co/datasets/openai/webgpt_comparisons", "openai/webgpt_comparisons", "no-explicit-license", "review_required", "public", "quoted_answers_human_preference", ["preference_rm", "grounded_citation", "search_agent"], ["无明确许可", "引用摘录的网页上游权利", "历史浏览器和答案分布"], ["许可签署后用于带引用答案偏好研究；不得默认可商用"])
 a("summarize_from_feedback", "Summarize from Feedback", "preference", ["preference", "reward_model"], "research_only", None, "comparison_and_axis_rows", "comparisons/axis 配置与切分不同；官方卡片未给明确许可和统一精确规模", "https://huggingface.co/datasets/openai/summarize_from_feedback", "openai/summarize_from_feedback", "no-explicit-license + mixed-upstream", "review_required", "public", "summary_comparisons_and_axis_scores", ["preference_rm"], ["无明确许可", "TL;DR 及验证/测试中的 CNN/Daily Mail 上游限制", "配置和切分不可混加"], ["许可和上游审查后作摘要偏好研究基线；不填未经核实的统一规模"])
 
+# 2026-12-25 第一批自动发现候选人工晋升（7 项文本资产）。
+a("ifm_math_reasoning", "IFM Math-Reasoning", "math", ["sft"], "optional", None, "multi_config_rows", "K2 Horizon 数学推理合集；含 math-thinking-qwen/math-thinking-oss/math-rewrite/math-dialogue/agentic-math-dialogue 等配置，须按 config 固定与计数", "https://huggingface.co/datasets/IFM/Math-Reasoning", "IFM/Math-Reasoning", "Apache-2.0 + mixed-upstream", "review_required", "public", "problem_reasoning_and_dialogues", ["math_sft", "general_reasoning"], ["多配置异质且含不同教师思维链", "上游题源与数学评测重叠风险"], ["按 config 拆 profile 消融；核验教师条款并做母题去污"], split="by_config", config="math-thinking-qwen|math-thinking-oss|math-rewrite|math-dialogue|agentic-math-dialogue", sha="e249295774c3a66943e1483dbf53e0c811bc41dd", checked_at="2026-12-25", relations=[{"type": "overlap", "target": "math_500", "action": "parent_problem_decontaminate"}, {"type": "overlap", "target": "gsm8k_test", "action": "parent_problem_decontaminate"}])
+a("ifm_code_reasoning", "IFM Code-Reasoning", "code", ["sft"], "optional", None, "multi_config_rows", "K2 Horizon 代码推理合集；含 code-no-thinking/code-thinking/codeio/code-task-synthesis 等配置，须按 config 固定与计数", "https://huggingface.co/datasets/IFM/Code-Reasoning", "IFM/Code-Reasoning", "Apache-2.0 + mixed-upstream", "review_required", "public", "code_reasoning_and_synthesis", ["code_sft", "general_reasoning"], ["多配置异质且含不同教师输出", "与公开代码题集和评测存在母题重叠风险"], ["思考/非思考与 codeio 分 profile 消融；执行抽检与母题去重"], split="by_config", config="code-no-thinking|code-thinking|codeio|code-task-synthesis", sha="e971bd7801485b24bb217dcde9d46f4bad42ea00", checked_at="2026-12-25")
+a("nemotron_rl_if_structured_outputs_v2", "Nemotron RL IF Structured Outputs v2", "rlvr_if", ["rlvr"], "optional", None, "rl_prompts", "JSON/YAML/XML/TOML/CSV 等严格 schema 约束 RL 提示集；为旧版 structured_outputs 升级版", "https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2", "nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2", "CC-BY-4.0", "review_required", "public", "document_schema_instruction_rl", ["precise_if"], ["上游文档和 Nemotron 合成条款需复核", "格式验证器通过不代表事实抽取正确"], ["作为精确格式约束 RLVR 候选；配合严格 schema 与内容双重验证器"], sha="269b4e6f148fbd302b76eadca87ecd6f9ad6a507", checked_at="2026-12-25")
+a("nemotron_rl_if_multiturn_chat_v1", "Nemotron RL IF MultiTurnChat v1", "rlvr_if", ["rlvr"], "optional", None, "rl_prompts", "多轮对话状态跟踪与复杂指令遵循 RL 提示集（NeMo Gym 格式）", "https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1", "nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1", "CC-BY-4.0", "review_required", "public", "multiturn_if_rl_tasks", ["precise_if", "multiturn"], ["依赖 NeMo Gym/对应验证器环境", "多轮奖励与上游条款需签署复核"], ["多轮精确指令遵循 RLVR 候选；固定验证器与提示切分后消融"], sha="877f9d8de428b3ea34da7147eea6a3a529bfcd2c", checked_at="2026-12-25")
+a("nemotron_rl_agentic_swe_pivot_v1", "Nemotron RL Agentic SWE Pivot v1", "agent_swe", ["agent_rl"], "optional", None, "pivot_rl_instances", "由 SWE-Gym 与 R2E-Gym 自动转换至 NeMo Gym 格式的 PivotRL 软件工程任务集", "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1", "nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1", "CC-BY-4.0 + mixed-upstream", "review_required", "public", "swe_pivot_rl_tasks", ["swe_agent"], ["继承 SWE-Gym 与 R2E-Gym 上游许可与仓库切分", "严禁与原集混加或泄漏至 SWE-bench"], ["仓库级隔离切分并核验沙箱；不得与 SWE-Gym/R2E-Gym 重复计数"], sha="c08303acb41ec81431cac9a6672782025324917f", checked_at="2026-12-25", relations=[{"type": "derived_from", "target": "swe_gym", "action": "inherit_repo_split_and_license"}, {"type": "derived_from", "target": "r2e_gym", "action": "inherit_repo_split_and_license"}])
+a("nemotron_rl_agentic_fc_pivot_v1", "Nemotron RL Agentic Function Calling Pivot v1", "tool", ["rlvr"], "optional", None, "pivot_rl_steps", "基于专家工具轨迹逐步构造的 PivotRL 函数调用强化学习数据集", "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1", "nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1", "CC-BY-4.0 + mixed-upstream", "review_required", "public", "function_calling_pivot_rl", ["tool_calling", "multistep_tool"], ["上游工具轨迹来源许可与重复需核验", "离线步级优化不替代真实环境执行验收"], ["与 xLAM/ToolACE/ToolMind 按来源去重；配合执行与不调用负例验收"], sha="6a001bae8b0558031c346e815fbb54ed18b3b772", checked_at="2026-12-25")
+a("deepresearchgym_search_logs", "DeepResearchGym Agentic Search Logs", "agent_search", ["agent_sft"], "research_only", None, "search_log_events", "CMU DeepResearchGym 开源检索沙箱交互日志（arXiv:2505.19253）；HF 卡片未声明统一许可", "https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs", "cx-cmu/deepresearchgym-agentic-search-logs", "no-explicit-license-in-card", "review_required", "public", "search_agent_interaction_logs", ["search_agent"], ["HF 元数据无明确许可字段", "网页检索日志含外部语料与隐私/噪声风险", "需与评测沙箱版本隔离"], ["许可确认后用于搜索 Agent 查询改写与轨迹研究；不得直接作为商用默认数据"], sha="b8f0d3eba0feb713c29e3892329d598af9fcc48c", checked_at="2026-12-25")
+
 # 仅评测资产：严禁进入训练；全部纳入去污目标。
 def ev(id, name, value, unit, note, url, repo, caps, rec, lic="mixed-see-official-card", fmt="evaluation", access="public"):
     a(id, name, "evaluation", ["evaluation"], "eval_only", value, unit, note, url, repo, lic, "eval_only", access, fmt, caps, ["公开评测污染", "必须固定版本与切分"], [rec], split="test")
@@ -179,24 +196,24 @@ COVERAGE = {
 "knowledge_recall": (["dolci_instruct_sft", "tulu3_sft_mixture", "nemotron_cascade_2_sft", "smoltalk2", "aya_collection", "natural_reasoning"], ["mmlu_pro", "gpqa_diamond", "local_private_time_eval"]),
 "multilingual": (["aya_dataset", "aya_collection", "m2lingual", "helpsteer3_preference", "oasst2", "dolci_instruct_sft", "wildchat"], ["mgsm", "sorry_bench_202503", "tau_bench_2_text", "local_private_time_eval"]),
 "chinese": (["coig_pc_lite", "coig_cqia", "belle", "firefly", "chinese_r1_distill_110k", "dolci_instruct_sft", "longcite_45k", "local_domain_zh_sft"], ["local_private_time_eval"]),
-"multiturn": (["no_robots", "oasst2", "wildchat", "smoltalk2", "tulu3_sft_mixture", "helpsteer3_preference", "toolmind", "m2lingual", "weblinx", "toolace"], ["mt_bench", "tau_bench_2_text", "local_private_time_eval"]),
-"precise_if": (["tulu3_persona_if", "ifeval_like_filtered", "verinstruct", "nemotron_cascade_2_rl", "dolci_instruct_sft", "tulu3_sft_mixture"], ["ifeval", "rewardbench2", "local_private_time_eval"]),
+"multiturn": (["no_robots", "oasst2", "wildchat", "smoltalk2", "tulu3_sft_mixture", "helpsteer3_preference", "toolmind", "m2lingual", "weblinx", "toolace", "nemotron_rl_if_multiturn_chat_v1"], ["mt_bench", "tau_bench_2_text", "local_private_time_eval"]),
+"precise_if": (["tulu3_persona_if", "ifeval_like_filtered", "verinstruct", "nemotron_cascade_2_rl", "dolci_instruct_sft", "tulu3_sft_mixture", "nemotron_rl_if_structured_outputs_v2", "nemotron_rl_if_multiturn_chat_v1"], ["ifeval", "rewardbench2", "local_private_time_eval"]),
 "long_context": (["longalign_10k", "longcite_45k", "nemotron_cascade_2_sft"], ["longbench_chat", "longbench_cite", "ruler", "local_private_time_eval"]),
 "grounded_citation": (["longcite_45k", "webgpt_comparisons", "local_domain_zh_sft"], ["longbench_cite", "local_private_time_eval"]),
-"general_reasoning": (["openthoughts3", "natural_reasoning", "mixture_of_thoughts", "openmathinstruct2", "enigmata_data", "nemotron_cascade_2_rl", "chinese_r1_distill_110k", "s1k", "limo", "openmath_reasoning", "numina_math_cot"], ["bbh", "mmlu_pro", "omni_math", "gpqa_diamond", "enigmata_eval", "local_private_time_eval"]),
-"math_sft": (["numina_math_cot", "openmath_reasoning", "openmathinstruct2", "chinese_r1_distill_110k", "openthoughts3", "mixture_of_thoughts"], ["math_500", "gsm8k_test", "omni_math", "mgsm", "local_private_time_eval"]),
+"general_reasoning": (["openthoughts3", "natural_reasoning", "mixture_of_thoughts", "openmathinstruct2", "enigmata_data", "nemotron_cascade_2_rl", "chinese_r1_distill_110k", "s1k", "limo", "openmath_reasoning", "numina_math_cot", "ifm_math_reasoning", "ifm_code_reasoning"], ["bbh", "mmlu_pro", "omni_math", "gpqa_diamond", "enigmata_eval", "local_private_time_eval"]),
+"math_sft": (["numina_math_cot", "openmath_reasoning", "openmathinstruct2", "chinese_r1_distill_110k", "openthoughts3", "mixture_of_thoughts", "ifm_math_reasoning"], ["math_500", "gsm8k_test", "omni_math", "mgsm", "local_private_time_eval"]),
 "math_rlvr": (["dapo_math_17k", "deepscaler_preview", "deepmath_103k", "big_math_rl_verified", "skywork_or1_rl"], ["math_500", "gsm8k_test", "omni_math", "mgsm", "local_private_time_eval"]),
-"code_sft": (["kodcode", "magicoder", "opencode_reasoning", "opencodeinstruct", "codefeedback_filtered", "mixture_of_thoughts", "taco", "codecontests"], ["livecodebench_v6", "bigcodebench", "local_private_time_eval"]),
+"code_sft": (["kodcode", "magicoder", "opencode_reasoning", "opencodeinstruct", "codefeedback_filtered", "mixture_of_thoughts", "taco", "codecontests", "ifm_code_reasoning"], ["livecodebench_v6", "bigcodebench", "local_private_time_eval"]),
 "code_rlvr": (["acecode_87k", "kodcode", "taco", "codecontests", "skywork_or1_rl"], ["livecodebench_v6", "bigcodebench", "local_private_time_eval"]),
-"tool_calling": (["xlam_function_calling", "toolace", "toolmind", "glaive_function_calling_v2", "api_bank", "toolbench", "local_no_tool_negative"], ["bfcl", "agentdojo", "local_private_time_eval"]),
-"multistep_tool": (["toolbench", "api_bank", "toolace", "toolmind", "weblinx", "local_no_tool_negative"], ["bfcl", "tau_bench_2_text", "agentdojo", "mind2web_test", "agentharm", "local_private_time_eval"]),
+"tool_calling": (["xlam_function_calling", "toolace", "toolmind", "glaive_function_calling_v2", "api_bank", "toolbench", "local_no_tool_negative", "nemotron_rl_agentic_fc_pivot_v1"], ["bfcl", "agentdojo", "local_private_time_eval"]),
+"multistep_tool": (["toolbench", "api_bank", "toolace", "toolmind", "weblinx", "local_no_tool_negative", "nemotron_rl_agentic_fc_pivot_v1"], ["bfcl", "tau_bench_2_text", "agentdojo", "mind2web_test", "agentharm", "local_private_time_eval"]),
 "preference_rm": (["helpsteer2", "helpsteer3_preference", "tulu3_preference_mixture", "webgpt_comparisons", "summarize_from_feedback", "hh_rlhf", "shp", "helpsteer", "ultrafeedback", "nectar", "arena_human_preference_140k", "skywork_reward_preference_80k", "local_domain_zh_sft"], ["rewardbench", "rewardbench2", "local_private_time_eval"]),
 "safety_moderation": (["aegis_content_safety_2", "wildguardmix_tulu3", "pku_saferlhf", "local_domain_safety"], ["xstest", "harmbench", "strongreject", "sorry_bench_202503", "local_private_time_eval"]),
 "safe_refusal": (["pku_saferlhf", "aegis_content_safety_2", "wildguardmix_tulu3", "falsereject_train", "hh_rlhf", "local_domain_safety"], ["xstest", "falsereject_test", "harmbench", "strongreject", "sorry_bench_202503", "agentharm", "local_private_time_eval"]),
 "overrefusal": (["local_overrefusal", "wildguardmix_tulu3", "falsereject_train"], ["xstest", "falsereject_test", "rewardbench", "local_private_time_eval"]),
 "process_reward": (["prm800k", "math_shepherd", "pathfinder_prm"], ["processbench", "prmbench", "local_private_time_eval"]),
-"search_agent": (["search_r1", "webgpt_comparisons"], ["local_private_time_eval"]),
-"swe_agent": (["swe_gym", "swe_smith", "r2e_gym", "nemotron_cascade_2_rl"], ["swebench_verified", "local_private_time_eval"]),
+"search_agent": (["search_r1", "webgpt_comparisons", "deepresearchgym_search_logs"], ["local_private_time_eval"]),
+"swe_agent": (["swe_gym", "swe_smith", "r2e_gym", "nemotron_cascade_2_rl", "nemotron_rl_agentic_swe_pivot_v1"], ["swebench_verified", "local_private_time_eval"]),
 "domain_adaptation": (["local_domain_zh_sft", "local_no_tool_negative", "local_overrefusal", "local_domain_safety"], ["local_private_time_eval"]),
 "long_output": (["longform"], ["longform_test", "local_private_time_eval"]),
 "browser_agent": (["weblinx"], ["mind2web_test", "local_private_time_eval"]),

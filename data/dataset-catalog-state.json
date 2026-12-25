@@ -3617,6 +3617,9 @@
       "url": "https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m"
     },
     "IFM/Code-Reasoning": {
+      "canonical_dataset_ids": [
+        "ifm_code_reasoning"
+      ],
       "first_seen_at": "2026-11-10T00:43:48Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -3669,7 +3672,7 @@
       },
       "score": 7.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "code",
@@ -3708,6 +3711,9 @@
       "url": "https://huggingface.co/datasets/IFM/Code-Reasoning"
     },
     "IFM/Math-Reasoning": {
+      "canonical_dataset_ids": [
+        "ifm_math_reasoning"
+      ],
       "first_seen_at": "2026-11-10T00:43:48Z",
       "last_counted_run": "2026-12-05T23:17:22Z",
       "last_seen_at": "2026-12-05T23:17:22Z",
@@ -3760,7 +3766,7 @@
       },
       "score": 10.0,
       "seen_count": 26,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "math",
@@ -14169,6 +14175,9 @@
       "url": "https://huggingface.co/datasets/cublya/Code-Reasoning"
     },
     "cx-cmu/deepresearchgym-agentic-search-logs": {
+      "canonical_dataset_ids": [
+        "deepresearchgym_search_logs"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -14235,7 +14244,7 @@
       },
       "score": 8.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "agent_search",
@@ -14398,6 +14407,7 @@
         "human preference",
         "multi image"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "datapointai/multi-step-image-edit-human-preferences-475k",
       "review": {
         "decontaminated": false,
@@ -14408,7 +14418,7 @@
       },
       "score": 13.5,
       "seen_count": 18,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "preference",
@@ -16000,6 +16010,7 @@
       "queries": [
         "human preference"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "emilymcf/tts-human-preferences-featurized-audio",
       "review": {
         "decontaminated": false,
@@ -16010,7 +16021,7 @@
       },
       "score": 9.0,
       "seen_count": 22,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "preference",
@@ -16064,6 +16075,7 @@
       "queries": [
         "human preference"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "emilymcf/tts-human-preferences-joined",
       "review": {
         "decontaminated": false,
@@ -16074,7 +16086,7 @@
       },
       "score": 9.0,
       "seen_count": 26,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "preference",
@@ -16120,6 +16132,7 @@
       "queries": [
         "human preference"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "emilymcf/tts-human-preferences-joined-with-audios",
       "review": {
         "decontaminated": false,
@@ -16130,7 +16143,7 @@
       },
       "score": 9.0,
       "seen_count": 27,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "preference",
@@ -20539,6 +20552,9 @@
       "url": "https://huggingface.co/datasets/mortadagzar/function-calling-synthetic-glm53-flash-5k"
     },
     "multimodal-reasoning-lab/Zebra-CoT": {
+      "canonical_dataset_ids": [
+        "zebra_cot"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -20598,7 +20614,7 @@
       },
       "score": 15.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "reasoning",
@@ -21006,6 +21022,9 @@
       "url": "https://huggingface.co/datasets/nphearum/Code-Reasoning-4k"
     },
     "nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_agentic_fc_pivot_v1"
+      ],
       "first_seen_at": "2026-12-09T02:42:26Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21051,7 +21070,7 @@
       },
       "score": 11.5,
       "seen_count": 18,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "tool",
@@ -21084,6 +21103,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1"
     },
     "nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_agentic_swe_pivot_v1"
+      ],
       "first_seen_at": "2026-11-10T00:43:48Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21132,7 +21154,7 @@
       },
       "score": 7.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "agent_swe",
@@ -21349,6 +21371,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1"
     },
     "nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_if_multiturn_chat_v1"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21396,7 +21421,7 @@
       },
       "score": 14.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -21434,6 +21459,9 @@
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1"
     },
     "nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2": {
+      "canonical_dataset_ids": [
+        "nemotron_rl_if_structured_outputs_v2"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -21504,7 +21532,7 @@
       },
       "score": 9.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -27527,393 +27555,17 @@
   },
   "generated_at": "2026-12-25T06:25:06Z",
   "last_run": {
-    "assets": 175,
-    "changes": [
-      {
-        "changes": {
-          "likes": {
-            "new": 2250,
-            "old": 2236
-          }
-        },
-        "dataset_ids": [
-          "hh_rlhf"
-        ],
-        "repo_id": "Anthropic/hh-rlhf"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 751,
-            "old": 750
-          }
-        },
-        "dataset_ids": [
-          "chinese_r1_distill_110k"
-        ],
-        "repo_id": "Congliu/Chinese-DeepSeek-R1-Distill-data-110k"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 358,
-            "old": 357
-          }
-        },
-        "dataset_ids": [
-          "math_500"
-        ],
-        "repo_id": "HuggingFaceH4/MATH-500"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 1259,
-            "old": 1248
-          }
-        },
-        "dataset_ids": [
-          "gpqa_diamond"
-        ],
-        "repo_id": "Idavidrein/gpqa"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 124,
-            "old": 123
-          }
-        },
-        "dataset_ids": [
-          "opencodeinstruct"
-        ],
-        "repo_id": "nvidia/OpenCodeInstruct"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 504,
-            "old": 481
-          }
-        },
-        "dataset_ids": [
-          "openmathinstruct2"
-        ],
-        "repo_id": "nvidia/OpenMathInstruct-2"
-      },
-      {
-        "changes": {
-          "likes": {
-            "new": 2033,
-            "old": 2009
-          }
-        },
-        "dataset_ids": [
-          "gsm8k_test"
-        ],
-        "repo_id": "openai/gsm8k"
-      }
-    ],
+    "assets": 183,
+    "changes": [],
     "errors": [],
     "generated_at": "2026-12-25T06:25:06Z",
     "history_pruned": 0,
-    "mode": "metadata+discovery",
-    "new_candidates": [
-      {
-        "repo_id": "scgen/SecBaRT-supervised-fine-tuning",
-        "score": 12.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "Zhaoming213/SupervisedFine-Tuning-unrestricted",
-        "score": 6.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "antonhome/indian-legal-supervised-fine-tuning-data",
-        "score": 12.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "Prarabdha/indian-legal-supervised-fine-tuning-data",
-        "score": 12.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-v2-qwen3.5-122b-131k-opencode-literal-rescue-v2-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-structured-minimax-m27-131k-traces",
-        "score": 10.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-freeform-qwen3.5-122b-131k-opencode-traces",
-        "score": 10.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-calendar-qwen3.5-122b-131k-opencode-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/nemotron-gym-instruction-following-calendar-minimax-m27-131k-traces",
-        "score": 10.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/instruction-following-multiturnchat-v3-qwen3.5-122b-131k-opencode-traces",
-        "score": 12.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/instruction-following-citation-qwen3.5-122b-131k-opencode-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/glm52-datagen-r11-83-instruction-following-adversarial-v3-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/glm52-datagen-r11-108-instruction-following-multiturnchat-v2-traces",
-        "score": 12.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "open-athena/glm52-datagen-r11-106-instruction-following-citation-traces",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "timodonnell/bixbench-instruction-following-fixes",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-instruction_following-structured_outputs",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-instruction_following",
-        "score": 10.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1",
-        "score": 14.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1",
-        "score": 10.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1",
-        "score": 7.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "nvidia/Nemotron-SFT-Long-Context-Transduction-v1",
-        "score": 8.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "cx-cmu/deepresearchgym-agentic-search-logs",
-        "score": 8.5,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "PSanni/halo-search-agent-musique",
-        "score": 11.5,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "Mincroft/search-agent-sec-train-data",
-        "score": 10.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "jackyk02/nemotron-sft-agentic-v2-search-qwen3.6-35b-a3b-fp8-embeddings-256k",
-        "score": 7.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "kookhh0827/copy-inflation-search-agents",
-        "score": 11.5,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "dlab-cmu/agent-guided-graph-search",
-        "score": 10.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "yang335/search_agent_hl_to_i18n_transport",
-        "score": 10.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "liuqi6777/bcp_search_agent_trajectory",
-        "score": 10.5,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "iselabvn/Search-Agentic-v1",
-        "score": 10.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "MaziyarPanahi/Jev-Safety-Refusal-Decisions-150K",
-        "score": 9.5,
-        "suggested_category": "safety"
-      },
-      {
-        "repo_id": "trngmtam/adaption-vn-ecommerce-safety-refusals",
-        "score": 9.0,
-        "suggested_category": "safety"
-      },
-      {
-        "repo_id": "mvrcii/safety-refusals",
-        "score": 12.5,
-        "suggested_category": "safety"
-      },
-      {
-        "repo_id": "Jammies-io/safety-refusal",
-        "score": 9.0,
-        "suggested_category": "safety"
-      },
-      {
-        "repo_id": "MHkhan50/a11ybridge-web-agents",
-        "score": 7.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "lukakuma/web-agent-rollouts",
-        "score": 9.0,
-        "suggested_category": "agent_browser"
-      },
-      {
-        "repo_id": "SleshAI/web-agent-trajectories-sample",
-        "score": 7.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "umariqbal/web-agent-attack-benchmark",
-        "score": 7.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "webagentlab/webchain",
-        "score": 7.5,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "EvaNing123/Execution-Time-Warnings-for-Web-Agents",
-        "score": 7.0,
-        "suggested_category": "agent_search"
-      },
-      {
-        "repo_id": "aisyahrevolab/multilingual-prompt-injection-safety-eval",
-        "score": 7.5,
-        "suggested_category": "safety"
-      },
-      {
-        "repo_id": "stindardlogic/prompt-injection-defense-dpo-3k",
-        "score": 8.0,
-        "suggested_category": "preference"
-      },
-      {
-        "repo_id": "kfkas/visual_instruction_dataset",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "kfkas/hansung_visual_instruction_dataset",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "jiyatai/visual_instruction_tuning_ID_reference",
-        "score": 9.5,
-        "suggested_category": "vision_sft"
-      },
-      {
-        "repo_id": "kfkas/hausung_visual_instruction_dataset",
-        "score": 9.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "iocuydi/amharic-visual-instruction-tuning",
-        "score": 9.0,
-        "suggested_category": "vision_sft"
-      },
-      {
-        "repo_id": "openllmplayground/pandagpt_visual_instruction_dataset",
-        "score": 11.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "prithivMLmods/MultiImage-Caption",
-        "score": 6.5,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "hanngao/visual_human_preferences",
-        "score": 9.0,
-        "suggested_category": "preference"
-      },
-      {
-        "repo_id": "Aquiles-ai/Kairos-Multimodal-Reasoning",
-        "score": 9.0,
-        "suggested_category": "reasoning"
-      },
-      {
-        "repo_id": "multimodal-reasoning-lab/Zebra-CoT",
-        "score": 15.0,
-        "suggested_category": "reasoning"
-      },
-      {
-        "repo_id": "mesolitica/AudioSet-Audio-Instructions",
-        "score": 6.0,
-        "suggested_category": "general_sft"
-      },
-      {
-        "repo_id": "PRHW/loom-benchmark-swe-bench-multimodal",
-        "score": 6.0,
-        "suggested_category": "agent_swe"
-      },
-      {
-        "repo_id": "Elfsong/musicai-background-music-audio-llm-benchmark",
-        "score": 11.5,
-        "suggested_category": "evaluation"
-      }
-    ],
-    "pending_candidates": 315,
-    "queries_run": 35,
-    "refreshed_ok": 101,
-    "tracked_total": 101
+    "mode": "offline",
+    "new_candidates": [],
+    "pending_candidates": 303,
+    "queries_run": 0,
+    "refreshed_ok": 0,
+    "tracked_total": 109
   },
   "repositories": {
     "AI4Math/MathVista": {
@@ -33882,6 +33534,6 @@
   "schema_version": "1.0",
   "source_catalog": {
     "path": "datasets-list.yaml",
-    "sha256": "961ce4266807d886e670992d1ed8c3dce58c8f9dee2ee88b1abfcb4f584e6107"
+    "sha256": "fb8cd7b6e94a0f3d0729a0698033a326974f63d236c1a83362fe14fec6a3fbd4"
   }
 }

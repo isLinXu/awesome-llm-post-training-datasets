@@ -914,6 +914,47 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: zebra_cot
+  name: Zebra-CoT
+  category: multimodal_reasoning
+  stages:
+  - sft
+  usage_tier: research_only
+  modalities:
+  - text
+  - image
+  scale:
+    value: 182000
+    unit: interleaved_reasoning_samples_approx
+    note: arXiv:2507.16746 官方口径超 182K 条图文交错 CoT 推理轨迹（科学、2D/3D、逻辑与博弈）；属于推理 SFT，而非在线 RLVR 验证任务集
+  source:
+    provider: huggingface
+    repo_id: multimodal-reasoning-lab/Zebra-CoT
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: f6d1defc169d19180a69f517925ed6cbb06a1c97
+  data_format: interleaved_image_text_reasoning_traces
+  capabilities:
+  - visual_reasoning_rlvr
+  - visual_instruction
+  license:
+    id: CC-BY-NC-4.0
+    commercial_status: noncommercial
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 非商用许可
+  - 图文交错输出需模型与 processor 支持，不可直接套用纯文本模板
+  - 推理轨迹不等于可验证 RLVR 题集
+  recommendation:
+  - 仅作非商用多模态交错推理 SFT 研究候选；固定 revision 并核验上游图像来源
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: visual_rft_tasks
   name: Visual-RFT task data
   category: multimodal_rlvr
@@ -2534,6 +2575,7 @@ coverage_requirements:
     - finevision
     - llava_instruct_150k
     - llava15_mix665k
+    - zebra_cot
     - local_multimodal_sft
     eval_ids:
     - mmmu_validation
@@ -2598,6 +2640,7 @@ coverage_requirements:
     - r1_onevision
     - visual_rft_tasks
     - llava_onevision15_instruct_22m
+    - zebra_cot
     eval_ids:
     - mmmu_pro_standard10
     - mathvista_testmini

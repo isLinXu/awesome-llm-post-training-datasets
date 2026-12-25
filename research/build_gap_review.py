@@ -9,8 +9,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DOC = yaml.safe_load((ROOT / "datasets-list.yaml").read_text(encoding="utf-8"))
 MM_DOC = yaml.safe_load((ROOT / "datasets-multimodal.yaml").read_text(encoding="utf-8"))
 MM_IDS = {item["id"] for item in MM_DOC["datasets"]}
-# 本报告记录历史上的文本 awesome 差分，不能把后续多模态扩展倒写进旧结论。
-DATASETS = [item for item in DOC["datasets"] if item["id"] not in MM_IDS]
+# 本报告记录历史上的文本 awesome 差分（2026-11-09），不能把后续多模态扩展或新增晋升倒写进旧结论。
+DATASETS = [
+    item for item in DOC["datasets"]
+    if item["id"] not in MM_IDS and item.get("verification", {}).get("checked_at") == "2026-11-09"
+]
 TEXT_COVERAGE = dict(list(DOC["coverage_requirements"].items())[:26])
 BY_ID = {x["id"]: x for x in DATASETS}
 PREVIOUS = set(DOC["provenance"]["previous_asset_ids"])

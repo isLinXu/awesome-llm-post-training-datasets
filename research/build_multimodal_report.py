@@ -42,11 +42,11 @@ modality_counts = Counter(modality for item in ASSETS for modality in item["moda
 lines = [
     "# 多模态 Base 模型后训练数据集调研与物料清单",
     "",
-    "> 快照：2026-11-09。范围是图像、视频、音频与 GUI Agent 的后训练理解、指令、偏好／奖励、RLVR、安全和独立评测；不纳入媒体生成、raw caption、特征对齐预训练或 mid-training。",
+    "> 快照基线：2026-11-09（2026-12-25 增补 `zebra_cot`）。范围是图像、视频、音频与 GUI Agent 的后训练理解、指令、偏好／奖励、RLVR、安全和独立评测；不纳入媒体生成、raw caption、特征对齐预训练或 mid-training。",
     "",
     "## 1. 结论与交付边界",
     "",
-    f"本次在保留原 **114 项文本资产**的基础上新增 **{len(ASSETS)} 项多模态资产、{len(MM['coverage_requirements'])} 项能力**，合并后 canonical 共 **{len(DOC['datasets'])} 项资产、{len(DOC['coverage_requirements'])} 项能力**。新增部分包含 **{len(ASSETS)-counts['eval_only']} 项训练／研究／本地物料**和 **{counts['eval_only']} 项 eval_only 独立评测**。",
+    f"当前多模态扩展共 **{len(ASSETS)} 项资产、{len(MM['coverage_requirements'])} 项能力**（合并后 canonical 共 **{len(DOC['datasets'])} 项资产、{len(DOC['coverage_requirements'])} 项能力**，其中文本 **{len(DOC['datasets'])-len(ASSETS)} 项**）。扩展部分包含 **{len(ASSETS)-counts['eval_only']} 项训练／研究／本地物料**和 **{counts['eval_only']} 项 eval_only 独立评测**。",
     "",
     "这里的“补齐”是能力与治理覆盖闭合，不是穷尽公开数据，也不代表获得训练或商用授权。现有 `commercial-default-manifest.yaml` 与 `research-isolated-manifest.yaml` 仍是 **ERNIE 文本专用**；多模态 Base、processor、输入契约和硬件未指定前，不生成虚构的多模态启动配方。",
     "",
@@ -109,7 +109,7 @@ lines += [
     "| 数据集／ID | 模态 | 阶段／层级 | 规模与口径 | 许可口径 | 来源 |",
     "|---|---|---|---|---|---|",
 ]
-lines += asset_rows(["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "r1_onevision", "visual_rft_tasks"])
+lines += asset_rows(["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "r1_onevision", "zebra_cot", "visual_rft_tasks"])
 lines += [
     "",
     "偏好数据按三类分开：**人类修正／排序、AI 反馈、构造负例**。不得把 pair 展开数当独立提示数，也不得把 chosen 默认成安全答案。VL-RewardBench 当前卡片为 1,247 条，和论文常用的 1,250 口径差异被显式保留。[VL-RewardBench 官方项目](https://vl-rewardbench.github.io/)",

@@ -2,15 +2,15 @@
 
 面向**文本与多模态 Base 模型**的指令、SFT、偏好／DPO、RLVR、PRM、Agent 与独立评测数据物料库。覆盖文本、图像、视频、音频，包含人工维护的 canonical 总表、自动分类与更新流程，以及 ERNIE 文本模型专用的“商用默认／研究隔离”两套可机读训练配方。
 
-> 当前快照：人工 canonical 审阅基线 2026-11-09（外部 HF 元数据自动刷新至 2026-12-24）。共 **175 项资产、38 项能力、10 个文本训练 profile、16 个文本配方唯一数据来源**。原 **114 项文本资产全部保留**，新增 **61 项多模态资产**。这里的“完整”指能力、阶段和治理覆盖闭合，不代表穷尽所有公开数据集，也不代表所有条目已获训练或商用批准。
+> 当前快照：人工 canonical 审阅基线 2026-12-25（含首轮 2026-11-09 全量基线与第一批自动发现候选晋升）。共 **183 项资产、38 项能力、10 个文本训练 profile、16 个文本配方唯一数据来源**。包含 **121 项文本资产** 与 **62 项多模态扩展**。这里的“完整”指能力、阶段和治理覆盖闭合，不代表穷尽所有公开数据集，也不代表所有条目已获训练或商用批准。
 
 ## 快速入口
 
 | 内容 | 文件 | 用途 |
 |---|---|---|
-| 完整分类数据清单 | [datasets-list.md](datasets-list.md) | 阅读 175 项资产的模态、规模、许可、风险与官方来源 |
+| 完整分类数据清单 | [datasets-list.md](datasets-list.md) | 阅读 183 项资产的模态、规模、许可、风险与官方来源 |
 | Canonical YAML | [datasets-list.yaml](datasets-list.yaml) | 程序读取的唯一资产总表 |
-| 多模态扩展 YAML | [datasets-multimodal.yaml](datasets-multimodal.yaml) | 单独审阅 61 项多模态扩展及其范围边界 |
+| 多模态扩展 YAML | [datasets-multimodal.yaml](datasets-multimodal.yaml) | 单独审阅 62 项多模态扩展及其范围边界 |
 | 多模态调研报告 | [multimodal-post-training-datasets-zh.md](multimodal-post-training-datasets-zh.md) | 图像、视频、音频、GUI、偏好／RLVR、安全和评测结论 |
 | 自动分类目录 | [datasets-catalog.md](datasets-catalog.md) | 按类别、模态、阶段、能力和外部刷新状态浏览 |
 | 基础文本调研报告 | [llm-post-training-datasets-zh.md](llm-post-training-datasets-zh.md) | 理解 Instruction、SFT、偏好、RL、PRM 与 Agent 数据差异 |
@@ -23,11 +23,11 @@
 
 | 维度 | 数量 | 说明 |
 |---|---:|---|
-| Canonical 资产 | 175 | 原 114 项文本资产全部保留 |
-| 多模态扩展 | 61 | 32 项训练／研究／本地物料＋29 项独立评测 |
+| Canonical 资产 | 183 | 原 114 项文本资产全部保留，2026-12-25 新增 7 项文本＋1 项多模态 |
+| 多模态扩展 | 62 | 33 项训练／研究／本地物料＋29 项独立评测 |
 | Core | 30 | 首轮候选，不等于许可已签署 |
-| Optional | 51 | 按目标和消融结果加入 |
-| Research only | 26 | 非商用或许可待审，隔离使用 |
+| Optional | 57 | 按目标和消融结果加入 |
+| Research only | 28 | 非商用或许可待审，隔离使用 |
 | Eval only | 60 | 严禁进入训练 |
 | Local required | 8 | 公共数据无法替代的业务物料 |
 | 必需能力 | 38 | 均有训练候选与独立评测引用 |
@@ -66,7 +66,7 @@ python build_multimodal_datasets.py
 python build_datasets_list.py
 
 # 校验 canonical 总表
-python validate_datasets_list.py datasets-list.yaml --expect-total 175
+python validate_datasets_list.py datasets-list.yaml
 
 # 校验全部 10 个文本 profile、40 位 revision、权重与路径隔离
 python validate_training_recipes.py

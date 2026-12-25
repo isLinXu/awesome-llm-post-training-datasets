@@ -30,7 +30,11 @@ negative:
   - remote sensing
   - recommender system
 
-blocklist: []
+blocklist:
+  - datapointai/multi-step-image-edit-human-preferences-475k
+  - emilymcf/tts-human-preferences-featurized-audio
+  - emilymcf/tts-human-preferences-joined
+  - emilymcf/tts-human-preferences-joined-with-audios
 
 queries:
   - {category: general_sft, search: instruction sft}

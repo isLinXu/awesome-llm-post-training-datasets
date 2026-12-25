@@ -69,9 +69,9 @@ provenance:
   - r2e_gym
   - search_r1
   previous_assets_retained: 42
-  text_assets_retained: 114
+  text_assets_retained: 121
   multimodal_extension: datasets-multimodal.yaml
-  multimodal_assets_added: 61
+  multimodal_assets_added: 62
 datasets:
 - id: dolci_instruct_sft
   name: Dolci-Instruct-SFT
@@ -3165,6 +3165,292 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: ifm_math_reasoning
+  name: IFM Math-Reasoning
+  category: math
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: multi_config_rows
+    note: K2 Horizon 数学推理合集；含 math-thinking-qwen/math-thinking-oss/math-rewrite/math-dialogue/agentic-math-dialogue 等配置，须按
+      config 固定与计数
+  source:
+    provider: huggingface
+    repo_id: IFM/Math-Reasoning
+    url: https://huggingface.co/datasets/IFM/Math-Reasoning
+    split: by_config
+    revision_policy: pin_immutable_revision_before_use
+    config: math-thinking-qwen|math-thinking-oss|math-rewrite|math-dialogue|agentic-math-dialogue
+    observed_revision: e249295774c3a66943e1483dbf53e0c811bc41dd
+  data_format: problem_reasoning_and_dialogues
+  capabilities:
+  - math_sft
+  - general_reasoning
+  license:
+    id: Apache-2.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 多配置异质且含不同教师思维链
+  - 上游题源与数学评测重叠风险
+  recommendation:
+  - 按 config 拆 profile 消融；核验教师条款并做母题去污
+  train_prohibited: false
+  eval_isolation_required: false
+  relations:
+  - type: overlap
+    target: math_500
+    action: parent_problem_decontaminate
+  - type: overlap
+    target: gsm8k_test
+    action: parent_problem_decontaminate
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: ifm_code_reasoning
+  name: IFM Code-Reasoning
+  category: code
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: multi_config_rows
+    note: K2 Horizon 代码推理合集；含 code-no-thinking/code-thinking/codeio/code-task-synthesis 等配置，须按 config 固定与计数
+  source:
+    provider: huggingface
+    repo_id: IFM/Code-Reasoning
+    url: https://huggingface.co/datasets/IFM/Code-Reasoning
+    split: by_config
+    revision_policy: pin_immutable_revision_before_use
+    config: code-no-thinking|code-thinking|codeio|code-task-synthesis
+    observed_revision: e971bd7801485b24bb217dcde9d46f4bad42ea00
+  data_format: code_reasoning_and_synthesis
+  capabilities:
+  - code_sft
+  - general_reasoning
+  license:
+    id: Apache-2.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 多配置异质且含不同教师输出
+  - 与公开代码题集和评测存在母题重叠风险
+  recommendation:
+  - 思考/非思考与 codeio 分 profile 消融；执行抽检与母题去重
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_if_structured_outputs_v2
+  name: Nemotron RL IF Structured Outputs v2
+  category: rlvr_if
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: rl_prompts
+    note: JSON/YAML/XML/TOML/CSV 等严格 schema 约束 RL 提示集；为旧版 structured_outputs 升级版
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 269b4e6f148fbd302b76eadca87ecd6f9ad6a507
+  data_format: document_schema_instruction_rl
+  capabilities:
+  - precise_if
+  license:
+    id: CC-BY-4.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 上游文档和 Nemotron 合成条款需复核
+  - 格式验证器通过不代表事实抽取正确
+  recommendation:
+  - 作为精确格式约束 RLVR 候选；配合严格 schema 与内容双重验证器
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_if_multiturn_chat_v1
+  name: Nemotron RL IF MultiTurnChat v1
+  category: rlvr_if
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: rl_prompts
+    note: 多轮对话状态跟踪与复杂指令遵循 RL 提示集（NeMo Gym 格式）
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 877f9d8de428b3ea34da7147eea6a3a529bfcd2c
+  data_format: multiturn_if_rl_tasks
+  capabilities:
+  - precise_if
+  - multiturn
+  license:
+    id: CC-BY-4.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 依赖 NeMo Gym/对应验证器环境
+  - 多轮奖励与上游条款需签署复核
+  recommendation:
+  - 多轮精确指令遵循 RLVR 候选；固定验证器与提示切分后消融
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_agentic_swe_pivot_v1
+  name: Nemotron RL Agentic SWE Pivot v1
+  category: agent_swe
+  stages:
+  - agent_rl
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: pivot_rl_instances
+    note: 由 SWE-Gym 与 R2E-Gym 自动转换至 NeMo Gym 格式的 PivotRL 软件工程任务集
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: c08303acb41ec81431cac9a6672782025324917f
+  data_format: swe_pivot_rl_tasks
+  capabilities:
+  - swe_agent
+  license:
+    id: CC-BY-4.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 继承 SWE-Gym 与 R2E-Gym 上游许可与仓库切分
+  - 严禁与原集混加或泄漏至 SWE-bench
+  recommendation:
+  - 仓库级隔离切分并核验沙箱；不得与 SWE-Gym/R2E-Gym 重复计数
+  train_prohibited: false
+  eval_isolation_required: false
+  relations:
+  - type: derived_from
+    target: swe_gym
+    action: inherit_repo_split_and_license
+  - type: derived_from
+    target: r2e_gym
+    action: inherit_repo_split_and_license
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: nemotron_rl_agentic_fc_pivot_v1
+  name: Nemotron RL Agentic Function Calling Pivot v1
+  category: tool
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: pivot_rl_steps
+    note: 基于专家工具轨迹逐步构造的 PivotRL 函数调用强化学习数据集
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 6a001bae8b0558031c346e815fbb54ed18b3b772
+  data_format: function_calling_pivot_rl
+  capabilities:
+  - tool_calling
+  - multistep_tool
+  license:
+    id: CC-BY-4.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 上游工具轨迹来源许可与重复需核验
+  - 离线步级优化不替代真实环境执行验收
+  recommendation:
+  - 与 xLAM/ToolACE/ToolMind 按来源去重；配合执行与不调用负例验收
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: deepresearchgym_search_logs
+  name: DeepResearchGym Agentic Search Logs
+  category: agent_search
+  stages:
+  - agent_sft
+  usage_tier: research_only
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: search_log_events
+    note: CMU DeepResearchGym 开源检索沙箱交互日志（arXiv:2505.19253）；HF 卡片未声明统一许可
+  source:
+    provider: huggingface
+    repo_id: cx-cmu/deepresearchgym-agentic-search-logs
+    url: https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: b8f0d3eba0feb713c29e3892329d598af9fcc48c
+  data_format: search_agent_interaction_logs
+  capabilities:
+  - search_agent
+  license:
+    id: no-explicit-license-in-card
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - HF 元数据无明确许可字段
+  - 网页检索日志含外部语料与隐私/噪声风险
+  - 需与评测沙箱版本隔离
+  recommendation:
+  - 许可确认后用于搜索 Agent 查询改写与轨迹研究；不得直接作为商用默认数据
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: ifeval
   name: IFEval
   category: evaluation
@@ -5477,6 +5763,47 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: zebra_cot
+  name: Zebra-CoT
+  category: multimodal_reasoning
+  stages:
+  - sft
+  usage_tier: research_only
+  modalities:
+  - text
+  - image
+  scale:
+    value: 182000
+    unit: interleaved_reasoning_samples_approx
+    note: arXiv:2507.16746 官方口径超 182K 条图文交错 CoT 推理轨迹（科学、2D/3D、逻辑与博弈）；属于推理 SFT，而非在线 RLVR 验证任务集
+  source:
+    provider: huggingface
+    repo_id: multimodal-reasoning-lab/Zebra-CoT
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: f6d1defc169d19180a69f517925ed6cbb06a1c97
+  data_format: interleaved_image_text_reasoning_traces
+  capabilities:
+  - visual_reasoning_rlvr
+  - visual_instruction
+  license:
+    id: CC-BY-NC-4.0
+    commercial_status: noncommercial
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 非商用许可
+  - 图文交错输出需模型与 processor 支持，不可直接套用纯文本模板
+  - 推理轨迹不等于可验证 RLVR 题集
+  recommendation:
+  - 仅作非商用多模态交错推理 SFT 研究候选；固定 revision 并核验上游图像来源
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: visual_rft_tasks
   name: Visual-RFT task data
   category: multimodal_rlvr
@@ -7161,6 +7488,7 @@ coverage_requirements:
     - m2lingual
     - weblinx
     - toolace
+    - nemotron_rl_if_multiturn_chat_v1
     eval_ids:
     - mt_bench
     - tau_bench_2_text
@@ -7174,6 +7502,8 @@ coverage_requirements:
     - nemotron_cascade_2_rl
     - dolci_instruct_sft
     - tulu3_sft_mixture
+    - nemotron_rl_if_structured_outputs_v2
+    - nemotron_rl_if_multiturn_chat_v1
     eval_ids:
     - ifeval
     - rewardbench2
@@ -7212,6 +7542,8 @@ coverage_requirements:
     - limo
     - openmath_reasoning
     - numina_math_cot
+    - ifm_math_reasoning
+    - ifm_code_reasoning
     eval_ids:
     - bbh
     - mmlu_pro
@@ -7228,6 +7560,7 @@ coverage_requirements:
     - chinese_r1_distill_110k
     - openthoughts3
     - mixture_of_thoughts
+    - ifm_math_reasoning
     eval_ids:
     - math_500
     - gsm8k_test
@@ -7259,6 +7592,7 @@ coverage_requirements:
     - mixture_of_thoughts
     - taco
     - codecontests
+    - ifm_code_reasoning
     eval_ids:
     - livecodebench_v6
     - bigcodebench
@@ -7285,6 +7619,7 @@ coverage_requirements:
     - api_bank
     - toolbench
     - local_no_tool_negative
+    - nemotron_rl_agentic_fc_pivot_v1
     eval_ids:
     - bfcl
     - agentdojo
@@ -7298,6 +7633,7 @@ coverage_requirements:
     - toolmind
     - weblinx
     - local_no_tool_negative
+    - nemotron_rl_agentic_fc_pivot_v1
     eval_ids:
     - bfcl
     - tau_bench_2_text
@@ -7381,6 +7717,7 @@ coverage_requirements:
     training_candidates:
     - search_r1
     - webgpt_comparisons
+    - deepresearchgym_search_logs
     eval_ids:
     - local_private_time_eval
   swe_agent:
@@ -7390,6 +7727,7 @@ coverage_requirements:
     - swe_smith
     - r2e_gym
     - nemotron_cascade_2_rl
+    - nemotron_rl_agentic_swe_pivot_v1
     eval_ids:
     - swebench_verified
     - local_private_time_eval
@@ -7433,6 +7771,7 @@ coverage_requirements:
     - finevision
     - llava_instruct_150k
     - llava15_mix665k
+    - zebra_cot
     - local_multimodal_sft
     eval_ids:
     - mmmu_validation
@@ -7497,6 +7836,7 @@ coverage_requirements:
     - r1_onevision
     - visual_rft_tasks
     - llava_onevision15_instruct_22m
+    - zebra_cot
     eval_ids:
     - mmmu_pro_standard10
     - mathvista_testmini

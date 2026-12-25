@@ -2801,145 +2801,6 @@ candidates:
     score: 10.0
   suggested_category: math
   url: https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: apache-2.0
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 76718
-    gated: false
-    last_modified: '2026-09-02T07:01:01.000Z'
-    license: apache-2.0
-    likes: 79
-    private: false
-    repo_id: IFM/Code-Reasoning
-    sha: e971bd7801485b24bb217dcde9d46f4bad42ea00
-    siblings_count: 0
-    tags:
-    - code
-    - format:parquet
-    - k2-horizon
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:apache-2.0
-    - modality:text
-    - parquet
-    - reasoning
-    - region:us
-    - size_categories:100M<n<1B
-    - task_categories:text-generation
-    - training-data
-    url: https://huggingface.co/datasets/IFM/Code-Reasoning
-  queries:
-  - code reasoning
-  repo_id: IFM/Code-Reasoning
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: code
-    matched:
-    - keyword: code reasoning
-      location: title
-      strength: strong
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 7.0
-  - category: reasoning
-    matched:
-    - keyword: reasoning dataset
-      location: body
-      strength: strong
-    - keyword: reasoning
-      location: title
-      strength: medium
-    score: 6.0
-  suggested_category: code
-  url: https://huggingface.co/datasets/IFM/Code-Reasoning
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-05T23:17:22Z'
-  last_seen_at: '2026-12-05T23:17:22Z'
-  metadata:
-    card_data:
-      license: apache-2.0
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 100576
-    gated: false
-    last_modified: '2026-09-02T07:01:02.000Z'
-    license: apache-2.0
-    likes: 39
-    private: false
-    repo_id: IFM/Math-Reasoning
-    sha: e249295774c3a66943e1483dbf53e0c811bc41dd
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - k2-horizon
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:apache-2.0
-    - math
-    - modality:text
-    - parquet
-    - reasoning
-    - region:us
-    - size_categories:1B<n<10B
-    - task_categories:text-generation
-    - training-data
-    url: https://huggingface.co/datasets/IFM/Math-Reasoning
-  queries:
-  - math reasoning
-  repo_id: IFM/Math-Reasoning
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.0
-  seen_count: 26
-  status: pending_review
-  suggested_categories:
-  - category: math
-    matched:
-    - keyword: math reasoning
-      location: title
-      strength: strong
-    - keyword: math
-      location: title
-      strength: medium
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.0
-  - category: reasoning
-    matched:
-    - keyword: reasoning dataset
-      location: body
-      strength: strong
-    - keyword: reasoning
-      location: title
-      strength: medium
-    score: 6.0
-  suggested_category: math
-  url: https://huggingface.co/datasets/IFM/Math-Reasoning
 - first_seen_at: '2026-11-22T22:30:27Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -10843,83 +10704,6 @@ candidates:
     score: 8.5
   suggested_category: code
   url: https://huggingface.co/datasets/cublya/Code-Reasoning
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      pretty_name: DeepResearchGym Agentic Search Logs
-      size_categories:
-      - 10M<n<100M
-      task_categories:
-      - text-retrieval
-      - text-generation
-    disabled: false
-    downloads: 1607
-    gated: false
-    last_modified: '2026-12-22T14:38:27.000Z'
-    license: null
-    likes: 18
-    private: false
-    repo_id: cx-cmu/deepresearchgym-agentic-search-logs
-    sha: b8f0d3eba0feb713c29e3892329d598af9fcc48c
-    siblings_count: 0
-    tags:
-    - agentic-search
-    - arxiv:2505.19253
-    - arxiv:2601.17617
-    - deep-research
-    - format:csv
-    - information-retrieval
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - llm-agents
-    - modality:tabular
-    - modality:text
-    - query-log
-    - query-rewriting
-    - region:us
-    - search-behavior
-    - search-logs
-    - size_categories:10M<n<100M
-    - task_categories:text-generation
-    - task_categories:text-retrieval
-    url: https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs
-  queries:
-  - search agent
-  repo_id: cx-cmu/deepresearchgym-agentic-search-logs
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 8.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_search
-    matched:
-    - keyword: retrieval agent
-      location: body
-      strength: strong
-    - keyword: search
-      location: title
-      strength: medium
-    - keyword: retrieval
-      location: body
-      strength: medium
-    - keyword: agent
-      location: title
-      strength: weak
-    score: 8.5
-  suggested_category: agent_search
-  url: https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-13T06:53:18Z'
   last_seen_at: '2026-12-13T06:53:18Z'
@@ -10969,97 +10753,6 @@ candidates:
     score: 7.0
   suggested_category: code
   url: https://huggingface.co/datasets/damjanovskia/open-code-reasoning-selected
-- first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      pretty_name: Datapoint Multi-step Image Editing Human Preferences (475K)
-      size_categories:
-      - 100K<n<1M
-      task_categories:
-      - image-to-image
-      - reinforcement-learning
-    disabled: false
-    downloads: 1590
-    gated: manual
-    last_modified: '2026-12-08T16:17:46.000Z'
-    license: cc-by-4.0
-    likes: 0
-    private: false
-    repo_id: datapointai/multi-step-image-edit-human-preferences-475k
-    sha: bfa5bfd68bd80792476a938a2db84dc3b271a52e
-    siblings_count: 0
-    tags:
-    - arena
-    - benchmark
-    - dpo
-    - elo
-    - format:optimized-parquet
-    - format:parquet
-    - human-feedback
-    - human-preferences
-    - identity-preservation
-    - image
-    - image-editing
-    - language:en
-    - leaderboard
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:cc-by-4.0
-    - modality:image
-    - modality:tabular
-    - modality:text
-    - modality:timeseries
-    - multi-step-editing
-    - pairwise-comparison
-    - preference-learning
-    - region:us
-    - reward-model
-    - rlhf
-    - size_categories:100K<n<1M
-    - task_categories:image-to-image
-    - task_categories:reinforcement-learning
-    url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
-  queries:
-  - human preference
-  - multi image
-  repo_id: datapointai/multi-step-image-edit-human-preferences-475k
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.5
-  seen_count: 18
-  status: pending_review
-  suggested_categories:
-  - category: preference
-    matched:
-    - keyword: human preference
-      location: title
-      strength: strong
-    - keyword: preference
-      location: title
-      strength: medium
-    - keyword: reward model
-      location: body
-      strength: medium
-    - keyword: dpo
-      location: body
-      strength: medium
-    - keyword: rlhf
-      location: body
-      strength: medium
-    score: 13.5
-  suggested_category: preference
-  url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
 - first_seen_at: '2026-12-01T07:46:15Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -12243,149 +11936,6 @@ candidates:
     score: 9.0
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser
-- first_seen_at: '2026-12-04T23:56:58Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 62
-    gated: false
-    last_modified: '2026-12-04T23:47:54.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: emilymcf/tts-human-preferences-featurized-audio
-    sha: f0f6b8c6cd9afaa55500568ee27f18db678a097d
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:tabular
-    - modality:text
-    - modality:timeseries
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
-  queries:
-  - human preference
-  repo_id: emilymcf/tts-human-preferences-featurized-audio
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 22
-  status: pending_review
-  suggested_categories:
-  - category: preference
-    matched:
-    - keyword: human preference
-      location: title
-      strength: strong
-    - keyword: preference
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: preference
-  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
-- first_seen_at: '2026-11-29T23:11:08Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 354
-    gated: false
-    last_modified: '2026-11-28T23:55:21.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: emilymcf/tts-human-preferences-joined
-    sha: a428f9127e34945ca9c2cc3106b1a43cda197397
-    siblings_count: 0
-    tags:
-    - format:optimized-parquet
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
-  queries:
-  - human preference
-  repo_id: emilymcf/tts-human-preferences-joined
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 26
-  status: pending_review
-  suggested_categories:
-  - category: preference
-    matched:
-    - keyword: human preference
-      location: title
-      strength: strong
-    - keyword: preference
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: preference
-  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
-- first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 274
-    gated: false
-    last_modified: '2026-11-28T04:43:08.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: emilymcf/tts-human-preferences-joined-with-audios
-    sha: 720552331b42ccfaaa122a7f05dae0bcb9435b7c
-    siblings_count: 0
-    tags:
-    - region:us
-    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
-  queries:
-  - human preference
-  repo_id: emilymcf/tts-human-preferences-joined-with-audios
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 27
-  status: pending_review
-  suggested_categories:
-  - category: preference
-    matched:
-    - keyword: human preference
-      location: title
-      strength: strong
-    - keyword: preference
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: preference
-  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
 - first_seen_at: '2026-11-09T04:15:35Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -15704,80 +15254,6 @@ candidates:
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
   metadata:
-    card_data:
-      license: cc-by-nc-4.0
-      size_categories:
-      - 100K<n<1M
-      task_categories:
-      - any-to-any
-      - image-text-to-text
-      - visual-question-answering
-    disabled: false
-    downloads: 17857
-    gated: false
-    last_modified: '2026-01-30T22:59:20.000Z'
-    license: cc-by-nc-4.0
-    likes: 73
-    private: false
-    repo_id: multimodal-reasoning-lab/Zebra-CoT
-    sha: f6d1defc169d19180a69f517925ed6cbb06a1c97
-    siblings_count: 0
-    tags:
-    - arxiv:2507.16746
-    - chain-of-thought
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:cc-by-nc-4.0
-    - modality:image
-    - modality:text
-    - multimodal
-    - region:us
-    - size_categories:100K<n<1M
-    - task_categories:any-to-any
-    - task_categories:image-text-to-text
-    - task_categories:visual-question-answering
-    - visual-reasoning
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Zebra-CoT
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 15.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: reasoning
-    matched:
-    - keyword: reasoning traces
-      location: body
-      strength: strong
-    - keyword: chain-of-thought
-      location: body
-      strength: strong
-    - keyword: chain of thought
-      location: body
-      strength: strong
-    - keyword: reasoning
-      location: title
-      strength: medium
-    - keyword: cot
-      location: title
-      strength: medium
-    score: 15.0
-  suggested_category: reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
     card_data: {}
     disabled: false
     downloads: 76
@@ -16055,127 +15531,6 @@ candidates:
     score: 10.0
   suggested_category: code
   url: https://huggingface.co/datasets/nphearum/Code-Reasoning-4k
-- first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: cc-by-4.0
-    disabled: false
-    downloads: 2492
-    gated: false
-    last_modified: '2026-12-08T20:53:53.000Z'
-    license: cc-by-4.0
-    likes: 16
-    private: false
-    repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
-    sha: 6a001bae8b0558031c346e815fbb54ed18b3b772
-    siblings_count: 0
-    tags:
-    - format:json
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - nemo-gym
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
-  queries:
-  - function calling
-  repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 11.5
-  seen_count: 18
-  status: pending_review
-  suggested_categories:
-  - category: tool
-    matched:
-    - keyword: function calling
-      location: title
-      strength: strong
-    - keyword: function call
-      location: title
-      strength: medium
-    - keyword: tool use
-      location: body
-      strength: medium
-    - keyword: agent
-      location: title
-      strength: weak
-    score: 11.5
-  suggested_category: tool
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: cc-by-4.0
-    disabled: false
-    downloads: 1948
-    gated: false
-    last_modified: '2026-12-07T21:58:42.000Z'
-    license: cc-by-4.0
-    likes: 17
-    private: false
-    repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
-    sha: c08303acb41ec81431cac9a6672782025324917f
-    siblings_count: 0
-    tags:
-    - arxiv:2412.21139
-    - arxiv:2504.07164
-    - format:json
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:tabular
-    - modality:text
-    - nemo-gym
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
-  queries:
-  - swe agent
-  repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: agent_swe
-    matched:
-    - keyword: software engineering agent
-      location: body
-      strength: strong
-    - keyword: software engineering
-      location: body
-      strength: medium
-    - keyword: github issues
-      location: body
-      strength: medium
-    - keyword: agent
-      location: title
-      strength: weak
-    score: 7.0
-  suggested_category: agent_swe
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
 - first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -16322,145 +15677,6 @@ candidates:
     score: 10.5
   suggested_category: general_sft
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: cc-by-4.0
-    disabled: false
-    downloads: 1337
-    gated: false
-    last_modified: '2026-12-08T20:54:31.000Z'
-    license: cc-by-4.0
-    likes: 8
-    private: false
-    repo_id: nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
-    sha: 877f9d8de428b3ea34da7147eea6a3a529bfcd2c
-    siblings_count: 0
-    tags:
-    - arxiv:2501.17399
-    - format:json
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:tabular
-    - modality:text
-    - nemo-gym
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
-  queries:
-  - instruction following
-  repo_id: nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 14.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: conversation
-      location: body
-      strength: medium
-    - keyword: language model
-      location: body
-      strength: weak
-    score: 14.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      size_categories:
-      - 10K<n<100K
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 9196
-    gated: false
-    last_modified: '2026-12-08T20:54:32.000Z'
-    license: cc-by-4.0
-    likes: 12
-    private: false
-    repo_id: nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
-    sha: 269b4e6f148fbd302b76eadca87ecd6f9ad6a507
-    siblings_count: 0
-    tags:
-    - CSV output
-    - Direct tool schema
-    - Extraction wrapper tool schema
-    - JSON output
-    - Multi-key object tool schema
-    - Nemotron_3_Ultra
-    - Random wrapper tool schema
-    - Reinforcement Learning
-    - TOML output
-    - Text
-    - XML output
-    - YAML output
-    - format:parquet
-    - language:en
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - nemo data designer
-    - nemo-gym
-    - region:us
-    - size_categories:10K<n<100K
-    - synthetic
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
-  queries:
-  - instruction following
-  repo_id: nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
 - first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -21003,3 +20219,807 @@ candidates:
     score: 10.0
   suggested_category: math
   url: https://huggingface.co/datasets/zaydsyed/TactLM-Math-Reasoning-Data
+- canonical_dataset_ids:
+  - ifm_code_reasoning
+  first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: apache-2.0
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 76718
+    gated: false
+    last_modified: '2026-09-02T07:01:01.000Z'
+    license: apache-2.0
+    likes: 79
+    private: false
+    repo_id: IFM/Code-Reasoning
+    sha: e971bd7801485b24bb217dcde9d46f4bad42ea00
+    siblings_count: 0
+    tags:
+    - code
+    - format:parquet
+    - k2-horizon
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:apache-2.0
+    - modality:text
+    - parquet
+    - reasoning
+    - region:us
+    - size_categories:100M<n<1B
+    - task_categories:text-generation
+    - training-data
+    url: https://huggingface.co/datasets/IFM/Code-Reasoning
+  queries:
+  - code reasoning
+  repo_id: IFM/Code-Reasoning
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.0
+  seen_count: 46
+  status: accepted
+  suggested_categories:
+  - category: code
+    matched:
+    - keyword: code reasoning
+      location: title
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 7.0
+  - category: reasoning
+    matched:
+    - keyword: reasoning dataset
+      location: body
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: medium
+    score: 6.0
+  suggested_category: code
+  url: https://huggingface.co/datasets/IFM/Code-Reasoning
+- canonical_dataset_ids:
+  - ifm_math_reasoning
+  first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-05T23:17:22Z'
+  last_seen_at: '2026-12-05T23:17:22Z'
+  metadata:
+    card_data:
+      license: apache-2.0
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 100576
+    gated: false
+    last_modified: '2026-09-02T07:01:02.000Z'
+    license: apache-2.0
+    likes: 39
+    private: false
+    repo_id: IFM/Math-Reasoning
+    sha: e249295774c3a66943e1483dbf53e0c811bc41dd
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - k2-horizon
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:apache-2.0
+    - math
+    - modality:text
+    - parquet
+    - reasoning
+    - region:us
+    - size_categories:1B<n<10B
+    - task_categories:text-generation
+    - training-data
+    url: https://huggingface.co/datasets/IFM/Math-Reasoning
+  queries:
+  - math reasoning
+  repo_id: IFM/Math-Reasoning
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.0
+  seen_count: 26
+  status: accepted
+  suggested_categories:
+  - category: math
+    matched:
+    - keyword: math reasoning
+      location: title
+      strength: strong
+    - keyword: math
+      location: title
+      strength: medium
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.0
+  - category: reasoning
+    matched:
+    - keyword: reasoning dataset
+      location: body
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: medium
+    score: 6.0
+  suggested_category: math
+  url: https://huggingface.co/datasets/IFM/Math-Reasoning
+- canonical_dataset_ids:
+  - deepresearchgym_search_logs
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      pretty_name: DeepResearchGym Agentic Search Logs
+      size_categories:
+      - 10M<n<100M
+      task_categories:
+      - text-retrieval
+      - text-generation
+    disabled: false
+    downloads: 1607
+    gated: false
+    last_modified: '2026-12-22T14:38:27.000Z'
+    license: null
+    likes: 18
+    private: false
+    repo_id: cx-cmu/deepresearchgym-agentic-search-logs
+    sha: b8f0d3eba0feb713c29e3892329d598af9fcc48c
+    siblings_count: 0
+    tags:
+    - agentic-search
+    - arxiv:2505.19253
+    - arxiv:2601.17617
+    - deep-research
+    - format:csv
+    - information-retrieval
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - llm-agents
+    - modality:tabular
+    - modality:text
+    - query-log
+    - query-rewriting
+    - region:us
+    - search-behavior
+    - search-logs
+    - size_categories:10M<n<100M
+    - task_categories:text-generation
+    - task_categories:text-retrieval
+    url: https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs
+  queries:
+  - search agent
+  repo_id: cx-cmu/deepresearchgym-agentic-search-logs
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 8.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: agent_search
+    matched:
+    - keyword: retrieval agent
+      location: body
+      strength: strong
+    - keyword: search
+      location: title
+      strength: medium
+    - keyword: retrieval
+      location: body
+      strength: medium
+    - keyword: agent
+      location: title
+      strength: weak
+    score: 8.5
+  suggested_category: agent_search
+  url: https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs
+- first_seen_at: '2026-12-09T02:42:26Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      pretty_name: Datapoint Multi-step Image Editing Human Preferences (475K)
+      size_categories:
+      - 100K<n<1M
+      task_categories:
+      - image-to-image
+      - reinforcement-learning
+    disabled: false
+    downloads: 1590
+    gated: manual
+    last_modified: '2026-12-08T16:17:46.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: datapointai/multi-step-image-edit-human-preferences-475k
+    sha: bfa5bfd68bd80792476a938a2db84dc3b271a52e
+    siblings_count: 0
+    tags:
+    - arena
+    - benchmark
+    - dpo
+    - elo
+    - format:optimized-parquet
+    - format:parquet
+    - human-feedback
+    - human-preferences
+    - identity-preservation
+    - image
+    - image-editing
+    - language:en
+    - leaderboard
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:cc-by-4.0
+    - modality:image
+    - modality:tabular
+    - modality:text
+    - modality:timeseries
+    - multi-step-editing
+    - pairwise-comparison
+    - preference-learning
+    - region:us
+    - reward-model
+    - rlhf
+    - size_categories:100K<n<1M
+    - task_categories:image-to-image
+    - task_categories:reinforcement-learning
+    url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
+  queries:
+  - human preference
+  - multi image
+  rejection_reason: configured_blocklist
+  repo_id: datapointai/multi-step-image-edit-human-preferences-475k
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.5
+  seen_count: 18
+  status: rejected
+  suggested_categories:
+  - category: preference
+    matched:
+    - keyword: human preference
+      location: title
+      strength: strong
+    - keyword: preference
+      location: title
+      strength: medium
+    - keyword: reward model
+      location: body
+      strength: medium
+    - keyword: dpo
+      location: body
+      strength: medium
+    - keyword: rlhf
+      location: body
+      strength: medium
+    score: 13.5
+  suggested_category: preference
+  url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
+- first_seen_at: '2026-12-04T23:56:58Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 62
+    gated: false
+    last_modified: '2026-12-04T23:47:54.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: emilymcf/tts-human-preferences-featurized-audio
+    sha: f0f6b8c6cd9afaa55500568ee27f18db678a097d
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:tabular
+    - modality:text
+    - modality:timeseries
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
+  queries:
+  - human preference
+  rejection_reason: configured_blocklist
+  repo_id: emilymcf/tts-human-preferences-featurized-audio
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 22
+  status: rejected
+  suggested_categories:
+  - category: preference
+    matched:
+    - keyword: human preference
+      location: title
+      strength: strong
+    - keyword: preference
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: preference
+  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-featurized-audio
+- first_seen_at: '2026-11-29T23:11:08Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 354
+    gated: false
+    last_modified: '2026-11-28T23:55:21.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: emilymcf/tts-human-preferences-joined
+    sha: a428f9127e34945ca9c2cc3106b1a43cda197397
+    siblings_count: 0
+    tags:
+    - format:optimized-parquet
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
+  queries:
+  - human preference
+  rejection_reason: configured_blocklist
+  repo_id: emilymcf/tts-human-preferences-joined
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 26
+  status: rejected
+  suggested_categories:
+  - category: preference
+    matched:
+    - keyword: human preference
+      location: title
+      strength: strong
+    - keyword: preference
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: preference
+  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined
+- first_seen_at: '2026-11-28T22:49:52Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 274
+    gated: false
+    last_modified: '2026-11-28T04:43:08.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: emilymcf/tts-human-preferences-joined-with-audios
+    sha: 720552331b42ccfaaa122a7f05dae0bcb9435b7c
+    siblings_count: 0
+    tags:
+    - region:us
+    url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
+  queries:
+  - human preference
+  rejection_reason: configured_blocklist
+  repo_id: emilymcf/tts-human-preferences-joined-with-audios
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 27
+  status: rejected
+  suggested_categories:
+  - category: preference
+    matched:
+    - keyword: human preference
+      location: title
+      strength: strong
+    - keyword: preference
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: preference
+  url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
+- canonical_dataset_ids:
+  - zebra_cot
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-nc-4.0
+      size_categories:
+      - 100K<n<1M
+      task_categories:
+      - any-to-any
+      - image-text-to-text
+      - visual-question-answering
+    disabled: false
+    downloads: 17857
+    gated: false
+    last_modified: '2026-01-30T22:59:20.000Z'
+    license: cc-by-nc-4.0
+    likes: 73
+    private: false
+    repo_id: multimodal-reasoning-lab/Zebra-CoT
+    sha: f6d1defc169d19180a69f517925ed6cbb06a1c97
+    siblings_count: 0
+    tags:
+    - arxiv:2507.16746
+    - chain-of-thought
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:cc-by-nc-4.0
+    - modality:image
+    - modality:text
+    - multimodal
+    - region:us
+    - size_categories:100K<n<1M
+    - task_categories:any-to-any
+    - task_categories:image-text-to-text
+    - task_categories:visual-question-answering
+    - visual-reasoning
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
+  queries:
+  - multimodal reasoning
+  repo_id: multimodal-reasoning-lab/Zebra-CoT
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 15.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: reasoning
+    matched:
+    - keyword: reasoning traces
+      location: body
+      strength: strong
+    - keyword: chain-of-thought
+      location: body
+      strength: strong
+    - keyword: chain of thought
+      location: body
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: medium
+    - keyword: cot
+      location: title
+      strength: medium
+    score: 15.0
+  suggested_category: reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT
+- canonical_dataset_ids:
+  - nemotron_rl_agentic_fc_pivot_v1
+  first_seen_at: '2026-12-09T02:42:26Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-4.0
+    disabled: false
+    downloads: 2492
+    gated: false
+    last_modified: '2026-12-08T20:53:53.000Z'
+    license: cc-by-4.0
+    likes: 16
+    private: false
+    repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+    sha: 6a001bae8b0558031c346e815fbb54ed18b3b772
+    siblings_count: 0
+    tags:
+    - format:json
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - nemo-gym
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+  queries:
+  - function calling
+  repo_id: nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 11.5
+  seen_count: 18
+  status: accepted
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    - keyword: tool use
+      location: body
+      strength: medium
+    - keyword: agent
+      location: title
+      strength: weak
+    score: 11.5
+  suggested_category: tool
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+- canonical_dataset_ids:
+  - nemotron_rl_agentic_swe_pivot_v1
+  first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-4.0
+    disabled: false
+    downloads: 1948
+    gated: false
+    last_modified: '2026-12-07T21:58:42.000Z'
+    license: cc-by-4.0
+    likes: 17
+    private: false
+    repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+    sha: c08303acb41ec81431cac9a6672782025324917f
+    siblings_count: 0
+    tags:
+    - arxiv:2412.21139
+    - arxiv:2504.07164
+    - format:json
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:tabular
+    - modality:text
+    - nemo-gym
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+  queries:
+  - swe agent
+  repo_id: nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.0
+  seen_count: 46
+  status: accepted
+  suggested_categories:
+  - category: agent_swe
+    matched:
+    - keyword: software engineering agent
+      location: body
+      strength: strong
+    - keyword: software engineering
+      location: body
+      strength: medium
+    - keyword: github issues
+      location: body
+      strength: medium
+    - keyword: agent
+      location: title
+      strength: weak
+    score: 7.0
+  suggested_category: agent_swe
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1
+- canonical_dataset_ids:
+  - nemotron_rl_if_multiturn_chat_v1
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-4.0
+    disabled: false
+    downloads: 1337
+    gated: false
+    last_modified: '2026-12-08T20:54:31.000Z'
+    license: cc-by-4.0
+    likes: 8
+    private: false
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+    sha: 877f9d8de428b3ea34da7147eea6a3a529bfcd2c
+    siblings_count: 0
+    tags:
+    - arxiv:2501.17399
+    - format:json
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:tabular
+    - modality:text
+    - nemo-gym
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+  queries:
+  - instruction following
+  repo_id: nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 14.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: conversation
+      location: body
+      strength: medium
+    - keyword: language model
+      location: body
+      strength: weak
+    score: 14.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1
+- canonical_dataset_ids:
+  - nemotron_rl_if_structured_outputs_v2
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      size_categories:
+      - 10K<n<100K
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 9196
+    gated: false
+    last_modified: '2026-12-08T20:54:32.000Z'
+    license: cc-by-4.0
+    likes: 12
+    private: false
+    repo_id: nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+    sha: 269b4e6f148fbd302b76eadca87ecd6f9ad6a507
+    siblings_count: 0
+    tags:
+    - CSV output
+    - Direct tool schema
+    - Extraction wrapper tool schema
+    - JSON output
+    - Multi-key object tool schema
+    - Nemotron_3_Ultra
+    - Random wrapper tool schema
+    - Reinforcement Learning
+    - TOML output
+    - Text
+    - XML output
+    - YAML output
+    - format:parquet
+    - language:en
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - nemo data designer
+    - nemo-gym
+    - region:us
+    - size_categories:10K<n<100K
+    - synthetic
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+  queries:
+  - instruction following
+  repo_id: nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2
