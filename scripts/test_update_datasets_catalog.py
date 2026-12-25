@@ -193,6 +193,24 @@ class DatasetCatalogAutomationTest(unittest.TestCase):
             self.assertTrue(result["accepted"], repo_id)
             self.assertEqual(result["categories"][0]["category"], expected, (repo_id, result["categories"]))
 
+    def test_triage_candidates_buckets_without_mutating(self):
+        triage_spec = importlib.util.spec_from_file_location("triage_candidates", ROOT / "scripts" / "triage_candidates.py")
+        triage_mod = importlib.util.module_from_spec(triage_spec)
+        assert triage_spec.loader is not None
+        triage_spec.loader.exec_module(triage_mod)
+        sample = [
+            {"repo_id": "org/great-data", "status": "pending_review", "suggested_category": "math", "score": 12.0, "metadata": {"downloads": 5000, "likes": 20, "license": "apache-2.0", "tags": []}},
+            {"repo_id": "user/xlam-function-calling-60k-copy", "status": "pending_review", "suggested_category": "tool", "score": 9.0, "metadata": {"downloads": 300, "likes": 0, "license": None, "tags": []}},
+            {"repo_id": "org/medical-qa-data", "status": "pending_review", "suggested_category": "reasoning", "score": 8.0, "metadata": {"downloads": 1200, "likes": 2, "license": "mit", "tags": ["medical"]}},
+            {"repo_id": "user/tiny-no-lic", "status": "pending_review", "suggested_category": "tool", "score": 6.0, "metadata": {"downloads": 5, "likes": 0, "license": None, "tags": []}},
+            {"repo_id": "org/already-accepted", "status": "accepted", "suggested_category": "math", "score": 12.0, "metadata": {"downloads": 99999, "likes": 99, "license": "mit", "tags": []}},
+        ]
+        buckets = triage_mod.triage(sample)
+        self.assertEqual([r["repo_id"] for r in buckets["high_signal"]], ["org/great-data"])
+        self.assertEqual([r["repo_id"] for r in buckets["probable_reuploads"]], ["user/xlam-function-calling-60k-copy"])
+        self.assertEqual([r["repo_id"] for r in buckets["scope_review"]], ["org/medical-qa-data"])
+        self.assertEqual([r["repo_id"] for r in buckets["low_signal"]], ["user/tiny-no-lic"])
+
 
 if __name__ == "__main__":
     unittest.main()

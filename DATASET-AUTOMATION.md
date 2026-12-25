@@ -48,6 +48,9 @@ python scripts/update_datasets_catalog.py --offline
 # 试跑，不写文件
 python scripts/update_datasets_catalog.py --discover --dry-run
 
+# 只读分诊待审核候选池（高信号／范围复核／疑似第三方转存／低信号）
+python scripts/triage_candidates.py --top 20
+
 # 严格模式：任一刷新失败即返回非零状态
 python scripts/update_datasets_catalog.py --strict
 
