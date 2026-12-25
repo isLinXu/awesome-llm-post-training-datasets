@@ -172,6 +172,27 @@ class DatasetCatalogAutomationTest(unittest.TestCase):
             "sample_inspected": False,
         })
 
+    def test_classify_deduplicates_normalized_keywords_and_prefers_specific_categories(self):
+        dup_cfg = {
+            "automation": {"weights": {"strong": {"title": 6.0, "body": 3.0}, "medium": {"title": 3.0, "body": 1.5}, "weak": {"title": 1.0, "body": 0.5}}, "min_score": 6.0, "require_strong": True},
+            "negative": [],
+            "categories": {"reasoning": {"keywords": {"strong": ["chain-of-thought", "chain of thought"]}}},
+        }
+        dup_res = MODULE.classify_hf({"id": "demo/x", "description": "uses chain-of-thought"}, dup_cfg)
+        self.assertFalse(dup_res["accepted"])  # body score must be 3.0, not double-counted to 6.0
+        cases = [
+            ("kfkas/visual_instruction_dataset", "visual instruction dataset", "vision_sft"),
+            ("mesolitica/AudioSet-Audio-Instructions", "audio instruction dataset", "audio_sft"),
+            ("hanngao/visual_human_preferences", "human preference pairs", "multimodal_preference"),
+            ("multimodal-reasoning-lab/Zebra-CoT", "reasoning traces chain-of-thought", "multimodal_reasoning"),
+            ("nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1", "chat conversation language model", "rlvr_if"),
+            ("Elfsong/musicai-background-music-audio-llm-benchmark", "benchmark evaluation", "audio_evaluation"),
+        ]
+        for repo_id, description, expected in cases:
+            result = MODULE.classify_hf({"id": repo_id, "description": description}, self.config)
+            self.assertTrue(result["accepted"], repo_id)
+            self.assertEqual(result["categories"][0]["category"], expected, (repo_id, result["categories"]))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -73,8 +73,8 @@ categories:
   general_sft:
     name: 通用指令与 SFT
     keywords:
-      strong: [instruction following, supervised fine-tuning, supervised fine tuning, sft dataset, instruction dataset]
-      medium: [instruction, chat, alignment, conversation]
+      strong: [supervised fine tuning, sft dataset, instruction dataset]
+      medium: [instruction following, instruction, chat, alignment, conversation]
       weak: [llm, language model]
   chinese:
     name: 中文指令与领域数据
@@ -91,8 +91,8 @@ categories:
   instruction_following:
     name: 精确指令遵循
     keywords:
-      strong: [verifiable instruction, instruction following constraints, ifeval, constraint following]
-      medium: [instruction following, constraints, verifiable]
+      strong: [verifiable instruction, instruction following constraints, ifeval, constraint following, instruction following]
+      medium: [constraints, verifiable]
       weak: [sft, alignment]
   long_context:
     name: 长上下文与引用
@@ -103,7 +103,7 @@ categories:
   reasoning:
     name: 通用与蒸馏推理
     keywords:
-      strong: [reasoning traces, reasoning dataset, chain-of-thought, chain of thought]
+      strong: [reasoning traces, reasoning dataset, chain of thought]
       medium: [reasoning, cot, deliberative]
       weak: [sft, distillation]
   math:
@@ -137,10 +137,10 @@ categories:
       medium: [function call, tool use, api, tool augmented]
       weak: [agent, sft]
   agent_search:
-    name: 搜索与浏览 Agent
+    name: 搜索与检索 Agent
     keywords:
-      strong: [search agent, web agent, browsing agent, retrieval agent]
-      medium: [search, retrieval, web navigation, reinforcement learning]
+      strong: [search agent, retrieval agent]
+      medium: [search, retrieval, reinforcement learning]
       weak: [agent, reasoning]
   agent_swe:
     name: 软件工程 Agent
@@ -175,7 +175,7 @@ categories:
   rlvr_if:
     name: 指令遵循 RLVR
     keywords:
-      strong: [instruction following rlvr, verifiable instruction rewards, instruction reinforcement learning]
+      strong: [instruction following rlvr, rl instruction following, instruction following rl, verifiable instruction rewards, instruction reinforcement learning]
       medium: [instruction following, rlvr, verifiable reward]
       weak: [grpo, constraints]
   long_output:
@@ -187,20 +187,20 @@ categories:
   agent_browser:
     name: 浏览与网页导航 Agent
     keywords:
-      strong: [browser agent dataset, web navigation dataset, website navigation, weblinx, mind2web]
-      medium: [browser, web agent, navigation, browsergym]
+      strong: [browser agent dataset, web navigation dataset, website navigation, web agent, browsing agent, weblinx, mind2web]
+      medium: [browser, web navigation, navigation, browsergym]
       weak: [agent, tool]
   agent_safety:
     name: Agent 安全与提示注入
     keywords:
-      strong: [agent safety benchmark, prompt injection benchmark, agentharm, agentdojo]
-      medium: [agent security, prompt injection, harmful agent, tool safety]
+      strong: [agent safety benchmark, prompt injection benchmark, prompt injection, agentharm, agentdojo]
+      medium: [agent security, harmful agent, tool safety]
       weak: [agent, safety]
   vision_sft:
     name: 视觉指令与 SFT
     keywords:
-      strong: [visual instruction tuning, vision instruction dataset, image instruction tuning, llava instruct]
-      medium: [visual instruction, vision-language, image question answering, vqa]
+      strong: [visual instruction tuning, visual instruction dataset, visual instruction, vision instruction dataset, image instruction tuning, llava instruct]
+      medium: [vision-language, image question answering, vqa]
       weak: [sft, multimodal, image]
   document_sft:
     name: 文档、图表与 OCR
@@ -211,7 +211,7 @@ categories:
   multiimage_sft:
     name: 多图交错指令
     keywords:
-      strong: [multi-image instruction, multi image instruction, interleaved image instruction, mantis-instruct]
+      strong: [multi image instruction, interleaved image instruction, mantis-instruct]
       medium: [multi-image, interleaved image, cross-image reasoning, image comparison]
       weak: [instruction, multimodal]
   video_sft:
@@ -223,14 +223,14 @@ categories:
   multimodal_preference:
     name: 多模态偏好与奖励模型
     keywords:
-      strong: [vision-language preference, visual preference dataset, multimodal preference dataset, vl reward model]
-      medium: [rlhf-v, rlaif-v, vlfeedback, chosen rejected, human preference]
+      strong: [vision-language preference, visual human preference, visual preference, multimodal preference dataset, vl reward model]
+      medium: [rlhf-v, rlaif-v, vlfeedback, chosen rejected, human preference, visual]
       weak: [dpo, reward model, image]
   multimodal_reasoning:
     name: 多模态推理蒸馏
     keywords:
-      strong: [multimodal reasoning dataset, visual reasoning traces, image reasoning instruction, r1-onevision]
-      medium: [visual reasoning, multimodal reasoning, chain-of-thought, reasoning traces]
+      strong: [multimodal reasoning dataset, multimodal reasoning, visual reasoning traces, image reasoning instruction, r1-onevision]
+      medium: [visual reasoning, chain-of-thought, reasoning traces, multimodal, cot]
       weak: [image, sft, reasoning]
   multimodal_rlvr:
     name: 多模态 RLVR
@@ -247,7 +247,7 @@ categories:
   audio_sft:
     name: 音频与语音指令
     keywords:
-      strong: [audio instruction tuning, speech instruction dataset, voice assistant dataset, audio-language instruction]
+      strong: [audio instruction tuning, audio instruction, audio instructions, speech instruction dataset, voice assistant dataset, audio-language instruction]
       medium: [speech question answering, audio understanding, spoken instruction, voiceassistant]
       weak: [audio, speech, sft]
   multimodal_safety:
@@ -265,9 +265,9 @@ categories:
   audio_evaluation:
     name: 音频独立评测
     keywords:
-      strong: [audio understanding benchmark, audio reasoning benchmark, voice assistant benchmark, audiobench]
-      medium: [mmau, air-bench, voicebench, audio evaluation]
-      weak: [audio, speech, benchmark]
+      strong: [audio understanding benchmark, audio reasoning benchmark, audio llm benchmark, audio benchmark, voice assistant benchmark, audiobench]
+      medium: [mmau, air-bench, voicebench, audio evaluation, audio, benchmark]
+      weak: [speech]
   multilingual_multimodal:
     name: 中文与多语言多模态
     keywords:

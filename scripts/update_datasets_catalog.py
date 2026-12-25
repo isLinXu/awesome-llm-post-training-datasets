@@ -240,14 +240,16 @@ def classify_hf(payload: dict[str, Any], config: dict[str, Any]) -> dict[str, An
         score = 0.0
         matched: list[dict[str, str]] = []
         strong_found = False
+        seen_needles: set[str] = set()
         for strength in ("strong", "medium", "weak"):
             for keyword in rule.get("keywords", {}).get(strength, []):
                 needle = normalize_match_text(keyword)
-                if not needle:
+                if not needle or needle in seen_needles:
                     continue
                 location = "title" if needle in title else ("body" if needle in body else None)
                 if not location:
                     continue
+                seen_needles.add(needle)
                 score += float(weights[strength][location])
                 matched.append({"keyword": keyword, "strength": strength, "location": location})
                 strong_found |= strength == "strong"
