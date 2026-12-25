@@ -1,7 +1,7 @@
 # Base 与多模态模型后训练数据自动目录
 
-> 自动更新：2026-12-25T06:25:06Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
-> 共 193 项已收录资产；待审核候选 275 项。候选数据不会自动进入训练配方。
+> 自动更新：2026-12-25T21:58:14Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
+> 共 193 项已收录资产；待审核候选 331 项。候选数据不会自动进入训练配方。
 
 ## 分层、模态与阶段索引
 
@@ -80,15 +80,15 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [BrowseComp-Plus Search Agent Trajectories](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory)<br>[`bcp_search_agent_trajectory`](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory) | text | agent_sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory) |
-| [DeepResearchGym Agentic Search Logs](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs)<br>[`deepresearchgym_search_logs`](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs) | text | agent_sft | research_only | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs) |
+| [BrowseComp-Plus Search Agent Trajectories](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory)<br>[`bcp_search_agent_trajectory`](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory) | text | agent_sft | optional | review_required | ok | 2026-08-03T10:19:24.000Z | [来源](https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory) |
+| [DeepResearchGym Agentic Search Logs](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs)<br>[`deepresearchgym_search_logs`](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs) | text | agent_sft | research_only | review_required | ok | 2026-12-22T14:38:27.000Z | [来源](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs) |
 | [Search-R1](https://github.com/PeterGriffinJin/Search-R1)<br>[`search_r1`](https://github.com/PeterGriffinJin/Search-R1) | text | agent_rl | optional | review_required | not_tracked | — | [来源](https://github.com/PeterGriffinJin/Search-R1) |
 
 ### 软件工程 Agent（`agent_swe`）
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [Nemotron RL Agentic SWE Pivot v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1)<br>[`nemotron_rl_agentic_swe_pivot_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1) | text | agent_rl | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1) |
+| [Nemotron RL Agentic SWE Pivot v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1)<br>[`nemotron_rl_agentic_swe_pivot_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1) | text | agent_rl | optional | review_required | ok | 2026-12-07T21:58:42.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-SWE-Pivot-v1) |
 | [R2E-Gym](https://r2e-gym.github.io/)<br>[`r2e_gym`](https://r2e-gym.github.io/) | text | agent_sft, agent_rl | optional | review_required | not_tracked | — | [来源](https://r2e-gym.github.io/) |
 | [SWE-Gym](https://arxiv.org/abs/2412.21139)<br>[`swe_gym`](https://arxiv.org/abs/2412.21139) | text | agent_sft, agent_rl | optional | review_required | not_tracked | — | [来源](https://arxiv.org/abs/2412.21139) |
 | [SWE-smith](https://github.com/SWE-bench/SWE-smith)<br>[`swe_smith`](https://github.com/SWE-bench/SWE-smith) | text | agent_sft, agent_rl | optional | review_required | not_tracked | — | [来源](https://github.com/SWE-bench/SWE-smith) |
@@ -97,7 +97,7 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [AudioSet-Audio-Instructions](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions)<br>[`audioset_audio_instructions`](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) | text, audio | sft | research_only | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) |
+| [AudioSet-Audio-Instructions](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions)<br>[`audioset_audio_instructions`](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) | text, audio | sft | research_only | review_required | ok | 2025-04-02T01:55:32.000Z | [来源](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) |
 | [VoiceAssistant-400K](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K)<br>[`voice_assistant_400k`](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) | text, audio | sft | optional | review_required | ok | 2024-09-13T12:01:42.000Z | [来源](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) |
 
 ### 中文指令与领域数据（`chinese`）
@@ -116,7 +116,7 @@
 |---|---|---|---|---|---|---|---|
 | [CodeContests](https://huggingface.co/datasets/deepmind/code_contests)<br>[`codecontests`](https://huggingface.co/datasets/deepmind/code_contests) | text | sft, rlvr | core | allowed_with_obligations | ok | 2023-06-11T12:22:30.000Z | [来源](https://huggingface.co/datasets/deepmind/code_contests) |
 | [CodeFeedback-Filtered-Instruction](https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction)<br>[`codefeedback_filtered`](https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction) | text | sft | optional | review_required | ok | 2024-02-26T09:25:26.000Z | [来源](https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction) |
-| [IFM Code-Reasoning](https://huggingface.co/datasets/IFM/Code-Reasoning)<br>[`ifm_code_reasoning`](https://huggingface.co/datasets/IFM/Code-Reasoning) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/IFM/Code-Reasoning) |
+| [IFM Code-Reasoning](https://huggingface.co/datasets/IFM/Code-Reasoning)<br>[`ifm_code_reasoning`](https://huggingface.co/datasets/IFM/Code-Reasoning) | text | sft | optional | review_required | ok | 2026-09-02T07:01:01.000Z | [来源](https://huggingface.co/datasets/IFM/Code-Reasoning) |
 | [KodCode-V1](https://arxiv.org/html/2503.02951)<br>[`kodcode`](https://arxiv.org/html/2503.02951) | text | sft, rlvr | optional | review_required | not_tracked | — | [来源](https://arxiv.org/html/2503.02951) |
 | [Magicoder OSS-Instruct / Self-OSS-Instruct](https://arxiv.org/html/2312.02120v2)<br>[`magicoder`](https://arxiv.org/html/2312.02120v2) | text | sft | optional | review_required | not_tracked | — | [来源](https://arxiv.org/html/2312.02120v2) |
 | [OpenCodeReasoning](https://huggingface.co/datasets/nvidia/OpenCodeReasoning)<br>[`opencode_reasoning`](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) | text | sft | core | allowed_with_obligations | ok | 2025-05-04T23:54:22.000Z | [来源](https://huggingface.co/datasets/nvidia/OpenCodeReasoning) |
@@ -183,7 +183,7 @@
 | [RewardBench filtered](https://huggingface.co/datasets/allenai/reward-bench)<br>[`rewardbench`](https://huggingface.co/datasets/allenai/reward-bench) | text | evaluation | eval_only | eval_only | ok | 2024-09-09T16:11:45.000Z | [来源](https://huggingface.co/datasets/allenai/reward-bench) |
 | [RewardBench 2](https://huggingface.co/datasets/allenai/reward-bench-2)<br>[`rewardbench2`](https://huggingface.co/datasets/allenai/reward-bench-2) | text | evaluation | eval_only | eval_only | ok | 2025-06-04T08:53:38.000Z | [来源](https://huggingface.co/datasets/allenai/reward-bench-2) |
 | [RULER](https://github.com/NVIDIA/RULER)<br>[`ruler`](https://github.com/NVIDIA/RULER) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://github.com/NVIDIA/RULER) |
-| [SafeVidBench](https://huggingface.co/datasets/yxwang/SafeVid-350K)<br>[`safevidbench`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | text, image, video | evaluation | eval_only | eval_only | ok | 2025-11-27T11:30:31.000Z | [来源](https://huggingface.co/datasets/yxwang/SafeVid-350K) |
+| [SafeVidBench](https://huggingface.co/datasets/yxwang/SafeVid-350K)<br>[`safevidbench`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | text, image, video | evaluation | eval_only | eval_only | error | 2025-11-27T11:30:31.000Z | [来源](https://huggingface.co/datasets/yxwang/SafeVid-350K) |
 | [ScreenSpot-v2](https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2)<br>[`screenspot_v2`](https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2) | text, image | evaluation | eval_only | eval_only | ok | 2025-02-10T11:15:38.000Z | [来源](https://huggingface.co/datasets/OS-Copilot/ScreenSpot-v2) |
 | [SORRY-Bench 2025/03](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503)<br>[`sorry_bench_202503`](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) | text | evaluation | eval_only | eval_only | ok | 2025-02-28T21:58:59.000Z | [来源](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) |
 | [StrongREJECT](https://github.com/dsbowen/strong_reject)<br>[`strongreject`](https://github.com/dsbowen/strong_reject) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://github.com/dsbowen/strong_reject) |
@@ -203,8 +203,8 @@
 | [Infinity-Instruct](https://huggingface.co/datasets/BAAI/Infinity-Instruct)<br>[`infinity_instruct`](https://huggingface.co/datasets/BAAI/Infinity-Instruct) | text | sft | optional | review_required | ok | 2025-12-04T07:56:39.000Z | [来源](https://huggingface.co/datasets/BAAI/Infinity-Instruct) |
 | [LIMA](https://arxiv.org/html/2305.11206v4)<br>[`lima`](https://arxiv.org/html/2305.11206v4) | text | sft | research_only | noncommercial | not_tracked | — | [来源](https://arxiv.org/html/2305.11206v4) |
 | [Nemotron-Cascade-2-SFT-Data](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data)<br>[`nemotron_cascade_2_sft`](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) | text | sft | optional | review_required | ok | 2026-03-19T23:57:48.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-Cascade-2-SFT-Data) |
-| [Nemotron SFT Instruction Following Chat v3](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3)<br>[`nemotron_sft_if_chat_v3`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3) |
-| [Nemotron SFT Instruction Following Chat v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4)<br>[`nemotron_sft_if_chat_v4`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4) |
+| [Nemotron SFT Instruction Following Chat v3](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3)<br>[`nemotron_sft_if_chat_v3`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3) | text | sft | optional | review_required | ok | 2026-12-08T20:55:16.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3) |
+| [Nemotron SFT Instruction Following Chat v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4)<br>[`nemotron_sft_if_chat_v4`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4) | text | sft | optional | review_required | ok | 2026-11-26T04:00:17.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v4) |
 | [No Robots](https://huggingface.co/datasets/HuggingFaceH4/no_robots)<br>[`no_robots`](https://huggingface.co/datasets/HuggingFaceH4/no_robots) | text | sft | research_only | noncommercial | ok | 2024-04-18T08:40:39.000Z | [来源](https://huggingface.co/datasets/HuggingFaceH4/no_robots) |
 | [OpenHermes-2.5](https://huggingface.co/datasets/teknium/OpenHermes-2.5)<br>[`openhermes_2_5`](https://huggingface.co/datasets/teknium/OpenHermes-2.5) | text | sft | optional | review_required | ok | 2024-04-15T08:18:12.000Z | [来源](https://huggingface.co/datasets/teknium/OpenHermes-2.5) |
 | [SmolTalk2](https://huggingface.co/blog/smollm3)<br>[`smoltalk2`](https://huggingface.co/blog/smollm3) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/blog/smollm3) |
@@ -218,7 +218,7 @@
 | [AndroidControl train](https://github.com/google-research/google-research/tree/master/android_control)<br>[`android_control_train`](https://github.com/google-research/google-research/tree/master/android_control) | text, image | agent_sft | research_only | review_required | not_tracked | — | [来源](https://github.com/google-research/google-research/tree/master/android_control) |
 | [GUIOdyssey train splits](https://huggingface.co/datasets/hflqf88888/GUIOdyssey)<br>[`gui_odyssey_train`](https://huggingface.co/datasets/hflqf88888/GUIOdyssey) | text, image | agent_sft | core | allowed_with_obligations | ok | 2025-08-04T02:22:43.000Z | [来源](https://huggingface.co/datasets/hflqf88888/GUIOdyssey) |
 | [OS-Atlas action fine-tuning data](https://huggingface.co/datasets/OS-Copilot/OS-Atlas-Data)<br>[`os_atlas_action_sft`](https://huggingface.co/datasets/OS-Copilot/OS-Atlas-Data) | text, image | agent_sft | core | allowed_with_obligations | ok | 2024-12-04T10:26:47.000Z | [来源](https://huggingface.co/datasets/OS-Copilot/OS-Atlas-Data) |
-| [WebChain v2](https://huggingface.co/datasets/webagentlab/webchain)<br>[`webchain_v2`](https://huggingface.co/datasets/webagentlab/webchain) | text, image | agent_sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/webagentlab/webchain) |
+| [WebChain v2](https://huggingface.co/datasets/webagentlab/webchain)<br>[`webchain_v2`](https://huggingface.co/datasets/webagentlab/webchain) | text, image | agent_sft | optional | review_required | ok | 2026-08-28T12:38:25.000Z | [来源](https://huggingface.co/datasets/webagentlab/webchain) |
 
 ### 精确指令遵循（`instruction_following`）
 
@@ -246,9 +246,9 @@
 |---|---|---|---|---|---|---|---|
 | [LongAlign-10k](https://huggingface.co/datasets/zai-org/LongAlign-10k)<br>[`longalign_10k`](https://huggingface.co/datasets/zai-org/LongAlign-10k) | text | sft | optional | review_required | ok | 2024-02-22T11:39:00.000Z | [来源](https://huggingface.co/datasets/zai-org/LongAlign-10k) |
 | [LongCite-45k](https://huggingface.co/datasets/zai-org/LongCite-45k)<br>[`longcite_45k`](https://huggingface.co/datasets/zai-org/LongCite-45k) | text | sft | core | allowed_with_obligations | ok | 2024-10-18T09:59:40.000Z | [来源](https://huggingface.co/datasets/zai-org/LongCite-45k) |
-| [LumiOpen Synth Long-Context SFT](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT)<br>[`lumiopen_synth_long_context_sft`](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT) |
-| [Nemotron SFT Long-Context Transduction v1](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1)<br>[`nemotron_sft_long_context_transduction_v1`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1) |
-| [Nemotron SFT Long-Context Translation PG19 v1](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1)<br>[`nemotron_sft_long_context_translation_pg19_v1`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1) |
+| [LumiOpen Synth Long-Context SFT](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT)<br>[`lumiopen_synth_long_context_sft`](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT) | text | sft | optional | review_required | ok | 2026-12-15T18:40:41.000Z | [来源](https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT) |
+| [Nemotron SFT Long-Context Transduction v1](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1)<br>[`nemotron_sft_long_context_transduction_v1`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1) | text | sft | optional | review_required | ok | 2026-10-14T20:02:18.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Transduction-v1) |
+| [Nemotron SFT Long-Context Translation PG19 v1](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1)<br>[`nemotron_sft_long_context_translation_pg19_v1`](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1) | text | sft | optional | review_required | ok | 2026-10-14T20:19:16.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Long-Context-Translation-PG19-v1) |
 
 ### 长输出生成（`long_output`）
 
@@ -260,7 +260,7 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [IFM Math-Reasoning](https://huggingface.co/datasets/IFM/Math-Reasoning)<br>[`ifm_math_reasoning`](https://huggingface.co/datasets/IFM/Math-Reasoning) | text | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/IFM/Math-Reasoning) |
+| [IFM Math-Reasoning](https://huggingface.co/datasets/IFM/Math-Reasoning)<br>[`ifm_math_reasoning`](https://huggingface.co/datasets/IFM/Math-Reasoning) | text | sft | optional | review_required | ok | 2026-09-02T07:01:02.000Z | [来源](https://huggingface.co/datasets/IFM/Math-Reasoning) |
 | [NuminaMath-CoT](https://github.com/project-numina/aimo-progress-prize)<br>[`numina_math_cot`](https://github.com/project-numina/aimo-progress-prize) | text | sft | optional | review_required | not_tracked | — | [来源](https://github.com/project-numina/aimo-progress-prize) |
 | [OpenMathReasoning](https://huggingface.co/datasets/nvidia/OpenMathReasoning)<br>[`openmath_reasoning`](https://huggingface.co/datasets/nvidia/OpenMathReasoning) | text | sft | core | allowed_with_obligations | ok | 2025-05-27T18:43:44.000Z | [来源](https://huggingface.co/datasets/nvidia/OpenMathReasoning) |
 | [OpenMathInstruct-2](https://huggingface.co/datasets/nvidia/OpenMathInstruct-2)<br>[`openmathinstruct2`](https://huggingface.co/datasets/nvidia/OpenMathInstruct-2) | text | sft | core | allowed_with_obligations | ok | 2024-11-25T20:07:28.000Z | [来源](https://huggingface.co/datasets/nvidia/OpenMathInstruct-2) |
@@ -295,7 +295,7 @@
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
 | [R1-Onevision](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision)<br>[`r1_onevision`](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) | text, image | sft, rlvr | optional | review_required | ok | 2025-03-18T15:25:45.000Z | [来源](https://huggingface.co/datasets/Fancy-MLLM/R1-Onevision) |
-| [Zebra-CoT](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT)<br>[`zebra_cot`](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT) | text, image | sft | research_only | noncommercial | not_tracked | — | [来源](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT) |
+| [Zebra-CoT](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT)<br>[`zebra_cot`](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT) | text, image | sft | research_only | noncommercial | ok | 2026-01-30T22:59:20.000Z | [来源](https://huggingface.co/datasets/multimodal-reasoning-lab/Zebra-CoT) |
 
 ### 多模态 RLVR（`multimodal_rlvr`）
 
@@ -307,7 +307,7 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [SafeVid-350K](https://huggingface.co/datasets/yxwang/SafeVid-350K)<br>[`safe_vid_350k`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | text, image, video | preference, reward_model | research_only | noncommercial | ok | 2025-11-27T11:30:31.000Z | [来源](https://huggingface.co/datasets/yxwang/SafeVid-350K) |
+| [SafeVid-350K](https://huggingface.co/datasets/yxwang/SafeVid-350K)<br>[`safe_vid_350k`](https://huggingface.co/datasets/yxwang/SafeVid-350K) | text, image, video | preference, reward_model | research_only | noncommercial | error | 2025-11-27T11:30:31.000Z | [来源](https://huggingface.co/datasets/yxwang/SafeVid-350K) |
 | [SPA-VL train](https://sqrtizhang.github.io/SPA-VL/)<br>[`spa_vl_train`](https://sqrtizhang.github.io/SPA-VL/) | text, image | preference, reward_model | research_only | review_required | not_tracked | — | [来源](https://sqrtizhang.github.io/SPA-VL/) |
 | [VLGuard train](https://huggingface.co/datasets/ys-zong/VLGuard)<br>[`vlguard_train`](https://huggingface.co/datasets/ys-zong/VLGuard) | text, image | sft | optional | review_required | ok | 2025-01-19T00:32:34.000Z | [来源](https://huggingface.co/datasets/ys-zong/VLGuard) |
 
@@ -363,10 +363,10 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [Nemotron RL IF Citation Formatting v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1)<br>[`nemotron_rl_if_citation_formatting_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1) |
-| [Nemotron RL IF Free-Form Formatting v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1)<br>[`nemotron_rl_if_freeform_formatting_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1) |
-| [Nemotron RL IF MultiTurnChat v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1)<br>[`nemotron_rl_if_multiturn_chat_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1) |
-| [Nemotron RL IF Structured Outputs v2](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2)<br>[`nemotron_rl_if_structured_outputs_v2`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2) |
+| [Nemotron RL IF Citation Formatting v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1)<br>[`nemotron_rl_if_citation_formatting_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1) | text | rlvr | optional | review_required | ok | 2026-12-08T20:54:30.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Citation-Formatting-v1) |
+| [Nemotron RL IF Free-Form Formatting v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1)<br>[`nemotron_rl_if_freeform_formatting_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1) | text | rlvr | optional | review_required | ok | 2026-12-08T20:54:31.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Free-Form-Formatting-v1) |
+| [Nemotron RL IF MultiTurnChat v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1)<br>[`nemotron_rl_if_multiturn_chat_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1) | text | rlvr | optional | review_required | ok | 2026-12-08T20:54:31.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-MultiTurnChat-v1) |
+| [Nemotron RL IF Structured Outputs v2](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2)<br>[`nemotron_rl_if_structured_outputs_v2`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2) | text | rlvr | optional | review_required | ok | 2026-12-08T20:54:32.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Instruction-Following-Structured-Outputs-v2) |
 | [VerInstruct](https://aclanthology.org/2025.emnlp-main.1542/)<br>[`verinstruct`](https://aclanthology.org/2025.emnlp-main.1542/) | text | rlvr | core | review_required | not_tracked | — | [来源](https://aclanthology.org/2025.emnlp-main.1542/) |
 
 ### 数学 RLVR（`rlvr_math`）
@@ -394,7 +394,7 @@
 |---|---|---|---|---|---|---|---|
 | [API-Bank](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank)<br>[`api_bank`](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank) | text | sft, evaluation | optional | review_required | not_tracked | — | [来源](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank) |
 | [Glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2)<br>[`glaive_function_calling_v2`](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) | text | sft | optional | allowed_with_obligations | ok | 2023-09-27T18:04:08.000Z | [来源](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) |
-| [Nemotron RL Agentic Function Calling Pivot v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1)<br>[`nemotron_rl_agentic_fc_pivot_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1) |
+| [Nemotron RL Agentic Function Calling Pivot v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1)<br>[`nemotron_rl_agentic_fc_pivot_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1) | text | rlvr | optional | review_required | ok | 2026-12-08T20:53:53.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1) |
 | [ToolACE](https://arxiv.org/html/2409.00917v1)<br>[`toolace`](https://arxiv.org/html/2409.00917v1) | text | sft | core | review_required | not_tracked | — | [来源](https://arxiv.org/html/2409.00917v1) |
 | [ToolBench](https://github.com/OpenBMB/ToolBench)<br>[`toolbench`](https://github.com/OpenBMB/ToolBench) | text | sft, agent_sft | optional | review_required | not_tracked | — | [来源](https://github.com/OpenBMB/ToolBench) |
 | [ToolMind](https://huggingface.co/datasets/Nanbeige/ToolMind)<br>[`toolmind`](https://huggingface.co/datasets/Nanbeige/ToolMind) | text | sft, agent_sft | optional | allowed_with_obligations | ok | 2026-01-09T02:23:42.000Z | [来源](https://huggingface.co/datasets/Nanbeige/ToolMind) |
