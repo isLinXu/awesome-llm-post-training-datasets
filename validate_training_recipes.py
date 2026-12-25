@@ -32,8 +32,7 @@ EXPECTED_PROFILES = {
         "research_enigmata_rlvr",
     },
 }
-EXPECTED_DATASETS = {"commercial": 8, "research": 10}
-EXPECTED_UNIQUE_SOURCES = 16
+# 期望 profile 集合保留为明确契约；数据项与唯一来源数由 profile 引用关系动态闭合校验。
 
 
 def load_yaml(path: Path) -> dict[str, Any]:
@@ -70,8 +69,14 @@ def check_recipe(
     project = manifest.get("project", {})
     isolation = manifest.get("isolation", {})
 
-    if len(datasets) != EXPECTED_DATASETS[kind]:
-        errors.append(f"{kind}: 数据项应为 {EXPECTED_DATASETS[kind]}，实际为 {len(datasets)}")
+    referenced_in_profiles = {
+        item.get("dataset")
+        for profile in profiles.values()
+        for item in profile.get("mixture", [])
+    }
+    unused_datasets = sorted(set(datasets) - referenced_in_profiles)
+    if unused_datasets:
+        errors.append(f"{kind}: 存在未被任何 profile 引用的数据项：{unused_datasets}")
     if set(profiles) != EXPECTED_PROFILES[kind]:
         errors.append(f"{kind}: profile 集合不完整或包含未知项：{sorted(profiles)}")
     if project.get("commercial_use") is not commercial:
@@ -171,10 +176,11 @@ def main() -> int:
         return 2
 
     assets = {item.get("id"): item for item in catalog.get("datasets", [])}
-    if len(assets) < 114:
-        errors.append(f"canonical 总表至少保留原 114 项，实际仅 {len(assets)}")
-    if catalog.get("provenance", {}).get("text_assets_retained") != 114:
-        errors.append("canonical provenance 未确认原 114 项文本资产全部保留")
+    text_retained = catalog.get("provenance", {}).get("text_assets_retained")
+    if not isinstance(text_retained, int) or text_retained < 114:
+        errors.append("canonical provenance 未确认至少原 114 项文本资产全部保留")
+    elif len(assets) < text_retained:
+        errors.append(f"canonical 总表少于 provenance.text_assets_retained（{len(assets)} < {text_retained}）")
 
     commercial_result = check_recipe("commercial", commercial, assets, errors)
     research_result = check_recipe("research", research, assets, errors)
@@ -182,8 +188,8 @@ def main() -> int:
     commercial_sources = set(commercial.get("datasets", {}))
     research_sources = set(research.get("datasets", {}))
     unique_sources = commercial_sources | research_sources
-    if len(unique_sources) != EXPECTED_UNIQUE_SOURCES:
-        errors.append(f"唯一数据来源应为 {EXPECTED_UNIQUE_SOURCES}，实际为 {len(unique_sources)}")
+    if not unique_sources:
+        errors.append("两套配方唯一数据来源不能为空")
 
     for name in commercial_sources & research_sources:
         left = commercial["datasets"][name]["source"]
@@ -217,7 +223,11 @@ def main() -> int:
             for error in errors:
                 print(f"  - {error}", file=sys.stderr)
         else:
-            print("两套配方校验通过：8＋10 个数据项、5＋5 个 profile、16 个唯一来源。")
+            print(
+                f"两套配方校验通过：{commercial_result['datasets']}＋{research_result['datasets']} 个数据项、"
+                f"{commercial_result['profiles']}＋{research_result['profiles']} 个 profile、"
+                f"{len(unique_sources)} 个唯一来源。"
+            )
             print("40 位 revision、config/split、权重、canonical 引用及路径隔离均通过。")
             print("注意：真实签署门禁仍未完成，本结果不是开训授权。")
     return 1 if errors else 0

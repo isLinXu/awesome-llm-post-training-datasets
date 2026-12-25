@@ -22,9 +22,11 @@ jobs:
       - name: Test catalog automation
         run: python -m unittest scripts/test_update_datasets_catalog.py -v
       - name: Validate canonical catalog
-        run: python validate_datasets_list.py datasets-list.yaml --expect-total 175
+        run: python validate_datasets_list.py datasets-list.yaml
       - name: Validate training recipes and text-only isolation
         run: python validate_training_recipes.py
+      - name: Validate legacy manifest template structure
+        run: python validate_post_training_manifest.py post-training-dataset-manifest.yaml --allow-placeholders
       - name: Validate ERNIE experiment references
         run: python validate_ernie55_training_plan.py config/ernie55-training-plan.yaml
       - name: Check generated files are synchronized

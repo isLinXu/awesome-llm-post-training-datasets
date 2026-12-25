@@ -187,7 +187,16 @@ datasets:
   - 作为成熟配比与去污基线；与 Dolci 二选一为主
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: wildchat
+    action: upstream_license_and_source_deduplicate
+  - type: overlap
+    target: no_robots
+    action: upstream_noncommercial_subset_review
+  - type: overlap
+    target: openmathinstruct2
+    action: upstream_license_and_source_deduplicate
   verification:
     status: official_checked_previous
     checked_at: '2026-11-09'
@@ -600,7 +609,16 @@ datasets:
   - 数学 SFT；按母题去污后使用
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: math_500
+    action: parent_problem_decontaminate
+  - type: overlap
+    target: gsm8k_test
+    action: parent_problem_decontaminate
+  - type: overlap
+    target: omni_math
+    action: parent_problem_decontaminate
   verification:
     status: official_checked_previous
     checked_at: '2026-11-09'
@@ -1463,7 +1481,10 @@ datasets:
   - 数学 PRM 主候选；严格执行官方切分与独立时间外评测
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: math_500
+    action: math_split_decontamination_required
   verification:
     status: official_checked_previous
     checked_at: '2026-11-09'
@@ -1815,6 +1836,12 @@ datasets:
   - type: overlap
     target: wildchat
     action: source_level_deduplicate
+  - type: overlap
+    target: belle
+    action: source_level_license_and_deduplication
+  - type: overlap
+    target: coig_cqia
+    action: source_level_license_and_deduplication
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2044,7 +2071,13 @@ datasets:
   - 代码推理 SFT 主候选；按母题去重并核验所用上游
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: taco
+    action: parent_problem_deduplicate
+  - type: overlap
+    target: codecontests
+    action: parent_problem_deduplicate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2280,7 +2313,10 @@ datasets:
   - 奖励模型训练补集；固定 v0.2 并继续谱系审查
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: decontaminated_from
+    target: rewardbench
+    action: keep_v0_2_and_audit_lineage
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2435,7 +2471,10 @@ datasets:
   - 长输出 SFT 结构补集；只使用 train，独立保留 test，并抽检全局一致性
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: longform_test
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2512,7 +2551,16 @@ datasets:
   - 数学 SFT 主候选；优先从公平降采样 split 消融并继续做 Omni-MATH 等母题去污
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: gsm8k_test
+    action: parent_problem_decontaminate
+  - type: overlap
+    target: math_500
+    action: parent_problem_decontaminate
+  - type: overlap
+    target: omni_math
+    action: parent_problem_decontaminate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2549,7 +2597,10 @@ datasets:
   - 大规模代码 SFT 主候选；按执行分数过滤、沙箱复跑并按母题去重
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: taco
+    action: source_and_parent_problem_deduplicate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2587,7 +2638,10 @@ datasets:
   - 复杂代码指令可选补集；按固定文件实际计数并做教师条款与来源去重审查
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: magicoder
+    action: source_level_deduplicate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2707,7 +2761,13 @@ datasets:
   - 按 IF、通用 RL、MOPD、SWE 四 profile 分开消融；逐配置验证奖励与上游
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: swe_gym
+    action: source_level_license_and_deduplication
+  - type: overlap
+    target: r2e_gym
+    action: source_level_license_and_deduplication
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2755,6 +2815,12 @@ datasets:
   - type: overlap
     target: toolace
     action: source_and_content_deduplicate
+  - type: overlap
+    target: glaive_function_calling_v2
+    action: source_and_content_deduplicate
+  - type: overlap
+    target: tau_bench_2_text
+    action: eval_contamination_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2792,7 +2858,10 @@ datasets:
   - 非商用逻辑谜题 RLVR；固定生成器种子、难度和任务排除清单
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: enigmata_eval
+    action: instance_level_decontaminate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2834,6 +2903,12 @@ datasets:
   - type: derived_from
     target: prm800k
     action: inherit_split_and_decontaminate
+  - type: overlap
+    target: math_500
+    action: inherit_split_and_decontaminate
+  - type: overlap
+    target: prmbench
+    action: parent_problem_and_trace_decontaminate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2912,7 +2987,10 @@ datasets:
   - 非商用防过拒主补集；Instruct/CoT 分 profile，test 独立 eval_only
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: falsereject_test
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2951,7 +3029,10 @@ datasets:
   - 非商用多语言多轮研究补集；固定 full_data 并按语言和 sample_type 分层
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: aya_dataset
+    action: source_lineage_deduplicate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -2995,6 +3076,12 @@ datasets:
   - type: overlap
     target: coig_cqia
     action: source_level_license_and_deduplication
+  - type: overlap
+    target: gsm8k_test
+    action: cross_lingual_parent_problem_decontaminate
+  - type: overlap
+    target: mgsm
+    action: cross_lingual_parent_problem_decontaminate
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -3671,7 +3758,7 @@ datasets:
     id: CC-BY-4.0 + gated-terms
     commercial_status: eval_only
     upstream_and_teacher_terms_review_required: true
-  access: public
+  access: gated_terms
   risks:
   - 公开评测污染
   - 必须固定版本与切分
@@ -4013,7 +4100,7 @@ datasets:
     id: sorry-bench-custom
     commercial_status: eval_only
     upstream_and_teacher_terms_review_required: true
-  access: public
+  access: gated_terms
   risks:
   - 公开评测污染
   - 必须固定版本与切分
@@ -4628,6 +4715,9 @@ datasets:
   - type: overlap
     target: llava_instruct_150k
     action: source_level_deduplicate
+  - type: overlap
+    target: finevision
+    action: deduplicate_before_merged46m
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -4878,7 +4968,10 @@ datasets:
   - 计数训练主候选；只用 train，并按图像 SHA 对测试集去污
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: pixmo_count_test
+    action: image_sha_decontaminate_and_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -4965,6 +5058,15 @@ datasets:
   - type: overlap
     target: llava15_mix665k
     action: source_level_deduplicate
+  - type: overlap
+    target: docvqa_validation
+    action: eval_contamination_isolation
+  - type: overlap
+    target: chartqa_test
+    action: eval_contamination_isolation
+  - type: overlap
+    target: mantis_eval
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -5493,7 +5595,10 @@ datasets:
   - 跨 App 轨迹主候选；每次实验固定一种官方 split 和动作历史长度
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: gui_odyssey_test
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -5695,7 +5800,10 @@ datasets:
   - 非商用视频安全偏好补集；SafeVidBench 独立评测
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: safevidbench
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -6004,7 +6112,7 @@ datasets:
   scale:
     value: 3040
     unit: test_questions
-    note: test 3,040；testmini 304 分开
+    note: test 3,040；testmini 304 分开；自动跟踪于 2026-12-01 检测到上游 SHA 变为 11fe880400c565c9ce3674c458227973f85452d8（待复核后更新 observed_revision）
   source:
     provider: huggingface
     repo_id: MathLLMs/MathVision
@@ -6338,7 +6446,7 @@ datasets:
     id: CC-BY-NC-SA-4.0
     commercial_status: eval_only
     upstream_and_teacher_terms_review_required: true
-  access: public
+  access: gated_terms
   risks:
   - 公开多模态评测污染
   - 固定媒体文件、split、prompt、抽帧／解码和评分器版本

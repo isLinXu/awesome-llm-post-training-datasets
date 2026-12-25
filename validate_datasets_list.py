@@ -114,10 +114,27 @@ def validate(path: Path):
 
     provenance = doc.get("provenance", {})
     previous = provenance.get("previous_asset_ids", [])
-    if len(previous) != 42 or len(set(previous)) != 42:
-        errors.append("previous_asset_ids 必须精确保留原有 42 个唯一 ID")
-    if provenance.get("text_assets_retained") != 114 or provenance.get("multimodal_assets_added") != 61:
-        errors.append("provenance 必须保留 114 项文本资产并登记 61 项多模态扩展")
+    if len(previous) < 42 or len(set(previous)) != len(previous):
+        errors.append("previous_asset_ids 必须包含至少原有 42 个唯一历史 ID 且无重复")
+    if provenance.get("previous_assets_retained") != len(previous):
+        errors.append("provenance.previous_assets_retained 必须与 previous_asset_ids 数量一致")
+    text_retained = provenance.get("text_assets_retained")
+    mm_added = provenance.get("multimodal_assets_added")
+    if not isinstance(text_retained, int) or text_retained < len(previous) or not isinstance(mm_added, int) or mm_added < 0:
+        errors.append("provenance.text_assets_retained 与 multimodal_assets_added 必须是有效整数")
+    elif text_retained + mm_added != len(by_id):
+        errors.append(f"provenance 计数不闭合：{text_retained} + {mm_added} != {len(by_id)}")
+    mm_ext_name = provenance.get("multimodal_extension")
+    if isinstance(mm_ext_name, str) and mm_ext_name:
+        mm_ext_path = path.resolve().parent / mm_ext_name
+        if mm_ext_path.is_file():
+            mm_doc = yaml.safe_load(mm_ext_path.read_text(encoding="utf-8"))
+            mm_ids = [item.get("id") for item in (mm_doc or {}).get("datasets", [])]
+            if len(mm_ids) != mm_added:
+                errors.append(f"{mm_ext_name} 数量 {len(mm_ids)} != provenance.multimodal_assets_added {mm_added}")
+            missing_mm = sorted(set(mm_ids) - set(by_id))
+            if missing_mm:
+                errors.append(f"{mm_ext_name} 中有资产未合并进 canonical：{missing_mm}")
     missing_previous = sorted(set(previous) - set(by_id))
     if missing_previous:
         errors.append(f"原有资产丢失：{missing_previous}")

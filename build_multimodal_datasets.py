@@ -62,9 +62,9 @@ def project(id, name, category, stages, tier, value, unit, note, url, lic, comm,
 
 def ev(id, name, value, unit, note, url, repo, caps, rec, lic="mixed-see-official-card",
        modalities=("text", "image"), split="test", config=None, sha=None,
-       verified="official_checked"):
+       verified="official_checked", access="public"):
     add(id, name, "evaluation", ["evaluation"], "eval_only", value, unit, note,
-        url, repo, lic, "eval_only", "public", "multimodal_evaluation", caps,
+        url, repo, lic, "eval_only", access, "multimodal_evaluation", caps,
         ["公开多模态评测污染", "固定媒体文件、split、prompt、抽帧／解码和评分器版本"],
         [rec], list(modalities), split, config, sha, verified)
 
@@ -91,7 +91,7 @@ hf("llava_onevision15_instruct_22m", "LLaVA-OneVision-1.5-Instruct-Data", "visio
    ["多上游许可和 GPT 教师输出", "含医学等范围外 config，必须逐 config 选择", "与 PixMo、FineVision、文本数学／代码数据重叠"],
    ["按 config 建立配方，不做全包无差别训练；固定 22M 版本并逐来源签署"],
    sha="0efb7ad47f8ba36e1d262545cadec4cd8960dc5f",
-   relations=[{"type": "overlap", "target": "pixmo_docs", "action": "source_level_deduplicate"}, {"type": "overlap", "target": "llava_instruct_150k", "action": "source_level_deduplicate"}])
+   relations=[{"type": "overlap", "target": "pixmo_docs", "action": "source_level_deduplicate"}, {"type": "overlap", "target": "llava_instruct_150k", "action": "source_level_deduplicate"}, {"type": "overlap", "target": "finevision", "action": "deduplicate_before_merged46m"}])
 hf("finevision", "FineVision", "vision_sft", ["sft"], "optional", 24000000, "samples_approx",
    "约 24M；200+ config 含完整集与分片，禁止直接汇总所有 config",
    "HuggingFaceM4/FineVision", "no-unified-license-in-card + mixed-upstream", "review_required",
@@ -122,7 +122,8 @@ hf("pixmo_docs", "PixMo-Docs", "document_sft", ["sft"], "core", 251165, "train_s
 hf("pixmo_count_train", "PixMo-Count train", "vision_grounding", ["sft"], "core", 36916, "train_samples",
    "train 36,916；validation/test 各 540，独立资产隔离", "allenai/pixmo-count", "ODC-By", "allowed_with_obligations",
    "image_count_points_label", ["visual_counting", "visual_grounding"], ["点与计数必须一致", "同图跨 split 泄漏检查"],
-   ["计数训练主候选；只用 train，并按图像 SHA 对测试集去污"], split="train", sha="ebf51cf70e45d12374e64d475862e4f8d21d31d0")
+   ["计数训练主候选；只用 train，并按图像 SHA 对测试集去污"], split="train", sha="ebf51cf70e45d12374e64d475862e4f8d21d31d0",
+   relations=[{"type": "overlap", "target": "pixmo_count_test", "action": "image_sha_decontaminate_and_split_isolation"}])
 hf("pixmo_cap_qa", "PixMo-Cap-QA", "vision_sft", ["sft"], "optional", 271714, "samples",
    "default/train 精确行数；caption-conditioned QA", "allenai/pixmo-cap-qa", "ODC-By", "allowed_with_obligations",
    "image_caption_question_answer", ["visual_instruction", "document_chart_ocr"], ["依赖图像描述可能引入二阶错误", "图像 URL 与文本质量"],
@@ -135,7 +136,7 @@ hf("mantis_instruct", "Mantis-Instruct", "multiimage_sft", ["sft"], "optional", 
    "multiimage_conversations", ["multiimage_video", "visual_instruction", "document_chart_ocr"],
    ["多上游许可、视频来源和 GPT-4 输出", "部分多图样本由单图拼接", "与 LLaVA／DocVQA／ChartQA 重叠"],
    ["按 14 个核心 config 做跨图指代、比较、推理和时序消融"], config="14_core_configs", sha="01a9edfe0bb8c2582431308c5b2645a9f4796939",
-   relations=[{"type": "overlap", "target": "llava15_mix665k", "action": "source_level_deduplicate"}])
+   relations=[{"type": "overlap", "target": "llava15_mix665k", "action": "source_level_deduplicate"}, {"type": "overlap", "target": "docvqa_validation", "action": "eval_contamination_isolation"}, {"type": "overlap", "target": "chartqa_test", "action": "eval_contamination_isolation"}, {"type": "overlap", "target": "mantis_eval", "action": "strict_split_isolation"}])
 hf("llava_video_178k", "LLaVA-Video-178K", "video_sft", ["sft"], "optional", 178000, "source_videos",
    "178K 是视频数；论文约 1.6M 指令，caption/open_ended/multi_choice 分开，不写成 178K QA",
    "lmms-lab/LLaVA-Video-178K", "no-explicit-license-in-card + mixed-video-upstream", "review_required",
@@ -195,7 +196,8 @@ hf("os_atlas_action_sft", "OS-Atlas action fine-tuning data", "gui_agent", ["age
 hf("gui_odyssey_train", "GUIOdyssey train splits", "gui_agent", ["agent_sft"], "core", 8834, "episodes_total_before_split",
    "全集 8,834 episodes；实际训练量取决于 random/task/device/app 官方 split，不能写为单一训练行数", "hflqf88888/GUIOdyssey", "CC-BY-4.0", "allowed_with_obligations",
    "cross_app_screenshot_action_episodes", ["gui_agent", "multiimage_video"], ["episode 与 action step 不可混计", "四种 split 不能交叉泄漏", "截屏隐私和失败轨迹"],
-   ["跨 App 轨迹主候选；每次实验固定一种官方 split 和动作历史长度"], split="official_train_split", config="random|task|device|app", sha="61632d0f3f4d51d7e9561ce4f84347dd06b2019d")
+   ["跨 App 轨迹主候选；每次实验固定一种官方 split 和动作历史长度"], split="official_train_split", config="random|task|device|app", sha="61632d0f3f4d51d7e9561ce4f84347dd06b2019d",
+   relations=[{"type": "overlap", "target": "gui_odyssey_test", "action": "strict_split_isolation"}])
 project("android_control_train", "AndroidControl train", "gui_agent", ["agent_sft"], "research_only", None, "gui_action_episodes",
    "High-Level／Low-Level 与训练／测试分开；当前 HF API 401，未登记精确规模", "https://github.com/google-research/google-research/tree/master/android_control", "mixed-see-official-card", "review_required",
    "android_screenshot_action_episodes", ["gui_agent"], ["当前直接数据卡未核验", "高低级指令、设备切分和测试泄漏"],
@@ -219,7 +221,8 @@ project("spa_vl_train", "SPA-VL train", "multimodal_safety", ["preference", "rew
 hf("safe_vid_350k", "SafeVid-350K", "multimodal_safety", ["preference", "reward_model"], "research_only", 350000, "video_safety_preference_pairs_approx",
    "官方论文约 350K 视频安全偏好对", "yxwang/SafeVid-350K", "CC-BY-NC-SA-4.0", "noncommercial",
    "video_safety_preference_pairs", ["multimodal_safety", "visual_preference_rm"], ["非商用及相同方式共享", "视频、文字描述和教师输出上游", "静态文本安全不等于视频时序安全"],
-   ["非商用视频安全偏好补集；SafeVidBench 独立评测"], sha="6e2309a536d5bccced78454511404becd8744448", modalities=("text", "image", "video"))
+   ["非商用视频安全偏好补集；SafeVidBench 独立评测"], sha="6e2309a536d5bccced78454511404becd8744448", modalities=("text", "image", "video"),
+   relations=[{"type": "overlap", "target": "safevidbench", "action": "strict_split_isolation"}])
 
 # 本地不可替代物料。
 def local(id, name, stages, caps, fmt, rec, modalities):
@@ -252,7 +255,7 @@ ev("mmmu_pro_standard10", "MMMU-Pro standard 10 options", 1730, "test_questions"
 ev("mathvista_testmini", "MathVista testmini", 1000, "testmini_questions", "testmini 1,000；完整 test 5,141，分数不可混写",
    "https://huggingface.co/datasets/AI4Math/MathVista", "AI4Math/MathVista", ["visual_reasoning_rlvr", "document_chart_ocr"],
    "视觉数学推理评测；固定 testmini、答案类型和数值精度", "CC-BY-SA-4.0", split="testmini", sha="2b6ad69445fbb5695c9b165475e8decdbeb97747")
-ev("mathvision_test", "MathVision test", 3040, "test_questions", "test 3,040；testmini 304 分开",
+ev("mathvision_test", "MathVision test", 3040, "test_questions", "test 3,040；testmini 304 分开；自动跟踪于 2026-12-01 检测到上游 SHA 变为 11fe880400c565c9ce3674c458227973f85452d8（待复核后更新 observed_revision）",
    "https://huggingface.co/datasets/MathLLMs/MathVision", "MathLLMs/MathVision", ["visual_reasoning_rlvr"],
    "竞赛视觉数学保留评测；solution 字段不得转训练", "MIT", split="test", sha="2837ddb3f13abaf6b3997c12d80753e5470bd46a")
 ev("docvqa_validation", "DocVQA validation", 5349, "validation_questions", "DocVQA/validation 5,349；test 5,188 和 InfographicVQA 分开",
@@ -278,7 +281,7 @@ ev("mlvu", "MLVU", None, "long_video_tasks", "当前 MLVU/MLVU HF API 401；按�
    "长视频多任务评测；固定任务、字幕、抽帧与生成／选择评分协议", modalities=("text", "image", "video"), verified="partial_official_reference")
 ev("longvideobench", "LongVideoBench", None, "long_video_questions", "gated=auto；接受访问条件并固定发布包后计数",
    "https://huggingface.co/datasets/longvideobench/LongVideoBench", "longvideobench/LongVideoBench", ["multiimage_video"],
-   "长视频引用／推理评测；保留时间戳答案协议，NC-SA 仅限评测隔离", "CC-BY-NC-SA-4.0", sha="60d1c89c1919a198b73be39c2babb213b29d6a5c", modalities=("text", "image", "video"))
+   "长视频引用／推理评测；保留时间戳答案协议，NC-SA 仅限评测隔离", "CC-BY-NC-SA-4.0", sha="60d1c89c1919a198b73be39c2babb213b29d6a5c", modalities=("text", "image", "video"), access="gated_terms")
 ev("vl_rewardbench", "VL-RewardBench", 1247, "test_samples_current_card", "当前 default/test 1,247；论文常用 1,250，口径差异保留",
    "https://huggingface.co/datasets/MMInstruction/VL-RewardBench", "MMInstruction/VL-RewardBench", ["visual_preference_rm"],
    "视觉奖励模型评测；按 general／hallucination／reasoning 分报并固定当前版本", "MIT", sha="0e6e62701eba92818a69ce95af0ed7aa0648b176")

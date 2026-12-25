@@ -152,6 +152,9 @@ datasets:
   - type: overlap
     target: llava_instruct_150k
     action: source_level_deduplicate
+  - type: overlap
+    target: finevision
+    action: deduplicate_before_merged46m
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -402,7 +405,10 @@ datasets:
   - 计数训练主候选；只用 train，并按图像 SHA 对测试集去污
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: pixmo_count_test
+    action: image_sha_decontaminate_and_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -489,6 +495,15 @@ datasets:
   - type: overlap
     target: llava15_mix665k
     action: source_level_deduplicate
+  - type: overlap
+    target: docvqa_validation
+    action: eval_contamination_isolation
+  - type: overlap
+    target: chartqa_test
+    action: eval_contamination_isolation
+  - type: overlap
+    target: mantis_eval
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -1017,7 +1032,10 @@ datasets:
   - 跨 App 轨迹主候选；每次实验固定一种官方 split 和动作历史长度
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: gui_odyssey_test
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -1219,7 +1237,10 @@ datasets:
   - 非商用视频安全偏好补集；SafeVidBench 独立评测
   train_prohibited: false
   eval_isolation_required: false
-  relations: []
+  relations:
+  - type: overlap
+    target: safevidbench
+    action: strict_split_isolation
   verification:
     status: official_checked
     checked_at: '2026-11-09'
@@ -1528,7 +1549,7 @@ datasets:
   scale:
     value: 3040
     unit: test_questions
-    note: test 3,040；testmini 304 分开
+    note: test 3,040；testmini 304 分开；自动跟踪于 2026-12-01 检测到上游 SHA 变为 11fe880400c565c9ce3674c458227973f85452d8（待复核后更新 observed_revision）
   source:
     provider: huggingface
     repo_id: MathLLMs/MathVision
@@ -1862,7 +1883,7 @@ datasets:
     id: CC-BY-NC-SA-4.0
     commercial_status: eval_only
     upstream_and_teacher_terms_review_required: true
-  access: public
+  access: gated_terms
   risks:
   - 公开多模态评测污染
   - 固定媒体文件、split、prompt、抽帧／解码和评分器版本
