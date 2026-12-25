@@ -130,4 +130,4 @@ python scripts/update_datasets_catalog.py --discover
 
 本仓库只登记外部数据集的元数据、官方链接和训练配方，不再分发其样本内容。各数据集、模型、论文和代码仍遵循其自身许可证与访问条款。
 
-仓库自身代码与文档的开源许可证尚未指定；公开仓库前应由所有者添加 `LICENSE`。详见 [LICENSE-NOTICE.md](LICENSE-NOTICE.md)。
+本仓库原创内容采用双许可：代码、脚本、配置与 CI 工作流采用 **Apache-2.0**（[LICENSE](LICENSE)）；文档、调研报告与原创图表采用 **CC-BY-4.0**（[LICENSE-DOCS](LICENSE-DOCS)）。详见 [LICENSE-NOTICE.md](LICENSE-NOTICE.md)。
