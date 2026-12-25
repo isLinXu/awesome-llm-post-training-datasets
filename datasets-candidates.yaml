@@ -2589,166 +2589,6 @@ candidates:
     score: 10.0
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-RL-Agentic-Function-Calling-Pivot-v1
-- first_seen_at: '2026-11-18T23:25:18Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - odc-by
-      pretty_name: nvidia/Nemotron-SFT-Instruction-Following-Chat-v2 (mirror)
-      source_datasets:
-      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 146
-    gated: false
-    last_modified: '2026-11-18T20:40:57.000Z'
-    license:
-    - odc-by
-    likes: 0
-    private: false
-    repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
-    sha: 9ba84f74a08cb8f00789b3d119b2c40a74a8520f
-    siblings_count: 0
-    tags:
-    - annot-llm
-    - domain-general
-    - genre-dialogue
-    - label-none
-    - lang-en
-    - language:en
-    - laya
-    - laya-finetune
-    - license:odc-by
-    - mirror
-    - region:us
-    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
-    - task_categories:text-generation
-    - use-permissive
-    url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
-  queries:
-  - instruction sft
-  repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.5
-  seen_count: 37
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: llm
-      location: body
-      strength: weak
-    score: 12.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
-- first_seen_at: '2026-11-18T23:25:18Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - odc-by
-      - cc-by-4.0
-      - apache-2.0
-      - other
-      pretty_name: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3 (mirror)
-      size_categories:
-      - 100K<n<1M
-      source_datasets:
-      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 56
-    gated: false
-    last_modified: '2026-11-18T20:45:33.000Z'
-    license:
-    - odc-by
-    - cc-by-4.0
-    - apache-2.0
-    - other
-    likes: 0
-    private: false
-    repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
-    sha: 98ef7e14b35913f85844961f53fdef8a9ff11f6b
-    siblings_count: 0
-    tags:
-    - annot-llm
-    - domain-general
-    - format:json
-    - genre-dialogue
-    - label-none
-    - lang-en
-    - language:en
-    - laya
-    - laya-finetune
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:apache-2.0
-    - license:cc-by-4.0
-    - license:odc-by
-    - license:other
-    - mirror
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-    - task_categories:text-generation
-    - use-permissive
-    url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
-  queries:
-  - instruction sft
-  repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.5
-  seen_count: 37
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: llm
-      location: body
-      strength: weak
-    score: 12.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-23T21:58:17Z'
   last_seen_at: '2026-12-23T21:58:17Z'
@@ -3321,78 +3161,6 @@ candidates:
     score: 7.0
   suggested_category: code
   url: https://huggingface.co/datasets/Lucien-shark/Linny-Code-Reasoning-Shrunken
-- first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: apache-2.0
-      pretty_name: Synth Long-Context SFT
-      size_categories:
-      - 1M<n<10M
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 1639
-    gated: false
-    last_modified: '2026-12-15T18:40:41.000Z'
-    license: apache-2.0
-    likes: 1
-    private: false
-    repo_id: LumiOpen/synth-long-context-SFT
-    sha: 1a930b825ea290ad1bcd322b1a60dfab1263f53b
-    siblings_count: 0
-    tags:
-    - format:json
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:apache-2.0
-    - long-context
-    - modality:text
-    - region:us
-    - sft
-    - size_categories:100K<n<1M
-    - synthetic
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
-  queries:
-  - long context sft
-  repo_id: LumiOpen/synth-long-context-SFT
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 18
-  status: pending_review
-  suggested_categories:
-  - category: long_context
-    matched:
-    - keyword: long context sft
-      location: title
-      strength: strong
-    - keyword: long context
-      location: title
-      strength: medium
-    score: 9.0
-  - category: general_sft
-    matched:
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: conversation
-      location: body
-      strength: medium
-    score: 7.5
-  suggested_category: long_context
-  url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
 - first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -4213,61 +3981,6 @@ candidates:
     score: 9.0
   suggested_category: long_context
   url: https://huggingface.co/datasets/OpenFormosa/barbet-long-context-sft
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - odc-by
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 520
-    gated: false
-    last_modified: '2026-09-08T13:16:13.000Z'
-    license:
-    - odc-by
-    likes: 0
-    private: false
-    repo_id: OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
-    sha: 0bd71caa7a933f49c2607b5655b0ef25dfc8536b
-    siblings_count: 0
-    tags:
-    - language:en
-    - license:odc-by
-    - region:us
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
-  queries:
-  - instruction sft
-  repo_id: OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    score: 12.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
 - first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -7762,57 +7475,6 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/Stralb/adversarial-swe-agents
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-11-12T22:45:59Z'
-  last_seen_at: '2026-11-12T22:45:59Z'
-  metadata:
-    card_data:
-      license: apache-2.0
-    disabled: false
-    downloads: 153
-    gated: false
-    last_modified: '2026-10-09T10:39:20.000Z'
-    license: apache-2.0
-    likes: 1
-    private: false
-    repo_id: SwapnilS-15/xlam-function-calling-59k
-    sha: 9c06a995e2d1db59fddd8ee85a17628da74e27c9
-    siblings_count: 0
-    tags:
-    - format:json
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:apache-2.0
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/SwapnilS-15/xlam-function-calling-59k
-  queries:
-  - function calling
-  repo_id: SwapnilS-15/xlam-function-calling-59k
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 4
-  status: pending_review
-  suggested_categories:
-  - category: tool
-    matched:
-    - keyword: function calling
-      location: title
-      strength: strong
-    - keyword: function call
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: tool
-  url: https://huggingface.co/datasets/SwapnilS-15/xlam-function-calling-59k
-- first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
   metadata:
@@ -8367,77 +8029,6 @@ candidates:
     score: 11.0
   suggested_category: tool
   url: https://huggingface.co/datasets/akhilgautam/hermes-function-calling-v1
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      - pt
-      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 67
-    gated: false
-    last_modified: '2026-06-30T09:23:38.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
-    sha: da4a72bd04ce6adb87ceb6bd845ca113ca170e4b
-    siblings_count: 0
-    tags:
-    - arxiv:2603.26511
-    - format:json
-    - language:en
-    - language:pt
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:text
-    - region:eu
-    - size_categories:10K<n<100K
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
-  queries:
-  - instruction sft
-  repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 19.0
-  seen_count: 45
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: llm
-      location: title
-      strength: weak
-    score: 19.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-10T06:55:12Z'
   last_seen_at: '2026-12-10T06:55:12Z'
@@ -9223,134 +8814,6 @@ candidates:
     score: 10.5
   suggested_category: multilingual
   url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits
-- first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 921
-    gated: false
-    last_modified: '2026-07-01T11:52:54.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
-    sha: 46d129c8765bb612ba635c6b021ec6d75f83c600
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
-  queries:
-  - multilingual instruction
-  repo_id: bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 49
-  status: pending_review
-  suggested_categories:
-  - category: multilingual
-    matched:
-    - keyword: multilingual instruction
-      location: title
-      strength: strong
-    - keyword: multilingual
-      location: title
-      strength: medium
-    - keyword: language
-      location: body
-      strength: weak
-    - keyword: instruction
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multilingual
-  url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-11-22T22:30:27Z'
-  last_seen_at: '2026-11-22T22:30:27Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: other
-      pretty_name: MedQA with LLM Reasoning Traces
-      size_categories:
-      - 10K<n<100K
-      source_datasets:
-      - bigbio/med_qa
-      task_categories:
-      - question-answering
-    disabled: false
-    downloads: 1037
-    gated: false
-    last_modified: '2026-09-23T10:29:24.000Z'
-    license: other
-    likes: 0
-    private: false
-    repo_id: birgermoell/medqa-reasoning-traces
-    sha: 82fe04a7165fdafc5bacb7f6a988d4d0763d6d9a
-    siblings_count: 0
-    tags:
-    - chain-of-thought
-    - format:parquet
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:other
-    - llm-evaluation
-    - medical
-    - modality:text
-    - reasoning
-    - reasoning-traces
-    - region:us
-    - size_categories:10K<n<100K
-    - source_datasets:bigbio/med_qa
-    - task_categories:question-answering
-    - task_ids:multiple-choice-qa
-    - usmle
-    url: https://huggingface.co/datasets/birgermoell/medqa-reasoning-traces
-  queries:
-  - reasoning traces
-  repo_id: birgermoell/medqa-reasoning-traces
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.0
-  seen_count: 14
-  status: pending_review
-  suggested_categories:
-  - category: reasoning
-    matched:
-    - keyword: reasoning traces
-      location: title
-      strength: strong
-    - keyword: chain of thought
-      location: body
-      strength: strong
-    - keyword: reasoning
-      location: title
-      strength: medium
-    score: 12.0
-  suggested_category: reasoning
-  url: https://huggingface.co/datasets/birgermoell/medqa-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -11128,48 +10591,6 @@ candidates:
     score: 9.0
   suggested_category: tool
   url: https://huggingface.co/datasets/dusersad12/hermes-function-calling-v1
-- first_seen_at: '2026-11-19T23:37:31Z'
-  last_counted_run: '2026-11-29T23:11:08Z'
-  last_seen_at: '2026-11-29T23:11:08Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 392
-    gated: false
-    last_modified: '2026-11-20T19:37:27.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: dusersad12/xlam-function-calling-60k
-    sha: 58f4e5f616e714fb384edba97a97304dfd189874
-    siblings_count: 0
-    tags:
-    - region:us
-    url: https://huggingface.co/datasets/dusersad12/xlam-function-calling-60k
-  queries:
-  - function calling
-  repo_id: dusersad12/xlam-function-calling-60k
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 11
-  status: pending_review
-  suggested_categories:
-  - category: tool
-    matched:
-    - keyword: function calling
-      location: title
-      strength: strong
-    - keyword: function call
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: tool
-  url: https://huggingface.co/datasets/dusersad12/xlam-function-calling-60k
 - first_seen_at: '2026-11-17T23:52:07Z'
   last_counted_run: '2026-11-29T23:11:08Z'
   last_seen_at: '2026-11-29T23:11:08Z'
@@ -11936,71 +11357,6 @@ candidates:
     score: 9.0
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser
-- first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license:
-      - openmdw-1.1
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 440
-    gated: false
-    last_modified: '2026-10-16T13:50:18.000Z'
-    license:
-    - openmdw-1.1
-    likes: 2
-    private: false
-    repo_id: ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
-    sha: 5b38b2a92a3093cf025b14c43cdbf0e19b89315b
-    siblings_count: 0
-    tags:
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:openmdw-1.1
-    - modality:text
-    - region:us
-    - size_categories:1M<n<10M
-    - task_categories:text-generation
-    url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
-  queries:
-  - instruction sft
-  repo_id: ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.5
-  seen_count: 49
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: conversation
-      location: body
-      strength: medium
-    score: 13.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -12521,56 +11877,6 @@ candidates:
     score: 9.0
   suggested_category: preference
   url: https://huggingface.co/datasets/hanngao/visual_human_preferences
-- first_seen_at: '2026-11-13T22:41:41Z'
-  last_counted_run: '2026-11-18T23:25:18Z'
-  last_seen_at: '2026-11-18T23:25:18Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 58
-    gated: false
-    last_modified: '2026-11-13T20:58:21.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
-    sha: 7d43c86b05b27f01e31382c0016d5c166afabeab
-    siblings_count: 0
-    tags:
-    - format:optimized-parquet
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
-  queries:
-  - function calling
-  repo_id: hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 6
-  status: pending_review
-  suggested_categories:
-  - category: tool
-    matched:
-    - keyword: function calling
-      location: title
-      strength: strong
-    - keyword: function call
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: tool
-  url: https://huggingface.co/datasets/hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-03T18:53:07Z'
   last_seen_at: '2026-12-03T18:53:07Z'
@@ -13338,118 +12644,6 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/jadaspecialist/DeepSeek-V4.1-Flash-Agentic-Reasoning-Traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
-      source_datasets:
-      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
-    disabled: false
-    downloads: 52
-    gated: false
-    last_modified: '2026-07-01T15:46:43.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
-    sha: 92280d3832d67eb4ab7a393f36ce70a404ab55e2
-    siblings_count: 0
-    tags:
-    - format:csv
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:tabular
-    - modality:text
-    - nemotron
-    - post-training
-    - prompt-only
-    - region:us
-    - size_categories:1M<n<10M
-    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
-    url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
-  queries:
-  - instruction sft
-  repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    score: 12.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
-      source_datasets:
-      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-    disabled: false
-    downloads: 27
-    gated: false
-    last_modified: '2026-07-01T13:38:48.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
-    sha: 5f8d52ea09f2eac9e424acb13ffaef37de4c17f9
-    siblings_count: 0
-    tags:
-    - nemotron
-    - post-training
-    - prompt-only
-    - region:us
-    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
-    url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
-  queries:
-  - instruction sft
-  repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 12.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    score: 12.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
-- first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-11-29T23:11:08Z'
   last_seen_at: '2026-11-29T23:11:08Z'
   metadata:
@@ -13531,78 +12725,6 @@ candidates:
     score: 13.5
   suggested_category: tool
   url: https://huggingface.co/datasets/jddqd/function-calling-mix-sft
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-11-18T23:25:18Z'
-  last_seen_at: '2026-11-18T23:25:18Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      source_datasets:
-      - Salesforce/xlam-function-calling-60k
-      task_categories:
-      - text-generation
-    disabled: false
-    downloads: 157
-    gated: false
-    last_modified: '2026-10-24T20:41:03.000Z'
-    license: cc-by-4.0
-    likes: 0
-    private: false
-    repo_id: jddqd/xlam-function-calling-60k-sft
-    sha: 8a948832a879e8cbc84ed778ee4725a8bdf7b5f8
-    siblings_count: 0
-    tags:
-    - format:json
-    - function-calling
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - region:us
-    - sft
-    - size_categories:10K<n<100K
-    - source_datasets:Salesforce/xlam-function-calling-60k
-    - task_categories:text-generation
-    - tool-use
-    url: https://huggingface.co/datasets/jddqd/xlam-function-calling-60k-sft
-  queries:
-  - function calling
-  repo_id: jddqd/xlam-function-calling-60k-sft
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.0
-  seen_count: 10
-  status: pending_review
-  suggested_categories:
-  - category: tool
-    matched:
-    - keyword: function calling
-      location: title
-      strength: strong
-    - keyword: function call
-      location: title
-      strength: medium
-    - keyword: tool use
-      location: body
-      strength: medium
-    - keyword: api
-      location: body
-      strength: medium
-    - keyword: sft
-      location: title
-      strength: weak
-    score: 13.0
-  suggested_category: tool
-  url: https://huggingface.co/datasets/jddqd/xlam-function-calling-60k-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -14685,70 +13807,6 @@ candidates:
     score: 7.0
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/laion/dev_set_v2_a1_nebius_swe_agent_20260820_135121
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: apache-2.0
-      size_categories:
-      - 1K<n<10K
-      task_categories:
-      - question-answering
-    disabled: false
-    downloads: 1222
-    gated: false
-    last_modified: '2026-08-03T10:19:24.000Z'
-    license: apache-2.0
-    likes: 1
-    private: false
-    repo_id: liuqi6777/bcp_search_agent_trajectory
-    sha: af778a3994cfcb30a8a9ab5abcbcb7c7fcbf645f
-    siblings_count: 0
-    tags:
-    - agent-trajectories
-    - arxiv:2508.06600
-    - browsecomp-plus
-    - deep-research
-    - language:en
-    - license:apache-2.0
-    - region:us
-    - search-agent
-    - size_categories:1K<n<10K
-    - task_categories:question-answering
-    url: https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory
-  queries:
-  - search agent
-  repo_id: liuqi6777/bcp_search_agent_trajectory
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_search
-    matched:
-    - keyword: search agent
-      location: title
-      strength: strong
-    - keyword: search
-      location: title
-      strength: medium
-    - keyword: agent
-      location: title
-      strength: weak
-    - keyword: reasoning
-      location: body
-      strength: weak
-    score: 10.5
-  suggested_category: agent_search
-  url: https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-14T07:04:03Z'
   last_seen_at: '2026-12-14T07:04:03Z'
@@ -15108,48 +14166,6 @@ candidates:
     score: 13.0
   suggested_category: math
   url: https://huggingface.co/datasets/mithulaartigala/math-reasoning-mix
-- first_seen_at: '2026-12-23T21:58:17Z'
-  last_counted_run: '2026-12-23T21:58:17Z'
-  last_seen_at: '2026-12-23T21:58:17Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 5
-    gated: false
-    last_modified: '2026-12-23T08:24:01.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: moltherm2/tulu-3-sft-personas-instruction-following
-    sha: 581f62b2c4315f13ba093138e27843a796548068
-    siblings_count: 0
-    tags:
-    - region:us
-    url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
-  queries:
-  - instruction sft
-  repo_id: moltherm2/tulu-3-sft-personas-instruction-following
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
 - first_seen_at: '2026-12-14T07:04:03Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -16886,107 +15902,6 @@ candidates:
   metadata:
     card_data: {}
     disabled: false
-    downloads: 162
-    gated: false
-    last_modified: '2026-08-13T19:58:46.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: roisincrtai/llm-instruction-following-sft-tulu-3-mixture
-    sha: 4db2008f9ec88988c84ce3734e621883ee4ac595
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
-  queries:
-  - instruction sft
-  repo_id: roisincrtai/llm-instruction-following-sft-tulu-3-mixture
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: llm
-      location: title
-      strength: weak
-    score: 10.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 152
-    gated: false
-    last_modified: '2026-08-12T16:55:56.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
-    sha: 01973ee9abfe40a8f4b8a9c50e35eb5bb16b31d1
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
-  queries:
-  - instruction sft
-  repo_id: roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 9.0
-  seen_count: 46
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    score: 9.0
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
-- first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data: {}
-    disabled: false
     downloads: 35
     gated: false
     last_modified: '2026-02-11T14:26:17.000Z'
@@ -18647,64 +17562,6 @@ candidates:
     score: 9.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/timodonnell/bixbench-instruction-following-fixes
-- first_seen_at: '2026-12-20T20:36:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: cc-by-4.0
-    disabled: false
-    downloads: 54
-    gated: manual
-    last_modified: '2026-12-20T14:41:51.000Z'
-    license: cc-by-4.0
-    likes: 0
-    private: false
-    repo_id: toiar/Nemotron-SFT-Instruction-Following-Chat-v3
-    sha: d42b690e7ea597fb1f515b9061e040727cb988cd
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
-  queries:
-  - instruction following
-  - instruction sft
-  repo_id: toiar/Nemotron-SFT-Instruction-Following-Chat-v3
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.5
-  seen_count: 6
-  status: pending_review
-  suggested_categories:
-  - category: general_sft
-    matched:
-    - keyword: instruction following
-      location: title
-      strength: strong
-    - keyword: instruction
-      location: title
-      strength: medium
-    - keyword: chat
-      location: title
-      strength: medium
-    - keyword: conversation
-      location: body
-      strength: medium
-    score: 13.5
-  suggested_category: general_sft
-  url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
 - first_seen_at: '2026-11-09T04:15:35Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -19152,90 +18009,6 @@ candidates:
     score: 9.0
   suggested_category: tool
   url: https://huggingface.co/datasets/vxltxrllc/audio-function-calling-v1
-- first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-25T06:25:06Z'
-  last_seen_at: '2026-12-25T06:25:06Z'
-  metadata:
-    card_data:
-      license: cc-by-4.0
-      pretty_name: WebChain v2
-      size_categories:
-      - 10K<n<100K
-    disabled: false
-    downloads: 8243
-    gated: false
-    last_modified: '2026-08-28T12:38:25.000Z'
-    license: cc-by-4.0
-    likes: 2
-    private: false
-    repo_id: webagentlab/webchain
-    sha: 59ab57fea3d6270c260b6603418afb93dee8c1ce
-    siblings_count: 0
-    tags:
-    - accessibility-tree
-    - arxiv:2603.05295
-    - format:parquet
-    - grounding
-    - gui-agent
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - license:cc-by-4.0
-    - modality:tabular
-    - modality:text
-    - multimodal
-    - planning
-    - region:us
-    - reinforcement-learning
-    - screenshot
-    - size_categories:1K<n<10K
-    - supervised-fine-tuning
-    - trajectory
-    - web-agent
-    url: https://huggingface.co/datasets/webagentlab/webchain
-  queries:
-  - web agent
-  repo_id: webagentlab/webchain
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_search
-    matched:
-    - keyword: web agent
-      location: body
-      strength: strong
-    - keyword: web navigation
-      location: body
-      strength: medium
-    - keyword: reinforcement learning
-      location: body
-      strength: medium
-    - keyword: agent
-      location: title
-      strength: weak
-    - keyword: reasoning
-      location: body
-      strength: weak
-    score: 7.5
-  - category: general_sft
-    matched:
-    - keyword: supervised fine-tuning
-      location: body
-      strength: strong
-    - keyword: supervised fine tuning
-      location: body
-      strength: strong
-    score: 6.0
-  suggested_category: agent_search
-  url: https://huggingface.co/datasets/webagentlab/webchain
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -19645,6 +18418,168 @@ candidates:
     score: 10.0
   suggested_category: math
   url: https://huggingface.co/datasets/zaydsyed/TactLM-Math-Reasoning-Data
+- first_seen_at: '2026-11-18T23:25:18Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - odc-by
+      pretty_name: nvidia/Nemotron-SFT-Instruction-Following-Chat-v2 (mirror)
+      source_datasets:
+      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 146
+    gated: false
+    last_modified: '2026-11-18T20:40:57.000Z'
+    license:
+    - odc-by
+    likes: 0
+    private: false
+    repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
+    sha: 9ba84f74a08cb8f00789b3d119b2c40a74a8520f
+    siblings_count: 0
+    tags:
+    - annot-llm
+    - domain-general
+    - genre-dialogue
+    - label-none
+    - lang-en
+    - language:en
+    - laya
+    - laya-finetune
+    - license:odc-by
+    - mirror
+    - region:us
+    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
+    - task_categories:text-generation
+    - use-permissive
+    url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.5
+  seen_count: 37
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: llm
+      location: body
+      strength: weak
+    score: 12.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
+- first_seen_at: '2026-11-18T23:25:18Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - odc-by
+      - cc-by-4.0
+      - apache-2.0
+      - other
+      pretty_name: nvidia/Nemotron-SFT-Instruction-Following-Chat-v3 (mirror)
+      size_categories:
+      - 100K<n<1M
+      source_datasets:
+      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 56
+    gated: false
+    last_modified: '2026-11-18T20:45:33.000Z'
+    license:
+    - odc-by
+    - cc-by-4.0
+    - apache-2.0
+    - other
+    likes: 0
+    private: false
+    repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
+    sha: 98ef7e14b35913f85844961f53fdef8a9ff11f6b
+    siblings_count: 0
+    tags:
+    - annot-llm
+    - domain-general
+    - format:json
+    - genre-dialogue
+    - label-none
+    - lang-en
+    - language:en
+    - laya
+    - laya-finetune
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:apache-2.0
+    - license:cc-by-4.0
+    - license:odc-by
+    - license:other
+    - mirror
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    - task_categories:text-generation
+    - use-permissive
+    url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.5
+  seen_count: 37
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: llm
+      location: body
+      strength: weak
+    score: 12.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
 - canonical_dataset_ids:
   - ifm_code_reasoning
   first_seen_at: '2026-11-10T00:43:48Z'
@@ -19788,6 +18723,390 @@ candidates:
     score: 6.0
   suggested_category: math
   url: https://huggingface.co/datasets/IFM/Math-Reasoning
+- canonical_dataset_ids:
+  - lumiopen_synth_long_context_sft
+  first_seen_at: '2026-12-09T02:42:26Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: apache-2.0
+      pretty_name: Synth Long-Context SFT
+      size_categories:
+      - 1M<n<10M
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 1639
+    gated: false
+    last_modified: '2026-12-15T18:40:41.000Z'
+    license: apache-2.0
+    likes: 1
+    private: false
+    repo_id: LumiOpen/synth-long-context-SFT
+    sha: 1a930b825ea290ad1bcd322b1a60dfab1263f53b
+    siblings_count: 0
+    tags:
+    - format:json
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:apache-2.0
+    - long-context
+    - modality:text
+    - region:us
+    - sft
+    - size_categories:100K<n<1M
+    - synthetic
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
+  queries:
+  - long context sft
+  repo_id: LumiOpen/synth-long-context-SFT
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 18
+  status: accepted
+  suggested_categories:
+  - category: long_context
+    matched:
+    - keyword: long context sft
+      location: title
+      strength: strong
+    - keyword: long context
+      location: title
+      strength: medium
+    score: 9.0
+  - category: general_sft
+    matched:
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: conversation
+      location: body
+      strength: medium
+    score: 7.5
+  suggested_category: long_context
+  url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - odc-by
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 520
+    gated: false
+    last_modified: '2026-09-08T13:16:13.000Z'
+    license:
+    - odc-by
+    likes: 0
+    private: false
+    repo_id: OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
+    sha: 0bd71caa7a933f49c2607b5655b0ef25dfc8536b
+    siblings_count: 0
+    tags:
+    - language:en
+    - license:odc-by
+    - region:us
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.0
+  seen_count: 46
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    score: 12.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-11-12T22:45:59Z'
+  last_seen_at: '2026-11-12T22:45:59Z'
+  metadata:
+    card_data:
+      license: apache-2.0
+    disabled: false
+    downloads: 153
+    gated: false
+    last_modified: '2026-10-09T10:39:20.000Z'
+    license: apache-2.0
+    likes: 1
+    private: false
+    repo_id: SwapnilS-15/xlam-function-calling-59k
+    sha: 9c06a995e2d1db59fddd8ee85a17628da74e27c9
+    siblings_count: 0
+    tags:
+    - format:json
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:apache-2.0
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/SwapnilS-15/xlam-function-calling-59k
+  queries:
+  - function calling
+  rejection_reason: configured_blocklist
+  repo_id: SwapnilS-15/xlam-function-calling-59k
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 4
+  status: rejected
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: tool
+  url: https://huggingface.co/datasets/SwapnilS-15/xlam-function-calling-59k
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      - pt
+      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 67
+    gated: false
+    last_modified: '2026-06-30T09:23:38.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+    sha: da4a72bd04ce6adb87ceb6bd845ca113ca170e4b
+    siblings_count: 0
+    tags:
+    - arxiv:2603.26511
+    - format:json
+    - language:en
+    - language:pt
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:text
+    - region:eu
+    - size_categories:10K<n<100K
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 19.0
+  seen_count: 45
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: llm
+      location: title
+      strength: weak
+    score: 19.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+- first_seen_at: '2026-11-09T04:15:35Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 921
+    gated: false
+    last_modified: '2026-07-01T11:52:54.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
+    sha: 46d129c8765bb612ba635c6b021ec6d75f83c600
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
+  queries:
+  - multilingual instruction
+  rejection_reason: configured_blocklist
+  repo_id: bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 49
+  status: rejected
+  suggested_categories:
+  - category: multilingual
+    matched:
+    - keyword: multilingual instruction
+      location: title
+      strength: strong
+    - keyword: multilingual
+      location: title
+      strength: medium
+    - keyword: language
+      location: body
+      strength: weak
+    - keyword: instruction
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multilingual
+  url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-11-22T22:30:27Z'
+  last_seen_at: '2026-11-22T22:30:27Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: other
+      pretty_name: MedQA with LLM Reasoning Traces
+      size_categories:
+      - 10K<n<100K
+      source_datasets:
+      - bigbio/med_qa
+      task_categories:
+      - question-answering
+    disabled: false
+    downloads: 1037
+    gated: false
+    last_modified: '2026-09-23T10:29:24.000Z'
+    license: other
+    likes: 0
+    private: false
+    repo_id: birgermoell/medqa-reasoning-traces
+    sha: 82fe04a7165fdafc5bacb7f6a988d4d0763d6d9a
+    siblings_count: 0
+    tags:
+    - chain-of-thought
+    - format:parquet
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:other
+    - llm-evaluation
+    - medical
+    - modality:text
+    - reasoning
+    - reasoning-traces
+    - region:us
+    - size_categories:10K<n<100K
+    - source_datasets:bigbio/med_qa
+    - task_categories:question-answering
+    - task_ids:multiple-choice-qa
+    - usmle
+    url: https://huggingface.co/datasets/birgermoell/medqa-reasoning-traces
+  queries:
+  - reasoning traces
+  rejection_reason: configured_blocklist
+  repo_id: birgermoell/medqa-reasoning-traces
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.0
+  seen_count: 14
+  status: rejected
+  suggested_categories:
+  - category: reasoning
+    matched:
+    - keyword: reasoning traces
+      location: title
+      strength: strong
+    - keyword: chain of thought
+      location: body
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: medium
+    score: 12.0
+  suggested_category: reasoning
+  url: https://huggingface.co/datasets/birgermoell/medqa-reasoning-traces
 - canonical_dataset_ids:
   - deepresearchgym_search_logs
   first_seen_at: '2026-12-25T06:25:06Z'
@@ -19959,6 +19278,49 @@ candidates:
     score: 13.5
   suggested_category: preference
   url: https://huggingface.co/datasets/datapointai/multi-step-image-edit-human-preferences-475k
+- first_seen_at: '2026-11-19T23:37:31Z'
+  last_counted_run: '2026-11-29T23:11:08Z'
+  last_seen_at: '2026-11-29T23:11:08Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 392
+    gated: false
+    last_modified: '2026-11-20T19:37:27.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: dusersad12/xlam-function-calling-60k
+    sha: 58f4e5f616e714fb384edba97a97304dfd189874
+    siblings_count: 0
+    tags:
+    - region:us
+    url: https://huggingface.co/datasets/dusersad12/xlam-function-calling-60k
+  queries:
+  - function calling
+  rejection_reason: configured_blocklist
+  repo_id: dusersad12/xlam-function-calling-60k
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 11
+  status: rejected
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: tool
+  url: https://huggingface.co/datasets/dusersad12/xlam-function-calling-60k
 - first_seen_at: '2026-12-04T23:56:58Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -20105,6 +19467,376 @@ candidates:
     score: 9.0
   suggested_category: preference
   url: https://huggingface.co/datasets/emilymcf/tts-human-preferences-joined-with-audios
+- first_seen_at: '2026-11-09T04:15:35Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license:
+      - openmdw-1.1
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 440
+    gated: false
+    last_modified: '2026-10-16T13:50:18.000Z'
+    license:
+    - openmdw-1.1
+    likes: 2
+    private: false
+    repo_id: ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
+    sha: 5b38b2a92a3093cf025b14c43cdbf0e19b89315b
+    siblings_count: 0
+    tags:
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:openmdw-1.1
+    - modality:text
+    - region:us
+    - size_categories:1M<n<10M
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.5
+  seen_count: 49
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: conversation
+      location: body
+      strength: medium
+    score: 13.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
+- first_seen_at: '2026-11-13T22:41:41Z'
+  last_counted_run: '2026-11-18T23:25:18Z'
+  last_seen_at: '2026-11-18T23:25:18Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 58
+    gated: false
+    last_modified: '2026-11-13T20:58:21.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
+    sha: 7d43c86b05b27f01e31382c0016d5c166afabeab
+    siblings_count: 0
+    tags:
+    - format:optimized-parquet
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
+  queries:
+  - function calling
+  rejection_reason: configured_blocklist
+  repo_id: hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 6
+  status: rejected
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: tool
+  url: https://huggingface.co/datasets/hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+      source_datasets:
+      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
+    disabled: false
+    downloads: 52
+    gated: false
+    last_modified: '2026-07-01T15:46:43.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+    sha: 92280d3832d67eb4ab7a393f36ce70a404ab55e2
+    siblings_count: 0
+    tags:
+    - format:csv
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:tabular
+    - modality:text
+    - nemotron
+    - post-training
+    - prompt-only
+    - region:us
+    - size_categories:1M<n<10M
+    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v2
+    url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.0
+  seen_count: 46
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    score: 12.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      pretty_name: Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+      source_datasets:
+      - nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    disabled: false
+    downloads: 27
+    gated: false
+    last_modified: '2026-07-01T13:38:48.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+    sha: 5f8d52ea09f2eac9e424acb13ffaef37de4c17f9
+    siblings_count: 0
+    tags:
+    - nemotron
+    - post-training
+    - prompt-only
+    - region:us
+    - source_datasets:nvidia/Nemotron-SFT-Instruction-Following-Chat-v3
+    url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.0
+  seen_count: 46
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    score: 12.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-11-18T23:25:18Z'
+  last_seen_at: '2026-11-18T23:25:18Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      source_datasets:
+      - Salesforce/xlam-function-calling-60k
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 157
+    gated: false
+    last_modified: '2026-10-24T20:41:03.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: jddqd/xlam-function-calling-60k-sft
+    sha: 8a948832a879e8cbc84ed778ee4725a8bdf7b5f8
+    siblings_count: 0
+    tags:
+    - format:json
+    - function-calling
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - region:us
+    - sft
+    - size_categories:10K<n<100K
+    - source_datasets:Salesforce/xlam-function-calling-60k
+    - task_categories:text-generation
+    - tool-use
+    url: https://huggingface.co/datasets/jddqd/xlam-function-calling-60k-sft
+  queries:
+  - function calling
+  rejection_reason: configured_blocklist
+  repo_id: jddqd/xlam-function-calling-60k-sft
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.0
+  seen_count: 10
+  status: rejected
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    - keyword: tool use
+      location: body
+      strength: medium
+    - keyword: api
+      location: body
+      strength: medium
+    - keyword: sft
+      location: title
+      strength: weak
+    score: 13.0
+  suggested_category: tool
+  url: https://huggingface.co/datasets/jddqd/xlam-function-calling-60k-sft
+- canonical_dataset_ids:
+  - bcp_search_agent_trajectory
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: apache-2.0
+      size_categories:
+      - 1K<n<10K
+      task_categories:
+      - question-answering
+    disabled: false
+    downloads: 1222
+    gated: false
+    last_modified: '2026-08-03T10:19:24.000Z'
+    license: apache-2.0
+    likes: 1
+    private: false
+    repo_id: liuqi6777/bcp_search_agent_trajectory
+    sha: af778a3994cfcb30a8a9ab5abcbcb7c7fcbf645f
+    siblings_count: 0
+    tags:
+    - agent-trajectories
+    - arxiv:2508.06600
+    - browsecomp-plus
+    - deep-research
+    - language:en
+    - license:apache-2.0
+    - region:us
+    - search-agent
+    - size_categories:1K<n<10K
+    - task_categories:question-answering
+    url: https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory
+  queries:
+  - search agent
+  repo_id: liuqi6777/bcp_search_agent_trajectory
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: agent_search
+    matched:
+    - keyword: search agent
+      location: title
+      strength: strong
+    - keyword: search
+      location: title
+      strength: medium
+    - keyword: agent
+      location: title
+      strength: weak
+    - keyword: reasoning
+      location: body
+      strength: weak
+    score: 10.5
+  suggested_category: agent_search
+  url: https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory
 - canonical_dataset_ids:
   - audioset_audio_instructions
   first_seen_at: '2026-12-25T06:25:06Z'
@@ -20165,6 +19897,49 @@ candidates:
     score: 6.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions
+- first_seen_at: '2026-12-23T21:58:17Z'
+  last_counted_run: '2026-12-23T21:58:17Z'
+  last_seen_at: '2026-12-23T21:58:17Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 5
+    gated: false
+    last_modified: '2026-12-23T08:24:01.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: moltherm2/tulu-3-sft-personas-instruction-following
+    sha: 581f62b2c4315f13ba093138e27843a796548068
+    siblings_count: 0
+    tags:
+    - region:us
+    url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: moltherm2/tulu-3-sft-personas-instruction-following
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
 - canonical_dataset_ids:
   - zebra_cot
   first_seen_at: '2026-12-25T06:25:06Z'
@@ -21038,3 +20813,251 @@ candidates:
     score: 6.5
   suggested_category: general_sft
   url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 162
+    gated: false
+    last_modified: '2026-08-13T19:58:46.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: roisincrtai/llm-instruction-following-sft-tulu-3-mixture
+    sha: 4db2008f9ec88988c84ce3734e621883ee4ac595
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: roisincrtai/llm-instruction-following-sft-tulu-3-mixture
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.0
+  seen_count: 46
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: llm
+      location: title
+      strength: weak
+    score: 10.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/roisincrtai/llm-instruction-following-sft-tulu-3-mixture
+- first_seen_at: '2026-11-10T00:43:48Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 152
+    gated: false
+    last_modified: '2026-08-12T16:55:56.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+    sha: 01973ee9abfe40a8f4b8a9c50e35eb5bb16b31d1
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+  queries:
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 9.0
+  seen_count: 46
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    score: 9.0
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+- first_seen_at: '2026-12-20T20:36:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-4.0
+    disabled: false
+    downloads: 54
+    gated: manual
+    last_modified: '2026-12-20T14:41:51.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: toiar/Nemotron-SFT-Instruction-Following-Chat-v3
+    sha: d42b690e7ea597fb1f515b9061e040727cb988cd
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
+  queries:
+  - instruction following
+  - instruction sft
+  rejection_reason: configured_blocklist
+  repo_id: toiar/Nemotron-SFT-Instruction-Following-Chat-v3
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.5
+  seen_count: 6
+  status: rejected
+  suggested_categories:
+  - category: general_sft
+    matched:
+    - keyword: instruction following
+      location: title
+      strength: strong
+    - keyword: instruction
+      location: title
+      strength: medium
+    - keyword: chat
+      location: title
+      strength: medium
+    - keyword: conversation
+      location: body
+      strength: medium
+    score: 13.5
+  suggested_category: general_sft
+  url: https://huggingface.co/datasets/toiar/Nemotron-SFT-Instruction-Following-Chat-v3
+- canonical_dataset_ids:
+  - webchain_v2
+  first_seen_at: '2026-12-25T06:25:06Z'
+  last_counted_run: '2026-12-25T06:25:06Z'
+  last_seen_at: '2026-12-25T06:25:06Z'
+  metadata:
+    card_data:
+      license: cc-by-4.0
+      pretty_name: WebChain v2
+      size_categories:
+      - 10K<n<100K
+    disabled: false
+    downloads: 8243
+    gated: false
+    last_modified: '2026-08-28T12:38:25.000Z'
+    license: cc-by-4.0
+    likes: 2
+    private: false
+    repo_id: webagentlab/webchain
+    sha: 59ab57fea3d6270c260b6603418afb93dee8c1ce
+    siblings_count: 0
+    tags:
+    - accessibility-tree
+    - arxiv:2603.05295
+    - format:parquet
+    - grounding
+    - gui-agent
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:cc-by-4.0
+    - modality:tabular
+    - modality:text
+    - multimodal
+    - planning
+    - region:us
+    - reinforcement-learning
+    - screenshot
+    - size_categories:1K<n<10K
+    - supervised-fine-tuning
+    - trajectory
+    - web-agent
+    url: https://huggingface.co/datasets/webagentlab/webchain
+  queries:
+  - web agent
+  repo_id: webagentlab/webchain
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: agent_search
+    matched:
+    - keyword: web agent
+      location: body
+      strength: strong
+    - keyword: web navigation
+      location: body
+      strength: medium
+    - keyword: reinforcement learning
+      location: body
+      strength: medium
+    - keyword: agent
+      location: title
+      strength: weak
+    - keyword: reasoning
+      location: body
+      strength: weak
+    score: 7.5
+  - category: general_sft
+    matched:
+    - keyword: supervised fine-tuning
+      location: body
+      strength: strong
+    - keyword: supervised fine tuning
+      location: body
+      strength: strong
+    score: 6.0
+  suggested_category: agent_search
+  url: https://huggingface.co/datasets/webagentlab/webchain

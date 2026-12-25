@@ -3392,6 +3392,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2",
       "review": {
         "decontaminated": false,
@@ -3402,7 +3403,7 @@
       },
       "score": 12.5,
       "seen_count": 37,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -3506,6 +3507,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3",
       "review": {
         "decontaminated": false,
@@ -3516,7 +3518,7 @@
       },
       "score": 12.5,
       "seen_count": 37,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -4494,6 +4496,9 @@
       "url": "https://huggingface.co/datasets/Lucien-shark/Linny-Code-Reasoning-Shrunken"
     },
     "LumiOpen/synth-long-context-SFT": {
+      "canonical_dataset_ids": [
+        "lumiopen_synth_long_context_sft"
+      ],
       "first_seen_at": "2026-12-09T02:42:26Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -4548,7 +4553,7 @@
       },
       "score": 9.0,
       "seen_count": 18,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "long_context",
@@ -5714,6 +5719,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2",
       "review": {
         "decontaminated": false,
@@ -5724,7 +5730,7 @@
       },
       "score": 12.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -10330,6 +10336,7 @@
       "queries": [
         "function calling"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "SwapnilS-15/xlam-function-calling-59k",
       "review": {
         "decontaminated": false,
@@ -10340,7 +10347,7 @@
       },
       "score": 9.0,
       "seen_count": 4,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "tool",
@@ -11136,6 +11143,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2",
       "review": {
         "decontaminated": false,
@@ -11146,7 +11154,7 @@
       },
       "score": 19.0,
       "seen_count": 45,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -12257,6 +12265,7 @@
       "queries": [
         "multilingual instruction"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits",
       "review": {
         "decontaminated": false,
@@ -12267,7 +12276,7 @@
       },
       "score": 10.5,
       "seen_count": 49,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multilingual",
@@ -12356,6 +12365,7 @@
       "queries": [
         "reasoning traces"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "birgermoell/medqa-reasoning-traces",
       "review": {
         "decontaminated": false,
@@ -12366,7 +12376,7 @@
       },
       "score": 12.0,
       "seen_count": 14,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "reasoning",
@@ -14971,6 +14981,7 @@
       "queries": [
         "function calling"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "dusersad12/xlam-function-calling-60k",
       "review": {
         "decontaminated": false,
@@ -14981,7 +14992,7 @@
       },
       "score": 9.0,
       "seen_count": 11,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "tool",
@@ -16211,6 +16222,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4",
       "review": {
         "decontaminated": false,
@@ -16221,7 +16233,7 @@
       },
       "score": 13.5,
       "seen_count": 49,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -16982,6 +16994,7 @@
       "queries": [
         "function calling"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "hardik-dwivedi/xlam-function-calling-60k-dpo-mutation",
       "review": {
         "decontaminated": false,
@@ -16992,7 +17005,7 @@
       },
       "score": 9.0,
       "seen_count": 6,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "tool",
@@ -18058,6 +18071,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only",
       "review": {
         "decontaminated": false,
@@ -18068,7 +18082,7 @@
       },
       "score": 12.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -18128,6 +18142,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only",
       "review": {
         "decontaminated": false,
@@ -18138,7 +18153,7 @@
       },
       "score": 12.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -18322,6 +18337,7 @@
       "queries": [
         "function calling"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "jddqd/xlam-function-calling-60k-sft",
       "review": {
         "decontaminated": false,
@@ -18332,7 +18348,7 @@
       },
       "score": 13.0,
       "seen_count": 10,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "tool",
@@ -19800,6 +19816,9 @@
       "url": "https://huggingface.co/datasets/laion/dev_set_v2_a1_nebius_swe_agent_20260820_135121"
     },
     "liuqi6777/bcp_search_agent_trajectory": {
+      "canonical_dataset_ids": [
+        "bcp_search_agent_trajectory"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -19853,7 +19872,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "agent_search",
@@ -20466,6 +20485,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "moltherm2/tulu-3-sft-personas-instruction-following",
       "review": {
         "decontaminated": false,
@@ -20476,7 +20496,7 @@
       },
       "score": 9.0,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -23935,6 +23955,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "roisincrtai/llm-instruction-following-sft-tulu-3-mixture",
       "review": {
         "decontaminated": false,
@@ -23945,7 +23966,7 @@
       },
       "score": 10.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -24003,6 +24024,7 @@
       "queries": [
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture",
       "review": {
         "decontaminated": false,
@@ -24013,7 +24035,7 @@
       },
       "score": 9.0,
       "seen_count": 46,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -26280,6 +26302,7 @@
         "instruction following",
         "instruction sft"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "toiar/Nemotron-SFT-Instruction-Following-Chat-v3",
       "review": {
         "decontaminated": false,
@@ -26290,7 +26313,7 @@
       },
       "score": 13.5,
       "seen_count": 6,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "general_sft",
@@ -26905,6 +26928,9 @@
       "url": "https://huggingface.co/datasets/vxltxrllc/audio-function-calling-v1"
     },
     "webagentlab/webchain": {
+      "canonical_dataset_ids": [
+        "webchain_v2"
+      ],
       "first_seen_at": "2026-12-25T06:25:06Z",
       "last_counted_run": "2026-12-25T06:25:06Z",
       "last_seen_at": "2026-12-25T06:25:06Z",
@@ -26964,7 +26990,7 @@
       },
       "score": 7.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "accepted",
       "suggested_categories": [
         {
           "category": "agent_search",
@@ -27577,17 +27603,17 @@
   },
   "generated_at": "2026-12-25T06:25:06Z",
   "last_run": {
-    "assets": 190,
+    "assets": 193,
     "changes": [],
     "errors": [],
     "generated_at": "2026-12-25T06:25:06Z",
     "history_pruned": 0,
     "mode": "offline",
     "new_candidates": [],
-    "pending_candidates": 295,
+    "pending_candidates": 275,
     "queries_run": 0,
     "refreshed_ok": 0,
-    "tracked_total": 116
+    "tracked_total": 119
   },
   "repositories": {
     "AI4Math/MathVista": {
@@ -33556,6 +33582,6 @@
   "schema_version": "1.0",
   "source_catalog": {
     "path": "datasets-list.yaml",
-    "sha256": "0c512d0b3deae0dc2f480d76eeea01eaa2b29184b8840ca0d12010856da3f5ea"
+    "sha256": "341c6bc98a86c2c1924f6285c7deb83ea1f73277a012ada7060e8ebaf7f13601"
   }
 }

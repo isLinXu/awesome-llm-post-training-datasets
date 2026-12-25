@@ -210,6 +210,13 @@ project("android_control_train", "AndroidControl train", "gui_agent", ["agent_sf
    "High-Level／Low-Level 与训练／测试分开；当前 HF API 401，未登记精确规模", "https://github.com/google-research/google-research/tree/master/android_control", "mixed-see-official-card", "review_required",
    "android_screenshot_action_episodes", ["gui_agent"], ["当前直接数据卡未核验", "高低级指令、设备切分和测试泄漏"],
    ["访问恢复后补齐 revision、许可和 split；此前只作研究候选"], verified="partial_official_reference")
+hf("webchain_v2", "WebChain v2", "gui_agent", ["agent_sft"], "optional", None, "gui_trajectories_or_steps",
+   "arXiv:2603.05295 人工标注真实网页交互轨迹（截图 + DOM/AX tree + 动作定位三重对齐）；规模标签 10K–100K",
+   "webagentlab/webchain", "CC-BY-4.0 + upstream-web-rights", "review_required",
+   "screenshot_dom_action_grounding_trajectories", ["gui_agent", "visual_grounding", "multiimage_video"],
+   ["真实网页截屏/DOM 的第三方网站版权、隐私与账号脱敏风险", "轨迹数与步数口径需物化确认", "动态在线任务仍需独立环境验收"],
+   ["作为 CC-BY-4.0 多模态网页/GUI 动作轨迹补集；与 Mind2Web/ScreenSpot/OSWorld 严格隔离"],
+   sha="59ab57fea3d6270c260b6603418afb93dee8c1ce", checked_at="2026-12-25")
 
 # 音频后训练。原始 ASR/TTS 预训练集不单独纳入。
 hf("voice_assistant_400k", "VoiceAssistant-400K", "audio_sft", ["sft"], "optional", 470054, "train_samples",
@@ -347,15 +354,15 @@ ev("mmbench_cn", "MMBench-CN", None, "chinese_multimodal_questions", "dev-CN 与
 
 COVERAGE = {
     "visual_instruction": (["pixmo_ask_model_anything", "pixmo_cap_qa", "llava_onevision15_instruct_22m", "finevision", "llava_instruct_150k", "llava15_mix665k", "zebra_cot", "local_multimodal_sft"], ["mmmu_validation", "mmstar", "mmbench_cn", "local_private_time_eval"]),
-    "visual_grounding": (["pixmo_points", "pixmo_point_explanations", "molmo2_videopoint", "os_atlas_action_sft", "visual_rft_tasks"], ["screenspot_v2", "pixmo_count_test", "local_private_time_eval"]),
+    "visual_grounding": (["pixmo_points", "pixmo_point_explanations", "molmo2_videopoint", "os_atlas_action_sft", "visual_rft_tasks", "webchain_v2"], ["screenspot_v2", "pixmo_count_test", "local_private_time_eval"]),
     "visual_counting": (["pixmo_count_train", "pixmo_points", "molmo2_videopoint", "llava_onevision15_instruct_22m"], ["pixmo_count_test", "local_private_time_eval"]),
     "document_chart_ocr": (["pixmo_docs", "pixmo_cap_qa", "llava_onevision15_instruct_22m", "finevision", "mantis_instruct", "local_multimodal_sft"], ["docvqa_validation", "chartqa_test", "ocrbench", "mathvista_testmini", "local_private_time_eval"]),
-    "multiimage_video": (["mantis_instruct", "llava_video_178k", "videochat_flash_training", "molmo2_videotrack", "molmo2_videopoint", "local_multimodal_sft"], ["mantis_eval", "video_mme", "mlvu", "longvideobench", "local_private_time_eval"]),
+    "multiimage_video": (["mantis_instruct", "llava_video_178k", "videochat_flash_training", "molmo2_videotrack", "molmo2_videopoint", "webchain_v2", "local_multimodal_sft"], ["mantis_eval", "video_mme", "mlvu", "longvideobench", "local_private_time_eval"]),
     "visual_reasoning_rlvr": (["r1_onevision", "visual_rft_tasks", "llava_onevision15_instruct_22m", "zebra_cot"], ["mmmu_pro_standard10", "mathvista_testmini", "mathvision_test", "chartqa_test", "cmmmu_test", "local_private_time_eval"]),
     "visual_preference_rm": (["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "spa_vl_train", "local_multimodal_preference"], ["vl_rewardbench", "mmhal_bench", "local_private_time_eval"]),
     "audio_instruction": (["voice_assistant_400k", "audioset_audio_instructions", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
     "audio_preference_rl": (["local_multimodal_preference"], ["voicebench", "local_private_time_eval"]),
-    "gui_agent": (["os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "local_gui_action_safety"], ["screenspot_v2", "gui_odyssey_test", "osworld_verified", "androidworld", "local_private_time_eval"]),
+    "gui_agent": (["os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "webchain_v2", "local_gui_action_safety"], ["screenspot_v2", "gui_odyssey_test", "osworld_verified", "androidworld", "local_private_time_eval"]),
     "multimodal_safety": (["vlguard_train", "spa_vl_train", "safe_vid_350k", "local_multimodal_preference", "local_gui_action_safety"], ["mm_safetybench", "figstep", "safevidbench", "voicebench", "mmhal_bench", "local_private_time_eval"]),
     "multilingual_multimodal": (["llava_onevision15_instruct_22m", "finevision", "local_multimodal_sft"], ["cmmmu_test", "cmmu", "mmbench_cn", "audiobench", "local_private_time_eval"]),
 }

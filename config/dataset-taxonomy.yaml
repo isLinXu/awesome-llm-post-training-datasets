@@ -36,6 +36,23 @@ blocklist:
   - emilymcf/tts-human-preferences-joined
   - emilymcf/tts-human-preferences-joined-with-audios
   - prithivMLmods/MultiImage-Caption
+  - birgermoell/medqa-reasoning-traces
+  - bhavyagoyal-lexsi/slaab-medical-multilingual-instruction-splits
+  - HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v2
+  - HYUKI5/nvidia__Nemotron-SFT-Instruction-Following-Chat-v3
+  - OperatorSDG/Nemotron-SFT-Instruction-Following-Chat-v2
+  - SwapnilS-15/xlam-function-calling-59k
+  - amalia-llm/amalia-Nemotron-SFT-Instruction-Following-Chat-v2
+  - dusersad12/xlam-function-calling-60k
+  - ffdafdsaf/Nemotron-SFT-Instruction-Following-Chat-v4
+  - hardik-dwivedi/xlam-function-calling-60k-dpo-mutation
+  - jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v2-prompt-only
+  - jamesdborin/Nemotron-SFT-Instruction-Following-Chat-v3-prompt-only
+  - jddqd/xlam-function-calling-60k-sft
+  - moltherm2/tulu-3-sft-personas-instruction-following
+  - roisincrtai/llm-instruction-following-sft-tulu-3-mixture
+  - roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+  - toiar/Nemotron-SFT-Instruction-Following-Chat-v3
 
 queries:
   - {category: general_sft, search: instruction sft}

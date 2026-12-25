@@ -1118,6 +1118,48 @@ datasets:
   verification:
     status: partial_official_reference
     checked_at: '2026-11-09'
+- id: webchain_v2
+  name: WebChain v2
+  category: gui_agent
+  stages:
+  - agent_sft
+  usage_tier: optional
+  modalities:
+  - text
+  - image
+  scale:
+    value: null
+    unit: gui_trajectories_or_steps
+    note: arXiv:2603.05295 人工标注真实网页交互轨迹（截图 + DOM/AX tree + 动作定位三重对齐）；规模标签 10K–100K
+  source:
+    provider: huggingface
+    repo_id: webagentlab/webchain
+    url: https://huggingface.co/datasets/webagentlab/webchain
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 59ab57fea3d6270c260b6603418afb93dee8c1ce
+  data_format: screenshot_dom_action_grounding_trajectories
+  capabilities:
+  - gui_agent
+  - visual_grounding
+  - multiimage_video
+  license:
+    id: CC-BY-4.0 + upstream-web-rights
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 真实网页截屏/DOM 的第三方网站版权、隐私与账号脱敏风险
+  - 轨迹数与步数口径需物化确认
+  - 动态在线任务仍需独立环境验收
+  recommendation:
+  - 作为 CC-BY-4.0 多模态网页/GUI 动作轨迹补集；与 Mind2Web/ScreenSpot/OSWorld 严格隔离
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: voice_assistant_400k
   name: VoiceAssistant-400K
   category: audio_sft
@@ -2630,6 +2672,7 @@ coverage_requirements:
     - molmo2_videopoint
     - os_atlas_action_sft
     - visual_rft_tasks
+    - webchain_v2
     eval_ids:
     - screenspot_v2
     - pixmo_count_test
@@ -2667,6 +2710,7 @@ coverage_requirements:
     - videochat_flash_training
     - molmo2_videotrack
     - molmo2_videopoint
+    - webchain_v2
     - local_multimodal_sft
     eval_ids:
     - mantis_eval
@@ -2727,6 +2771,7 @@ coverage_requirements:
     - os_atlas_action_sft
     - gui_odyssey_train
     - android_control_train
+    - webchain_v2
     - local_gui_action_safety
     eval_ids:
     - screenspot_v2

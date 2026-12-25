@@ -69,9 +69,9 @@ provenance:
   - r2e_gym
   - search_r1
   previous_assets_retained: 42
-  text_assets_retained: 127
+  text_assets_retained: 129
   multimodal_extension: datasets-multimodal.yaml
-  multimodal_assets_added: 63
+  multimodal_assets_added: 64
 datasets:
 - id: dolci_instruct_sft
   name: Dolci-Instruct-SFT
@@ -3691,6 +3691,82 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-12-25'
+- id: lumiopen_synth_long_context_sft
+  name: LumiOpen Synth Long-Context SFT
+  category: long_context
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: sft_samples
+    note: LumiOpen/OpenEuroLLM 生态合成长上下文 SFT 数据集；卡片与标签规模口径存在 100K–1M 与 1M–10M 差异，待物化精确计数
+  source:
+    provider: huggingface
+    repo_id: LumiOpen/synth-long-context-SFT
+    url: https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 1a930b825ea290ad1bcd322b1a60dfab1263f53b
+  data_format: long_context_sft_messages
+  capabilities:
+  - long_context
+  license:
+    id: Apache-2.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 合成长文质量、上游种子与教师条款需复核
+  - 卡片规模标签口径不一致
+  recommendation:
+  - 作为长输入 SFT 候选补集；物化时按固定 SHA 统计行数与长度分桶
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
+- id: bcp_search_agent_trajectory
+  name: BrowseComp-Plus Search Agent Trajectories
+  category: agent_search
+  stages:
+  - agent_sft
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: react_trajectories
+    note: arXiv:2508.06600 长程搜索 Agent 诊断研究释放的 BrowseComp-Plus 完整 ReAct 轨迹；规模标签 1K–10K
+  source:
+    provider: huggingface
+    repo_id: liuqi6777/bcp_search_agent_trajectory
+    url: https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: af778a3994cfcb30a8a9ab5abcbcb7c7fcbf645f
+  data_format: search_agent_react_trajectories
+  capabilities:
+  - search_agent
+  license:
+    id: Apache-2.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 轨迹源自 BrowseComp-Plus 评测基准，严禁直接用于同分布评测污染
+  - 含失败轨迹与检索工具输出，需先筛选并屏蔽观测 loss
+  recommendation:
+  - 仅作搜索行为诊断与隔离 SFT 研究；与公开/私有搜索评测严格去污
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: ifeval
   name: IFEval
   category: evaluation
@@ -6207,6 +6283,48 @@ datasets:
   verification:
     status: partial_official_reference
     checked_at: '2026-11-09'
+- id: webchain_v2
+  name: WebChain v2
+  category: gui_agent
+  stages:
+  - agent_sft
+  usage_tier: optional
+  modalities:
+  - text
+  - image
+  scale:
+    value: null
+    unit: gui_trajectories_or_steps
+    note: arXiv:2603.05295 人工标注真实网页交互轨迹（截图 + DOM/AX tree + 动作定位三重对齐）；规模标签 10K–100K
+  source:
+    provider: huggingface
+    repo_id: webagentlab/webchain
+    url: https://huggingface.co/datasets/webagentlab/webchain
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 59ab57fea3d6270c260b6603418afb93dee8c1ce
+  data_format: screenshot_dom_action_grounding_trajectories
+  capabilities:
+  - gui_agent
+  - visual_grounding
+  - multiimage_video
+  license:
+    id: CC-BY-4.0 + upstream-web-rights
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 真实网页截屏/DOM 的第三方网站版权、隐私与账号脱敏风险
+  - 轨迹数与步数口径需物化确认
+  - 动态在线任务仍需独立环境验收
+  recommendation:
+  - 作为 CC-BY-4.0 多模态网页/GUI 动作轨迹补集；与 Mind2Web/ScreenSpot/OSWorld 严格隔离
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-25'
 - id: voice_assistant_400k
   name: VoiceAssistant-400K
   category: audio_sft
@@ -7807,6 +7925,7 @@ coverage_requirements:
     - nemotron_cascade_2_sft
     - nemotron_sft_long_context_transduction_v1
     - nemotron_sft_long_context_translation_pg19_v1
+    - lumiopen_synth_long_context_sft
     eval_ids:
     - longbench_chat
     - longbench_cite
@@ -8012,6 +8131,7 @@ coverage_requirements:
     - search_r1
     - webgpt_comparisons
     - deepresearchgym_search_logs
+    - bcp_search_agent_trajectory
     eval_ids:
     - local_private_time_eval
   swe_agent:
@@ -8080,6 +8200,7 @@ coverage_requirements:
     - molmo2_videopoint
     - os_atlas_action_sft
     - visual_rft_tasks
+    - webchain_v2
     eval_ids:
     - screenspot_v2
     - pixmo_count_test
@@ -8117,6 +8238,7 @@ coverage_requirements:
     - videochat_flash_training
     - molmo2_videotrack
     - molmo2_videopoint
+    - webchain_v2
     - local_multimodal_sft
     eval_ids:
     - mantis_eval
@@ -8177,6 +8299,7 @@ coverage_requirements:
     - os_atlas_action_sft
     - gui_odyssey_train
     - android_control_train
+    - webchain_v2
     - local_gui_action_safety
     eval_ids:
     - screenspot_v2
