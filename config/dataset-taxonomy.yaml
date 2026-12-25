@@ -34,10 +34,10 @@ blocklist: []
 
 queries:
   - {category: general_sft, search: instruction sft}
-  - {category: general_sft, search: supervised fine tuning chat}
+  - {category: general_sft, search: supervised fine tuning}
   - {category: chinese, search: chinese instruction}
   - {category: multilingual, search: multilingual instruction}
-  - {category: instruction_following, search: verifiable instruction following}
+  - {category: instruction_following, search: instruction following}
   - {category: long_context, search: long context sft}
   - {category: reasoning, search: reasoning traces}
   - {category: math, search: math reasoning}
@@ -45,29 +45,29 @@ queries:
   - {category: code, search: code reasoning}
   - {category: rlvr_code, search: code rlvr}
   - {category: tool, search: function calling}
-  - {category: agent_search, search: search agent reinforcement learning}
+  - {category: agent_search, search: search agent}
   - {category: agent_swe, search: swe agent}
   - {category: preference, search: human preference}
   - {category: process_reward, search: process reward}
-  - {category: safety, search: llm safety refusal}
+  - {category: safety, search: safety refusal}
   - {category: evaluation, search: llm benchmark evaluation}
   - {category: rlvr_if, search: instruction following rlvr}
-  - {category: long_output, search: long output instruction following}
-  - {category: agent_browser, search: browser web navigation agent dataset}
-  - {category: agent_safety, search: agent prompt injection safety benchmark}
-  - {category: vision_sft, search: visual instruction tuning dataset}
-  - {category: document_sft, search: document chart ocr instruction dataset}
-  - {category: multiimage_sft, search: multi image instruction tuning}
-  - {category: video_sft, search: video instruction tuning dataset}
-  - {category: multimodal_preference, search: vision language preference reward model}
-  - {category: multimodal_reasoning, search: multimodal reasoning instruction dataset}
-  - {category: multimodal_rlvr, search: visual rlvr verifiable reward}
-  - {category: gui_agent, search: gui agent action trajectory dataset}
-  - {category: audio_sft, search: audio speech instruction tuning dataset}
-  - {category: multimodal_safety, search: vision language safety preference dataset}
-  - {category: multimodal_evaluation, search: multimodal understanding benchmark evaluation}
-  - {category: audio_evaluation, search: audio understanding reasoning benchmark}
-  - {category: multilingual_multimodal, search: chinese multimodal instruction dataset}
+  - {category: long_output, search: longform instruction}
+  - {category: agent_browser, search: web agent}
+  - {category: agent_safety, search: prompt injection}
+  - {category: vision_sft, search: visual instruction}
+  - {category: document_sft, search: document vqa}
+  - {category: multiimage_sft, search: multi image}
+  - {category: video_sft, search: video instruction}
+  - {category: multimodal_preference, search: visual preference}
+  - {category: multimodal_reasoning, search: multimodal reasoning}
+  - {category: multimodal_rlvr, search: visual rlvr}
+  - {category: gui_agent, search: gui agent}
+  - {category: audio_sft, search: audio instruction}
+  - {category: multimodal_safety, search: multimodal safety}
+  - {category: multimodal_evaluation, search: multimodal benchmark}
+  - {category: audio_evaluation, search: audio benchmark}
+  - {category: multilingual_multimodal, search: chinese multimodal}
 
 categories:
   general_sft:
@@ -242,7 +242,7 @@ categories:
     name: GUI Agent 与动作轨迹
     keywords:
       strong: [gui agent dataset, gui action trajectory, gui grounding dataset, android control, gui odyssey]
-      medium: [os-atlas, screenpot, screensport, screenspot, action matching, screenshot action]
+      medium: [os-atlas, screenspot, action matching, screenshot action]
       weak: [agent, gui, navigation]
   audio_sft:
     name: 音频与语音指令

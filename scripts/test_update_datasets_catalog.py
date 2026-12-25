@@ -118,6 +118,60 @@ class DatasetCatalogAutomationTest(unittest.TestCase):
         self.assertFalse(rendered["policy"]["auto_training_allowed"])
         self.assertEqual(rendered["candidates"][0]["status"], "pending_review")
 
+    def test_classify_normalizes_hyphens_and_underscores_in_keywords(self):
+        cases = [
+            ("demo/vision-language-preference-dataset", "A vision-language preference dataset for VLM alignment", "multimodal_preference"),
+            ("demo/audio-language-instruction", "An audio-language instruction dataset", "audio_sft"),
+            ("demo/spa-vl-extension", "Based on spa-vl safety preference", "multimodal_safety"),
+        ]
+        for repo_id, description, expected_category in cases:
+            result = MODULE.classify_hf({"id": repo_id, "description": description}, self.config)
+            self.assertTrue(result["accepted"], repo_id)
+            categories = {item["category"] for item in result["categories"]}
+            self.assertIn(expected_category, categories, (repo_id, categories))
+
+    def test_volatile_only_changes_do_not_append_history_and_prune(self):
+        base = MODULE.normalize_hf({
+            "id": "example/repo",
+            "lastModified": "2026-11-01T00:00:00.000Z",
+            "sha": "a" * 40,
+            "downloads": 10,
+            "likes": 1,
+            "gated": False,
+            "cardData": {"license": "apache-2.0"},
+        })
+        record, _ = MODULE.merge_metadata(None, base, ["repo"], "2026-11-09T00:00:00Z")
+        volatile = dict(base, downloads=25, likes=3)
+        record, changes = MODULE.merge_metadata(record, volatile, ["repo"], "2026-11-10T00:00:00Z")
+        self.assertEqual(set(changes), {"downloads", "likes"})
+        self.assertEqual(record["history"], [])
+        self.assertEqual(record["current"]["downloads"], 25)
+        substantive = dict(volatile, sha="b" * 40, last_modified="2026-11-11T00:00:00.000Z")
+        record, changes = MODULE.merge_metadata(record, substantive, ["repo"], "2026-11-11T00:00:00Z")
+        self.assertIn("sha", changes)
+        self.assertEqual(len(record["history"]), 1)
+        self.assertNotIn("tags", record["history"][0]["previous"])
+        # Legacy state pruning removes volatile-only snapshots while preserving substantive ones.
+        record["history"].insert(0, {"observed_at": "2026-11-09T12:00:00Z", "changes": {"downloads": {"old": 1, "new": 2}}, "previous": base})
+        state = {"repositories": {"example/repo": record}}
+        removed = MODULE.prune_state_history(state, history_keep=30)
+        self.assertEqual(removed, 1)
+        self.assertEqual(len(state["repositories"]["example/repo"]["history"]), 1)
+        self.assertIn("sha", state["repositories"]["example/repo"]["history"][0]["changes"])
+
+    def test_candidate_review_migrates_and_preserves_flags(self):
+        review = MODULE.normalize_candidate_review({
+            "text_modality_confirmed": True,
+            "license_approved": True,
+        })
+        self.assertEqual(review, {
+            "modality_confirmed": True,
+            "license_approved": True,
+            "revision_pinned": False,
+            "decontaminated": False,
+            "sample_inspected": False,
+        })
+
 
 if __name__ == "__main__":
     unittest.main()

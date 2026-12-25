@@ -33,7 +33,13 @@ CANDIDATES = ROOT / "datasets-candidates.yaml"
 CATALOG_MD = ROOT / "datasets-catalog.md"
 REPORT_MD = ROOT / "datasets-update-report.md"
 HF_API = "https://huggingface.co"
-TRACKED_FIELDS = ("last_modified", "sha", "license", "gated", "downloads", "likes")
+SUBSTANTIVE_FIELDS = ("last_modified", "sha", "license", "gated", "private", "disabled")
+VOLATILE_FIELDS = ("downloads", "likes")
+TRACKED_FIELDS = SUBSTANTIVE_FIELDS + VOLATILE_FIELDS
+COMPACT_SNAPSHOT_FIELDS = (
+    "repo_id", "last_modified", "sha", "license", "gated",
+    "private", "disabled", "siblings_count", "downloads", "likes",
+)
 
 
 def now_utc() -> str:
@@ -135,6 +141,18 @@ def metadata_changes(previous: dict[str, Any] | None, current: dict[str, Any]) -
     }
 
 
+def normalize_match_text(value: str) -> str:
+    return " ".join(value.lower().replace("-", " ").replace("_", " ").split())
+
+
+def is_substantive_change(changes: dict[str, Any]) -> bool:
+    return any(field in SUBSTANTIVE_FIELDS for field in changes)
+
+
+def compact_snapshot(snapshot: dict[str, Any]) -> dict[str, Any]:
+    return {field: snapshot[field] for field in COMPACT_SNAPSHOT_FIELDS if field in snapshot}
+
+
 def merge_metadata(
     record: dict[str, Any] | None,
     current: dict[str, Any],
@@ -146,8 +164,12 @@ def merge_metadata(
     previous = record.get("current")
     changes = metadata_changes(previous, current)
     history = list(record.get("history") or [])
-    if previous and changes:
-        history.append({"observed_at": observed_at, "changes": changes, "previous": previous})
+    if previous and is_substantive_change(changes):
+        history.append({
+            "observed_at": observed_at,
+            "changes": changes,
+            "previous": compact_snapshot(previous),
+        })
     record.update({
         "repo_id": current["repo_id"],
         "dataset_ids": sorted(set(record.get("dataset_ids", [])) | set(dataset_ids)),
@@ -162,6 +184,36 @@ def merge_metadata(
     return record, changes
 
 
+def prune_state_history(state: dict[str, Any], history_keep: int = 30) -> int:
+    """Drop volatile-only history snapshots and compact retained substantive entries."""
+    removed = 0
+    for record in state.get("repositories", {}).values():
+        history = list(record.get("history") or [])
+        kept = []
+        for entry in history:
+            changes = entry.get("changes") or {}
+            if not is_substantive_change(changes):
+                removed += 1
+                continue
+            compact_entry = dict(entry)
+            if isinstance(compact_entry.get("previous"), dict):
+                compact_entry["previous"] = compact_snapshot(compact_entry["previous"])
+            kept.append(compact_entry)
+        record["history"] = kept[-history_keep:]
+    return removed
+
+
+def normalize_candidate_review(review: dict[str, Any] | None) -> dict[str, bool]:
+    prior = review if isinstance(review, dict) else {}
+    return {
+        "modality_confirmed": bool(prior.get("modality_confirmed", prior.get("text_modality_confirmed", False))),
+        "license_approved": bool(prior.get("license_approved", False)),
+        "revision_pinned": bool(prior.get("revision_pinned", False)),
+        "decontaminated": bool(prior.get("decontaminated", False)),
+        "sample_inspected": bool(prior.get("sample_inspected", False)),
+    }
+
+
 def discovery_text(payload: dict[str, Any]) -> tuple[str, str]:
     card = payload.get("cardData") if isinstance(payload.get("cardData"), dict) else {}
     title = " ".join(str(x) for x in (payload.get("id"), card.get("pretty_name")) if x)
@@ -171,19 +223,13 @@ def discovery_text(payload: dict[str, Any]) -> tuple[str, str]:
         " ".join(payload.get("tags") or []),
         json.dumps(card, ensure_ascii=False),
     ]
-    def normalize_text(value: str) -> str:
-        return " ".join(value.lower().replace("-", " ").replace("_", " ").split())
-
-    return normalize_text(title), normalize_text(" ".join(body_parts))
+    return normalize_match_text(title), normalize_match_text(" ".join(body_parts))
 
 
 def classify_hf(payload: dict[str, Any], config: dict[str, Any]) -> dict[str, Any] | None:
     title, body = discovery_text(payload)
     combined = title + " " + body
-    def normalize_negative(value: str) -> str:
-        return " ".join(value.lower().replace("-", " ").replace("_", " ").split())
-
-    negatives = [word for word in config.get("negative", []) if normalize_negative(word) in combined]
+    negatives = [word for word in config.get("negative", []) if normalize_match_text(word) in combined]
     if negatives:
         return {"accepted": False, "reason": "negative_keywords", "matched": negatives}
     weights = config["automation"]["weights"]
@@ -196,7 +242,9 @@ def classify_hf(payload: dict[str, Any], config: dict[str, Any]) -> dict[str, An
         strong_found = False
         for strength in ("strong", "medium", "weak"):
             for keyword in rule.get("keywords", {}).get(strength, []):
-                needle = keyword.lower()
+                needle = normalize_match_text(keyword)
+                if not needle:
+                    continue
                 location = "title" if needle in title else ("body" if needle in body else None)
                 if not location:
                     continue
@@ -303,10 +351,13 @@ def render_catalog(doc: dict[str, Any], state: dict[str, Any], config: dict[str,
 
 
 def render_candidates(state: dict[str, Any], generated_at: str) -> str:
-    candidates = sorted(
-        state.get("candidates", {}).values(),
-        key=lambda item: (item.get("status") != "pending_review", item.get("repo_id", "")),
-    )
+    candidates = [
+        json.loads(json.dumps(item, ensure_ascii=False, sort_keys=True))
+        for item in sorted(
+            state.get("candidates", {}).values(),
+            key=lambda item: (item.get("status") != "pending_review", item.get("repo_id", "")),
+        )
+    ]
     doc = {
         "schema_version": "1.0",
         "generated_at": generated_at,
@@ -324,6 +375,10 @@ def render_candidates(state: dict[str, Any], generated_at: str) -> str:
 
 
 def render_report(run: dict[str, Any], state: dict[str, Any]) -> str:
+    substantive_changes = [
+        item for item in run["changes"] if is_substantive_change(item.get("changes") or {})
+    ]
+    volatile_only_count = len(run["changes"]) - len(substantive_changes)
     lines = [
         "# 数据目录更新报告",
         "",
@@ -337,24 +392,27 @@ def render_report(run: dict[str, Any], state: dict[str, Any]) -> str:
         f"| 已跟踪 Hugging Face 仓库 | {run['tracked_total']} |",
         f"| 本次成功刷新 | {run['refreshed_ok']} |",
         f"| 刷新失败 | {len(run['errors'])} |",
-        f"| 元数据变化 | {len(run['changes'])} |",
+        f"| 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | {len(substantive_changes)} |",
+        f"| 仅统计指标变化（`downloads`/`likes`） | {volatile_only_count} |",
         f"| 本次新候选 | {len(run['new_candidates'])} |",
         f"| 累计待审核候选 | {run['pending_candidates']} |",
         f"| 执行发现查询 | {run['queries_run']} |",
         "",
-        "## 元数据变化",
+        "## 实质性元数据变化",
         "",
     ]
-    if not run["changes"]:
-        lines += ["_本次没有已跟踪仓库的元数据变化。_", ""]
+    if not substantive_changes:
+        lines += ["_本次没有已跟踪仓库的实质性元数据变化。_", ""]
     else:
         lines += ["| 仓库 | 关联资产 | 变化字段 |", "|---|---|---|"]
-        for change in run["changes"]:
+        for change in substantive_changes:
             fields = ", ".join(f"`{key}`" for key in change["changes"])
             repo = change["repo_id"]
             dataset_ids = ", ".join(f"`{dataset_id}`" for dataset_id in change["dataset_ids"])
             lines.append(f"| [`{repo}`]({HF_API}/datasets/{repo}) | {dataset_ids} | {fields or '首次纳入跟踪'} |")
         lines.append("")
+    if volatile_only_count:
+        lines += [f"_另有 {volatile_only_count} 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_", ""]
     lines += ["## 新发现候选（仅待审核）", ""]
     if not run["new_candidates"]:
         lines += ["_本次没有新增候选。_", ""]
@@ -372,7 +430,7 @@ def render_report(run: dict[str, Any], state: dict[str, Any]) -> str:
     lines += [
         "- 外部 API 元数据不等于数据内容审计；许可变化、revision 固定和样本级验证仍需人工完成。",
         "- 自动分类分数表示关键词相关度，不代表数据质量或训练适用性。",
-        "- 更新器不会修改原有 42 项保留关系，也不会把候选资产自动写入训练清单。",
+        "- 更新器不会修改人工维护的 canonical 总表与保留关系，也不会把候选资产自动写入训练清单。",
         "",
     ]
     return "\n".join(lines)
@@ -488,13 +546,7 @@ def main() -> int:
                     "suggested_categories": categories[:3],
                     "queries": sorted(set(candidate.get("queries", [])) | {query["search"]}),
                     "metadata": normalize_hf(item, repo_id),
-                    "review": {
-                        "text_modality_confirmed": False,
-                        "license_approved": False,
-                        "revision_pinned": False,
-                        "decontaminated": False,
-                        "sample_inspected": False,
-                    },
+                    "review": normalize_candidate_review(candidate.get("review")),
                 })
                 if candidate.get("last_counted_run") != generated_at:
                     candidate["seen_count"] = int(candidate.get("seen_count", 0)) + 1
@@ -506,7 +558,12 @@ def main() -> int:
                     })
             time.sleep(pause)
 
+    history_keep = int(config["automation"].get("history_keep", 30))
+    history_pruned = prune_state_history(state, history_keep)
+    for candidate in state["candidates"].values():
+        candidate["review"] = normalize_candidate_review(candidate.get("review"))
     reconcile_candidates(state, known, set(config.get("blocklist", [])))
+    run["history_pruned"] = history_pruned
     run["pending_candidates"] = sum(
         item.get("status", "pending_review") == "pending_review" for item in state["candidates"].values()
     )
