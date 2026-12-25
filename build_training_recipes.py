@@ -2,6 +2,7 @@
 """Build commercial-default and research-isolated post-training manifests."""
 from __future__ import annotations
 
+import argparse
 import json
 import math
 from pathlib import Path
@@ -292,8 +293,26 @@ def build_report(commercial, research, resolved_at):
     return "\n".join(lines) + "\n"
 
 
+def load_existing_resolved_at(fallback: str) -> str:
+    manifest_path = ROOT / "commercial-default-manifest.yaml"
+    if manifest_path.is_file():
+        existing = yaml.safe_load(manifest_path.read_text(encoding="utf-8")) or {}
+        resolved_at = (existing.get("metadata") or {}).get("source_resolved_at")
+        if isinstance(resolved_at, str) and resolved_at.strip():
+            return resolved_at
+    return fallback
+
+
 def main():
-    assets, repositories, resolved_at = load_sources()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--refresh-timestamp",
+        action="store_true",
+        help="将 source_resolved_at 更新为 state.last_run.generated_at",
+    )
+    args = parser.parse_args()
+    assets, repositories, state_generated_at = load_sources()
+    resolved_at = state_generated_at if args.refresh_timestamp else load_existing_resolved_at(state_generated_at)
     commercial = make_manifest("commercial", COMMERCIAL_PROFILES, assets, repositories, resolved_at)
     research = make_manifest("research", RESEARCH_PROFILES, assets, repositories, resolved_at)
     for filename, doc in [("commercial-default-manifest.yaml", commercial), ("research-isolated-manifest.yaml", research)]:
