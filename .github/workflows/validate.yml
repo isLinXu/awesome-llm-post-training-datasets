@@ -37,6 +37,8 @@ jobs:
           python research/build_gap_review.py
           python research/build_multimodal_report.py
           python research/plot_multimodal_coverage.py
-          git diff --exit-code -- datasets-multimodal.yaml datasets-list.yaml datasets-list.md commercial-default-manifest.yaml research-isolated-manifest.yaml training-recipes.md awesome-datasets-gap-review.md multimodal-post-training-datasets-zh.md research/multimodal-asset-coverage.png
+          # PNG 字节流受 matplotlib/freetype/字体版本影响，仅验证脚本可生成非空图像，不对二进制做跨环境字节比对。
+          test -s research/multimodal-asset-coverage.png
+          git diff --exit-code -- datasets-multimodal.yaml datasets-list.yaml datasets-list.md commercial-default-manifest.yaml research-isolated-manifest.yaml training-recipes.md awesome-datasets-gap-review.md multimodal-post-training-datasets-zh.md
       - name: Check repository documentation and links
         run: python scripts/check_repository.py
