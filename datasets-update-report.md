@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-25T21:58:14Z；模式：offline。
+> 运行时间：2026-12-26T20:56:52Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -8,25 +8,30 @@
 |---|---:|
 | canonical 资产 | 196 |
 | 已跟踪 Hugging Face 仓库 | 122 |
-| 本次成功刷新 | 0 |
-| 刷新失败 | 0 |
+| 本次成功刷新 | 121 |
+| 刷新失败 | 1 |
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
-| 仅统计指标变化（`downloads`/`likes`） | 0 |
-| 本次新候选 | 0 |
-| 累计待审核候选 | 313 |
-| 执行发现查询 | 0 |
+| 仅统计指标变化（`downloads`/`likes`） | 118 |
+| 本次新候选 | 2 |
+| 累计待审核候选 | 315 |
+| 执行发现查询 | 35 |
 
 ## 实质性元数据变化
 
 _本次没有已跟踪仓库的实质性元数据变化。_
 
+_另有 118 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
+
 ## 新发现候选（仅待审核）
 
-_本次没有新增候选。_
+| 仓库 | 建议分类 | 分数 | 状态 |
+|---|---|---:|---|
+| [`ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k`](https://huggingface.co/datasets/ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k) | `agent_safety` | 6.5 | pending_review |
+| [`Tamarillo/clean-prompt-injection-2026`](https://huggingface.co/datasets/Tamarillo/clean-prompt-injection-2026) | `agent_safety` | 6.5 | pending_review |
 
 ## 错误与限制
 
-_本次没有刷新错误。_
+- `yxwang/SafeVid-350K`：请求失败 https://huggingface.co/api/datasets/yxwang/SafeVid-350K: HTTP Error 401: Unauthorized
 
 - 外部 API 元数据不等于数据内容审计；许可变化、revision 固定和样本级验证仍需人工完成。
 - 自动分类分数表示关键词相关度，不代表数据质量或训练适用性。

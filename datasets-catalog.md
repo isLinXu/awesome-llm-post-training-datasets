@@ -1,7 +1,7 @@
 # Base 与多模态模型后训练数据自动目录
 
-> 自动更新：2026-12-25T21:58:14Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
-> 共 196 项已收录资产；待审核候选 313 项。候选数据不会自动进入训练配方。
+> 自动更新：2026-12-26T20:56:52Z；canonical 输入：`datasets-list.yaml`。本文件只生成视图，不改写人工许可和训练分层。
+> 共 196 项已收录资产；待审核候选 315 项。候选数据不会自动进入训练配方。
 
 ## 分层、模态与阶段索引
 
@@ -80,7 +80,7 @@
 
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
-| [Nemotron RL Agentic Indirect Prompt Injection v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1)<br>[`nemotron_rl_agentic_ipi_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1) | text | rlvr | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1) |
+| [Nemotron RL Agentic Indirect Prompt Injection v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1)<br>[`nemotron_rl_agentic_ipi_v1`](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1) | text | rlvr | optional | review_required | ok | 2026-12-08T20:53:54.000Z | [来源](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1) |
 
 ### 搜索与检索 Agent（`agent_search`）
 
@@ -104,7 +104,7 @@
 | 数据集／ID | 模态 | 阶段 | 层级 | 商用状态 | 外部元数据 | 最近修改 | 来源 |
 |---|---|---|---|---|---|---|---|
 | [AudioSet-Audio-Instructions](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions)<br>[`audioset_audio_instructions`](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) | text, audio | sft | research_only | review_required | ok | 2025-04-02T01:55:32.000Z | [来源](https://huggingface.co/datasets/mesolitica/AudioSet-Audio-Instructions) |
-| [LLaSM-Audio-Instructions](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions)<br>[`llasm_audio_instructions`](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions) | text, audio | sft | optional | review_required | not_tracked | — | [来源](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions) |
+| [LLaSM-Audio-Instructions](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions)<br>[`llasm_audio_instructions`](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions) | text, audio | sft | optional | review_required | ok | 2023-07-26T02:40:07.000Z | [来源](https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions) |
 | [VoiceAssistant-400K](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K)<br>[`voice_assistant_400k`](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) | text, audio | sft | optional | review_required | ok | 2024-09-13T12:01:42.000Z | [来源](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) |
 
 ### 中文指令与领域数据（`chinese`）
@@ -187,7 +187,7 @@
 | [PixMo-Count test](https://huggingface.co/datasets/allenai/pixmo-count)<br>[`pixmo_count_test`](https://huggingface.co/datasets/allenai/pixmo-count) | text, image | evaluation | eval_only | eval_only | ok | 2024-11-30T04:08:58.000Z | [来源](https://huggingface.co/datasets/allenai/pixmo-count) |
 | [PRMBench](https://github.com/ssmisya/PRMBench)<br>[`prmbench`](https://github.com/ssmisya/PRMBench) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://github.com/ssmisya/PRMBench) |
 | [ProcessBench](https://huggingface.co/datasets/Qwen/ProcessBench)<br>[`processbench`](https://huggingface.co/datasets/Qwen/ProcessBench) | text | evaluation | eval_only | eval_only | ok | 2024-12-27T14:05:30.000Z | [来源](https://huggingface.co/datasets/Qwen/ProcessBench) |
-| [Prompt Injections Benchmark](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark)<br>[`prompt_injections_benchmark`](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark) |
+| [Prompt Injections Benchmark](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark)<br>[`prompt_injections_benchmark`](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark) | text | evaluation | eval_only | eval_only | ok | 2026-12-21T11:01:47.000Z | [来源](https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark) |
 | [RewardBench filtered](https://huggingface.co/datasets/allenai/reward-bench)<br>[`rewardbench`](https://huggingface.co/datasets/allenai/reward-bench) | text | evaluation | eval_only | eval_only | ok | 2024-09-09T16:11:45.000Z | [来源](https://huggingface.co/datasets/allenai/reward-bench) |
 | [RewardBench 2](https://huggingface.co/datasets/allenai/reward-bench-2)<br>[`rewardbench2`](https://huggingface.co/datasets/allenai/reward-bench-2) | text | evaluation | eval_only | eval_only | ok | 2025-06-04T08:53:38.000Z | [来源](https://huggingface.co/datasets/allenai/reward-bench-2) |
 | [RULER](https://github.com/NVIDIA/RULER)<br>[`ruler`](https://github.com/NVIDIA/RULER) | text | evaluation | eval_only | eval_only | not_tracked | — | [来源](https://github.com/NVIDIA/RULER) |
