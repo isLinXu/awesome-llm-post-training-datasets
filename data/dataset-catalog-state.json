@@ -22697,6 +22697,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Checkers",
       "review": {
         "decontaminated": false,
@@ -22707,7 +22708,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -22771,6 +22772,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Chemistry",
       "review": {
         "decontaminated": false,
@@ -22781,7 +22783,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -22845,6 +22847,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Chess",
       "review": {
         "decontaminated": false,
@@ -22855,7 +22858,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -22919,6 +22922,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Ciphers",
       "review": {
         "decontaminated": false,
@@ -22929,7 +22933,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -22993,6 +22997,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Connect-Four",
       "review": {
         "decontaminated": false,
@@ -23003,7 +23008,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23067,6 +23072,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Geometry",
       "review": {
         "decontaminated": false,
@@ -23077,7 +23083,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23141,6 +23147,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Graph-Algorithms",
       "review": {
         "decontaminated": false,
@@ -23151,7 +23158,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23215,6 +23222,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Maze",
       "review": {
         "decontaminated": false,
@@ -23225,7 +23233,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23289,6 +23297,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Multi-Hop-Objects-Counting",
       "review": {
         "decontaminated": false,
@@ -23299,7 +23308,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23363,6 +23372,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Physics",
       "review": {
         "decontaminated": false,
@@ -23373,7 +23383,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23437,6 +23447,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/RPM",
       "review": {
         "decontaminated": false,
@@ -23447,7 +23458,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23511,6 +23522,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Robot-Planning",
       "review": {
         "decontaminated": false,
@@ -23521,7 +23533,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -23585,6 +23597,7 @@
       "queries": [
         "multimodal reasoning"
       ],
+      "rejection_reason": "configured_blocklist",
       "repo_id": "multimodal-reasoning-lab/Visual-Jigsaw",
       "review": {
         "decontaminated": false,
@@ -23595,7 +23608,7 @@
       },
       "score": 10.5,
       "seen_count": 1,
-      "status": "pending_review",
+      "status": "rejected",
       "suggested_categories": [
         {
           "category": "multimodal_reasoning",
@@ -31579,7 +31592,7 @@
     "history_pruned": 0,
     "mode": "offline",
     "new_candidates": [],
-    "pending_candidates": 326,
+    "pending_candidates": 313,
     "queries_run": 0,
     "refreshed_ok": 0,
     "tracked_total": 122
@@ -38524,6 +38537,6 @@
   "schema_version": "1.0",
   "source_catalog": {
     "path": "datasets-list.yaml",
-    "sha256": "9676f9c914e35358c15da70c5aa0f881ed3566f92be0f4b2d9dff6fd8a6ea444"
+    "sha256": "80d83e7a090264e96dd48c698d48de7c6136015083966fc8e3968bb2044f742f"
   }
 }

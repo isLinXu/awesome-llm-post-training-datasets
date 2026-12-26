@@ -13,7 +13,7 @@
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
 | 仅统计指标变化（`downloads`/`likes`） | 0 |
 | 本次新候选 | 0 |
-| 累计待审核候选 | 326 |
+| 累计待审核候选 | 313 |
 | 执行发现查询 | 0 |
 
 ## 实质性元数据变化

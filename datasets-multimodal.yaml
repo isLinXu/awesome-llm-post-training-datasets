@@ -1713,14 +1713,15 @@ datasets:
   scale:
     value: 3040
     unit: test_questions
-    note: test 3,040；testmini 304 分开；自动跟踪于 2026-12-01 检测到上游 SHA 变为 11fe880400c565c9ce3674c458227973f85452d8（待复核后更新 observed_revision）
+    note: test 3,040；testmini 304 分开；2026-11-30 上游提交 11fe8804（mathvision）修复 521/1014/1263/2520/2521/2523/2525/2526/2527/2830/2925
+      答案与 793 选项 D
   source:
     provider: huggingface
     repo_id: MathLLMs/MathVision
     url: https://huggingface.co/datasets/MathLLMs/MathVision
     split: test
     revision_policy: pin_immutable_revision_before_use
-    observed_revision: 2837ddb3f13abaf6b3997c12d80753e5470bd46a
+    observed_revision: 11fe880400c565c9ce3674c458227973f85452d8
   data_format: multimodal_evaluation
   capabilities:
   - visual_reasoning_rlvr
@@ -1739,7 +1740,7 @@ datasets:
   relations: []
   verification:
     status: official_checked
-    checked_at: '2026-11-09'
+    checked_at: '2026-12-26'
 - id: docvqa_validation
   name: DocVQA validation
   category: evaluation

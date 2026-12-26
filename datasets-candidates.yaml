@@ -15703,734 +15703,6 @@ candidates:
   metadata:
     card_data: {}
     disabled: false
-    downloads: 1643
-    gated: false
-    last_modified: '2025-07-17T19:54:15.000Z'
-    license: null
-    likes: 11
-    private: false
-    repo_id: multimodal-reasoning-lab/Checkers
-    sha: dd3e58e31e9cf45231d603a8a79ef0164148ec36
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Checkers
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Checkers
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Checkers
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 3987
-    gated: false
-    last_modified: '2025-07-17T19:53:45.000Z'
-    license: null
-    likes: 11
-    private: false
-    repo_id: multimodal-reasoning-lab/Chemistry
-    sha: c671f297cb51664a652b5e35f179bcabd97b2767
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chemistry
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Chemistry
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chemistry
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 2073
-    gated: false
-    last_modified: '2025-07-21T01:16:51.000Z'
-    license: null
-    likes: 3
-    private: false
-    repo_id: multimodal-reasoning-lab/Chess
-    sha: dba641cb7fcee345e290910f37e2cbdd96ac4893
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chess
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Chess
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chess
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 1543
-    gated: false
-    last_modified: '2025-07-17T19:55:31.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: multimodal-reasoning-lab/Ciphers
-    sha: b874ec38a19b03337f88c6e034406ac4eda5b9fb
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Ciphers
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Ciphers
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Ciphers
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 2028
-    gated: false
-    last_modified: '2025-07-17T19:56:15.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: multimodal-reasoning-lab/Connect-Four
-    sha: 124677f628a31d91a841f0fe63b57c78e1f4a257
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Connect-Four
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Connect-Four
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Connect-Four
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 1328
-    gated: false
-    last_modified: '2025-07-09T06:16:06.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: multimodal-reasoning-lab/Geometry
-    sha: 31b21fee22a4bf351ba0f7e90f6de6504c7b53c1
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Geometry
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Geometry
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Geometry
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 7678
-    gated: false
-    last_modified: '2025-07-08T23:43:29.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: multimodal-reasoning-lab/Graph-Algorithms
-    sha: 020bc9d2a442d9989ba49344dd23c0bb4cfac90f
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Graph-Algorithms
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Graph-Algorithms
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Graph-Algorithms
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 5808
-    gated: false
-    last_modified: '2025-07-15T05:54:23.000Z'
-    license: null
-    likes: 0
-    private: false
-    repo_id: multimodal-reasoning-lab/Maze
-    sha: 45f7a2065cf2998ed236121f4a82ad736a33f537
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Maze
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Maze
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Maze
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 6449
-    gated: false
-    last_modified: '2025-07-14T00:09:36.000Z'
-    license: null
-    likes: 5
-    private: false
-    repo_id: multimodal-reasoning-lab/Multi-Hop-Objects-Counting
-    sha: 4e1da7940a9d8b5b9cbe127f1f0aef3b70fb279a
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Multi-Hop-Objects-Counting
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Multi-Hop-Objects-Counting
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Multi-Hop-Objects-Counting
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 1276
-    gated: false
-    last_modified: '2025-07-17T19:19:14.000Z'
-    license: null
-    likes: 7
-    private: false
-    repo_id: multimodal-reasoning-lab/Physics
-    sha: 966235b56b1dd796d2f25d886703889ae947b9f6
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Physics
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Physics
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Physics
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 325
-    gated: false
-    last_modified: '2025-07-17T06:51:15.000Z'
-    license: null
-    likes: 1
-    private: false
-    repo_id: multimodal-reasoning-lab/RPM
-    sha: 4ce8573facf7c388e0ae24579504e168bbb9f73d
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/RPM
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/RPM
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/RPM
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 413
-    gated: false
-    last_modified: '2025-06-30T06:16:57.000Z'
-    license: null
-    likes: 3
-    private: false
-    repo_id: multimodal-reasoning-lab/Robot-Planning
-    sha: c24702c0348efd058fb453e526d2a6c2386c5594
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Robot-Planning
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Robot-Planning
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Robot-Planning
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
-    downloads: 1138
-    gated: false
-    last_modified: '2025-07-17T19:53:35.000Z'
-    license: null
-    likes: 1
-    private: false
-    repo_id: multimodal-reasoning-lab/Visual-Jigsaw
-    sha: 5f400ddff34768ac5bc7074ce53d276834ff3af5
-    siblings_count: 0
-    tags:
-    - format:parquet
-    - library:dask
-    - library:datasets
-    - library:mlcroissant
-    - library:polars
-    - modality:image
-    - modality:text
-    - region:us
-    - size_categories:10K<n<100K
-    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Visual-Jigsaw
-  queries:
-  - multimodal reasoning
-  repo_id: multimodal-reasoning-lab/Visual-Jigsaw
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 10.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: multimodal_reasoning
-    matched:
-    - keyword: multimodal reasoning
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: title
-      strength: medium
-    - keyword: image
-      location: body
-      strength: weak
-    - keyword: reasoning
-      location: title
-      strength: weak
-    score: 10.5
-  suggested_category: multimodal_reasoning
-  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Visual-Jigsaw
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data: {}
-    disabled: false
     downloads: 931
     gated: false
     last_modified: '2025-02-12T22:46:46.000Z'
@@ -22814,6 +22086,747 @@ candidates:
     score: 9.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/moltherm2/tulu-3-sft-personas-instruction-following
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 1643
+    gated: false
+    last_modified: '2025-07-17T19:54:15.000Z'
+    license: null
+    likes: 11
+    private: false
+    repo_id: multimodal-reasoning-lab/Checkers
+    sha: dd3e58e31e9cf45231d603a8a79ef0164148ec36
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Checkers
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Checkers
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Checkers
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 3987
+    gated: false
+    last_modified: '2025-07-17T19:53:45.000Z'
+    license: null
+    likes: 11
+    private: false
+    repo_id: multimodal-reasoning-lab/Chemistry
+    sha: c671f297cb51664a652b5e35f179bcabd97b2767
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chemistry
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Chemistry
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chemistry
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 2073
+    gated: false
+    last_modified: '2025-07-21T01:16:51.000Z'
+    license: null
+    likes: 3
+    private: false
+    repo_id: multimodal-reasoning-lab/Chess
+    sha: dba641cb7fcee345e290910f37e2cbdd96ac4893
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chess
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Chess
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Chess
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 1543
+    gated: false
+    last_modified: '2025-07-17T19:55:31.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: multimodal-reasoning-lab/Ciphers
+    sha: b874ec38a19b03337f88c6e034406ac4eda5b9fb
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Ciphers
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Ciphers
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Ciphers
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 2028
+    gated: false
+    last_modified: '2025-07-17T19:56:15.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: multimodal-reasoning-lab/Connect-Four
+    sha: 124677f628a31d91a841f0fe63b57c78e1f4a257
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Connect-Four
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Connect-Four
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Connect-Four
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 1328
+    gated: false
+    last_modified: '2025-07-09T06:16:06.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: multimodal-reasoning-lab/Geometry
+    sha: 31b21fee22a4bf351ba0f7e90f6de6504c7b53c1
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Geometry
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Geometry
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Geometry
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 7678
+    gated: false
+    last_modified: '2025-07-08T23:43:29.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: multimodal-reasoning-lab/Graph-Algorithms
+    sha: 020bc9d2a442d9989ba49344dd23c0bb4cfac90f
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Graph-Algorithms
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Graph-Algorithms
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Graph-Algorithms
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 5808
+    gated: false
+    last_modified: '2025-07-15T05:54:23.000Z'
+    license: null
+    likes: 0
+    private: false
+    repo_id: multimodal-reasoning-lab/Maze
+    sha: 45f7a2065cf2998ed236121f4a82ad736a33f537
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Maze
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Maze
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Maze
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 6449
+    gated: false
+    last_modified: '2025-07-14T00:09:36.000Z'
+    license: null
+    likes: 5
+    private: false
+    repo_id: multimodal-reasoning-lab/Multi-Hop-Objects-Counting
+    sha: 4e1da7940a9d8b5b9cbe127f1f0aef3b70fb279a
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Multi-Hop-Objects-Counting
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Multi-Hop-Objects-Counting
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Multi-Hop-Objects-Counting
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 1276
+    gated: false
+    last_modified: '2025-07-17T19:19:14.000Z'
+    license: null
+    likes: 7
+    private: false
+    repo_id: multimodal-reasoning-lab/Physics
+    sha: 966235b56b1dd796d2f25d886703889ae947b9f6
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Physics
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Physics
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Physics
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 325
+    gated: false
+    last_modified: '2025-07-17T06:51:15.000Z'
+    license: null
+    likes: 1
+    private: false
+    repo_id: multimodal-reasoning-lab/RPM
+    sha: 4ce8573facf7c388e0ae24579504e168bbb9f73d
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/RPM
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/RPM
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/RPM
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 413
+    gated: false
+    last_modified: '2025-06-30T06:16:57.000Z'
+    license: null
+    likes: 3
+    private: false
+    repo_id: multimodal-reasoning-lab/Robot-Planning
+    sha: c24702c0348efd058fb453e526d2a6c2386c5594
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Robot-Planning
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Robot-Planning
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Robot-Planning
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data: {}
+    disabled: false
+    downloads: 1138
+    gated: false
+    last_modified: '2025-07-17T19:53:35.000Z'
+    license: null
+    likes: 1
+    private: false
+    repo_id: multimodal-reasoning-lab/Visual-Jigsaw
+    sha: 5f400ddff34768ac5bc7074ce53d276834ff3af5
+    siblings_count: 0
+    tags:
+    - format:parquet
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - modality:image
+    - modality:text
+    - region:us
+    - size_categories:10K<n<100K
+    url: https://huggingface.co/datasets/multimodal-reasoning-lab/Visual-Jigsaw
+  queries:
+  - multimodal reasoning
+  rejection_reason: configured_blocklist
+  repo_id: multimodal-reasoning-lab/Visual-Jigsaw
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 10.5
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: multimodal_reasoning
+    matched:
+    - keyword: multimodal reasoning
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: title
+      strength: medium
+    - keyword: image
+      location: body
+      strength: weak
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 10.5
+  suggested_category: multimodal_reasoning
+  url: https://huggingface.co/datasets/multimodal-reasoning-lab/Visual-Jigsaw
 - canonical_dataset_ids:
   - zebra_cot
   first_seen_at: '2026-12-25T06:25:06Z'

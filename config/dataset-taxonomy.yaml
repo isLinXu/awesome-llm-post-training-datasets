@@ -55,6 +55,20 @@ blocklist:
   - toiar/Nemotron-SFT-Instruction-Following-Chat-v3
   - AdaptLLM/biomed-visual-instructions
   - stephanieness/clinical-notes-prompt-injection
+  # Zebra-CoT (multimodal-reasoning-lab/Zebra-CoT) 已收录为 canonical 资产 zebra_cot，以下为其分任务子仓，避免重复召回。
+  - multimodal-reasoning-lab/Chess
+  - multimodal-reasoning-lab/Connect-Four
+  - multimodal-reasoning-lab/Ciphers
+  - multimodal-reasoning-lab/Checkers
+  - multimodal-reasoning-lab/Chemistry
+  - multimodal-reasoning-lab/Visual-Jigsaw
+  - multimodal-reasoning-lab/Physics
+  - multimodal-reasoning-lab/RPM
+  - multimodal-reasoning-lab/Maze
+  - multimodal-reasoning-lab/Multi-Hop-Objects-Counting
+  - multimodal-reasoning-lab/Geometry
+  - multimodal-reasoning-lab/Graph-Algorithms
+  - multimodal-reasoning-lab/Robot-Planning
 
 queries:
   - {category: general_sft, search: instruction sft}

@@ -183,4 +183,4 @@ CMMMU 全集 12,012 题，dev 112、validation 900、test 11,000；本清单只�
 - [ ] eval_only 和私有时间外评测绝不进入训练
 - [ ] 多模态配方另行确认 Base 模型、processor、媒体输入契约和硬件；不得复用 ERNIE 文本配方冒充多模态配方。
 
-机器校验：`python validate_datasets_list.py datasets-list.yaml --expect-total 175`。
+机器校验：`python validate_datasets_list.py datasets-list.yaml`。

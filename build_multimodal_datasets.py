@@ -63,11 +63,11 @@ def project(id, name, category, stages, tier, value, unit, note, url, lic, comm,
 
 def ev(id, name, value, unit, note, url, repo, caps, rec, lic="mixed-see-official-card",
        modalities=("text", "image"), split="test", config=None, sha=None,
-       verified="official_checked", access="public"):
+       verified="official_checked", access="public", checked_at=TODAY):
     add(id, name, "evaluation", ["evaluation"], "eval_only", value, unit, note,
         url, repo, lic, "eval_only", access, "multimodal_evaluation", caps,
         ["公开多模态评测污染", "固定媒体文件、split、prompt、抽帧／解码和评分器版本"],
-        [rec], list(modalities), split, config, sha, verified)
+        [rec], list(modalities), split, config, sha, verified, checked_at=checked_at)
 
 
 # 通用图像指令与大规模混合集。预训练／mid-training 不在此登记。
@@ -282,9 +282,9 @@ ev("mmmu_pro_standard10", "MMMU-Pro standard 10 options", 1730, "test_questions"
 ev("mathvista_testmini", "MathVista testmini", 1000, "testmini_questions", "testmini 1,000；完整 test 5,141，分数不可混写",
    "https://huggingface.co/datasets/AI4Math/MathVista", "AI4Math/MathVista", ["visual_reasoning_rlvr", "document_chart_ocr"],
    "视觉数学推理评测；固定 testmini、答案类型和数值精度", "CC-BY-SA-4.0", split="testmini", sha="2b6ad69445fbb5695c9b165475e8decdbeb97747")
-ev("mathvision_test", "MathVision test", 3040, "test_questions", "test 3,040；testmini 304 分开；自动跟踪于 2026-12-01 检测到上游 SHA 变为 11fe880400c565c9ce3674c458227973f85452d8（待复核后更新 observed_revision）",
+ev("mathvision_test", "MathVision test", 3040, "test_questions", "test 3,040；testmini 304 分开；2026-11-30 上游提交 11fe8804（mathvision）修复 521/1014/1263/2520/2521/2523/2525/2526/2527/2830/2925 答案与 793 选项 D",
    "https://huggingface.co/datasets/MathLLMs/MathVision", "MathLLMs/MathVision", ["visual_reasoning_rlvr"],
-   "竞赛视觉数学保留评测；solution 字段不得转训练", "MIT", split="test", sha="2837ddb3f13abaf6b3997c12d80753e5470bd46a")
+   "竞赛视觉数学保留评测；solution 字段不得转训练", "MIT", split="test", sha="11fe880400c565c9ce3674c458227973f85452d8", checked_at="2026-12-26")
 ev("docvqa_validation", "DocVQA validation", 5349, "validation_questions", "DocVQA/validation 5,349；test 5,188 和 InfographicVQA 分开",
    "https://huggingface.co/datasets/lmms-lab/DocVQA", "lmms-lab/DocVQA", ["document_chart_ocr"],
    "文档问答独立评测；固定 DocVQA config、validation 和 ANLS", "Apache-2.0", split="validation", config="DocVQA", sha="539088ef8a8ada01ac8e2e6d4e372586748a265e")
