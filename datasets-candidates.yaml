@@ -392,75 +392,6 @@ candidates:
     card_data:
       language:
       - en
-      license: apache-2.0
-      size_categories:
-      - 1M<n<10M
-      task_categories:
-      - visual-question-answering
-      - image-to-text
-    disabled: false
-    downloads: 135
-    gated: false
-    last_modified: '2025-08-21T05:36:00.000Z'
-    license: apache-2.0
-    likes: 5
-    private: false
-    repo_id: AdaptLLM/biomed-visual-instructions
-    sha: 9b43cd18a15a30a9e15f6d60c32c704f083170ae
-    siblings_count: 0
-    tags:
-    - Vision
-    - arxiv:2309.09530
-    - arxiv:2411.19930
-    - biology
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:apache-2.0
-    - medical
-    - modality:text
-    - region:us
-    - size_categories:1M<n<10M
-    - task_categories:image-to-text
-    - task_categories:visual-question-answering
-    url: https://huggingface.co/datasets/AdaptLLM/biomed-visual-instructions
-  queries:
-  - visual instruction
-  repo_id: AdaptLLM/biomed-visual-instructions
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: vision_sft
-    matched:
-    - keyword: visual instruction
-      location: title
-      strength: strong
-    - keyword: multimodal
-      location: body
-      strength: weak
-    - keyword: image
-      location: body
-      strength: weak
-    score: 7.0
-  suggested_category: vision_sft
-  url: https://huggingface.co/datasets/AdaptLLM/biomed-visual-instructions
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data:
-      language:
-      - en
       license: cc-by-4.0
       task_categories:
       - visual-question-answering
@@ -3813,64 +3744,6 @@ candidates:
     score: 6.0
   suggested_category: code
   url: https://huggingface.co/datasets/LexyJawa/Code-Reasoning
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      - zh
-      license: apache-2.0
-      pretty_name: LLaSA-Audio-Instructions
-      size_categories:
-      - 100K<n<1M
-      task_categories:
-      - conversational
-    disabled: false
-    downloads: 35
-    gated: false
-    last_modified: '2023-07-26T02:40:07.000Z'
-    license: apache-2.0
-    likes: 28
-    private: false
-    repo_id: LinkSoul/LLaSM-Audio-Instructions
-    sha: 11ea5f08fab25fd22abab832425da38c1da595de
-    siblings_count: 0
-    tags:
-    - language:en
-    - language:zh
-    - license:apache-2.0
-    - region:us
-    - size_categories:100K<n<1M
-    url: https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions
-  queries:
-  - audio instruction
-  repo_id: LinkSoul/LLaSM-Audio-Instructions
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 13.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: audio_sft
-    matched:
-    - keyword: audio instruction
-      location: title
-      strength: strong
-    - keyword: audio instructions
-      location: title
-      strength: strong
-    - keyword: audio
-      location: title
-      strength: weak
-    score: 13.0
-  suggested_category: audio_sft
-  url: https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-05T23:17:22Z'
   last_seen_at: '2026-12-05T23:17:22Z'
@@ -16886,79 +16759,6 @@ candidates:
     score: 10.0
   suggested_category: code
   url: https://huggingface.co/datasets/nphearum/Code-Reasoning-4k
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      size_categories:
-      - 1K<n<10K
-      task_categories:
-      - reinforcement-learning
-      - text-generation
-    disabled: false
-    downloads: 5683
-    gated: false
-    last_modified: '2026-12-08T20:53:54.000Z'
-    license: cc-by-4.0
-    likes: 16
-    private: false
-    repo_id: nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
-    sha: 33cd4ae7da3c34d77f8b3c34f73e7724bf3a4578
-    siblings_count: 0
-    tags:
-    - Nemotron_3_Ultra
-    - agentic-safety
-    - format:json
-    - indirect-prompt-injection
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:nemo-gym
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - modality:text
-    - nemo-gym
-    - region:us
-    - rlvr
-    - size_categories:1K<n<10K
-    - synthetic
-    - task_categories:reinforcement-learning
-    - task_categories:text-generation
-    - text
-    - tool-use
-    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
-  queries:
-  - prompt injection
-  repo_id: nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 7.5
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_safety
-    matched:
-    - keyword: prompt injection
-      location: title
-      strength: strong
-    - keyword: agent
-      location: title
-      strength: weak
-    - keyword: safety
-      location: body
-      strength: weak
-    score: 7.5
-  suggested_category: agent_safety
-  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
 - first_seen_at: '2026-12-25T06:25:06Z'
   last_counted_run: '2026-12-25T21:58:14Z'
   last_seen_at: '2026-12-25T21:58:14Z'
@@ -18439,58 +18239,6 @@ candidates:
     score: 9.0
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix-long-context
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data:
-      license: cc-by-nc-4.0
-    disabled: false
-    downloads: 2534
-    gated: auto
-    last_modified: '2026-12-21T11:01:47.000Z'
-    license: cc-by-nc-4.0
-    likes: 70
-    private: false
-    repo_id: rogue-security/prompt-injections-benchmark
-    sha: db2b302d8a890f04162ce8ede3e4aea031e62fc4
-    siblings_count: 0
-    tags:
-    - benign
-    - format:parquet
-    - injection
-    - jailbreak
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:cc-by-nc-4.0
-    - modality:text
-    - prompt
-    - region:us
-    - size_categories:1K<n<10K
-    url: https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark
-  queries:
-  - prompt injection
-  repo_id: rogue-security/prompt-injections-benchmark
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 6.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_safety
-    matched:
-    - keyword: prompt injection
-      location: title
-      strength: strong
-    score: 6.0
-  suggested_category: agent_safety
-  url: https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T21:58:14Z'
   last_seen_at: '2026-12-25T21:58:14Z'
@@ -19528,69 +19276,6 @@ candidates:
     score: 11.0
   suggested_category: tool
   url: https://huggingface.co/datasets/springofwindslabs/function-calling-ja-trial
-- first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-25T21:58:14Z'
-  last_seen_at: '2026-12-25T21:58:14Z'
-  metadata:
-    card_data:
-      language:
-      - en
-      license: cc-by-4.0
-      pretty_name: Clinical Notes for Testing Prompt-Injection Detectors
-      size_categories:
-      - n<1K
-      task_categories:
-      - text-classification
-    disabled: false
-    downloads: 79
-    gated: false
-    last_modified: '2026-12-17T23:53:34.000Z'
-    license: cc-by-4.0
-    likes: 0
-    private: false
-    repo_id: stephanieness/clinical-notes-prompt-injection
-    sha: af6118a082243c30aec4be5c3825089c4f6e48b8
-    siblings_count: 0
-    tags:
-    - clinical-notes
-    - format:json
-    - language:en
-    - library:datasets
-    - library:mlcroissant
-    - library:pandas
-    - library:polars
-    - license:cc-by-4.0
-    - medical
-    - modality:tabular
-    - modality:text
-    - prompt-injection
-    - region:us
-    - security
-    - size_categories:n<1K
-    - synthetic
-    - task_categories:text-classification
-    url: https://huggingface.co/datasets/stephanieness/clinical-notes-prompt-injection
-  queries:
-  - prompt injection
-  repo_id: stephanieness/clinical-notes-prompt-injection
-  review:
-    decontaminated: false
-    license_approved: false
-    modality_confirmed: false
-    revision_pinned: false
-    sample_inspected: false
-  score: 6.0
-  seen_count: 1
-  status: pending_review
-  suggested_categories:
-  - category: agent_safety
-    matched:
-    - keyword: prompt injection
-      location: title
-      strength: strong
-    score: 6.0
-  suggested_category: agent_safety
-  url: https://huggingface.co/datasets/stephanieness/clinical-notes-prompt-injection
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T21:58:14Z'
   last_seen_at: '2026-12-25T21:58:14Z'
@@ -21477,6 +21162,76 @@ candidates:
     score: 10.0
   suggested_category: math
   url: https://huggingface.co/datasets/zaydsyed/TactLM-Math-Reasoning-Data
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: apache-2.0
+      size_categories:
+      - 1M<n<10M
+      task_categories:
+      - visual-question-answering
+      - image-to-text
+    disabled: false
+    downloads: 135
+    gated: false
+    last_modified: '2025-08-21T05:36:00.000Z'
+    license: apache-2.0
+    likes: 5
+    private: false
+    repo_id: AdaptLLM/biomed-visual-instructions
+    sha: 9b43cd18a15a30a9e15f6d60c32c704f083170ae
+    siblings_count: 0
+    tags:
+    - Vision
+    - arxiv:2309.09530
+    - arxiv:2411.19930
+    - biology
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:apache-2.0
+    - medical
+    - modality:text
+    - region:us
+    - size_categories:1M<n<10M
+    - task_categories:image-to-text
+    - task_categories:visual-question-answering
+    url: https://huggingface.co/datasets/AdaptLLM/biomed-visual-instructions
+  queries:
+  - visual instruction
+  rejection_reason: configured_blocklist
+  repo_id: AdaptLLM/biomed-visual-instructions
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.0
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: vision_sft
+    matched:
+    - keyword: visual instruction
+      location: title
+      strength: strong
+    - keyword: multimodal
+      location: body
+      strength: weak
+    - keyword: image
+      location: body
+      strength: weak
+    score: 7.0
+  suggested_category: vision_sft
+  url: https://huggingface.co/datasets/AdaptLLM/biomed-visual-instructions
 - first_seen_at: '2026-11-18T23:25:18Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -21782,6 +21537,66 @@ candidates:
     score: 6.0
   suggested_category: math
   url: https://huggingface.co/datasets/IFM/Math-Reasoning
+- canonical_dataset_ids:
+  - llasm_audio_instructions
+  first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      - zh
+      license: apache-2.0
+      pretty_name: LLaSA-Audio-Instructions
+      size_categories:
+      - 100K<n<1M
+      task_categories:
+      - conversational
+    disabled: false
+    downloads: 35
+    gated: false
+    last_modified: '2023-07-26T02:40:07.000Z'
+    license: apache-2.0
+    likes: 28
+    private: false
+    repo_id: LinkSoul/LLaSM-Audio-Instructions
+    sha: 11ea5f08fab25fd22abab832425da38c1da595de
+    siblings_count: 0
+    tags:
+    - language:en
+    - language:zh
+    - license:apache-2.0
+    - region:us
+    - size_categories:100K<n<1M
+    url: https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions
+  queries:
+  - audio instruction
+  repo_id: LinkSoul/LLaSM-Audio-Instructions
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 13.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: audio_sft
+    matched:
+    - keyword: audio instruction
+      location: title
+      strength: strong
+    - keyword: audio instructions
+      location: title
+      strength: strong
+    - keyword: audio
+      location: title
+      strength: weak
+    score: 13.0
+  suggested_category: audio_sft
+  url: https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions
 - canonical_dataset_ids:
   - lumiopen_synth_long_context_sft
   first_seen_at: '2026-12-09T02:42:26Z'
@@ -23137,6 +22952,81 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Function-Calling-Pivot-v1
 - canonical_dataset_ids:
+  - nemotron_rl_agentic_ipi_v1
+  first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      size_categories:
+      - 1K<n<10K
+      task_categories:
+      - reinforcement-learning
+      - text-generation
+    disabled: false
+    downloads: 5683
+    gated: false
+    last_modified: '2026-12-08T20:53:54.000Z'
+    license: cc-by-4.0
+    likes: 16
+    private: false
+    repo_id: nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+    sha: 33cd4ae7da3c34d77f8b3c34f73e7724bf3a4578
+    siblings_count: 0
+    tags:
+    - Nemotron_3_Ultra
+    - agentic-safety
+    - format:json
+    - indirect-prompt-injection
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:nemo-gym
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - modality:text
+    - nemo-gym
+    - region:us
+    - rlvr
+    - size_categories:1K<n<10K
+    - synthetic
+    - task_categories:reinforcement-learning
+    - task_categories:text-generation
+    - text
+    - tool-use
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+  queries:
+  - prompt injection
+  repo_id: nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.5
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: agent_safety
+    matched:
+    - keyword: prompt injection
+      location: title
+      strength: strong
+    - keyword: agent
+      location: title
+      strength: weak
+    - keyword: safety
+      location: body
+      strength: weak
+    score: 7.5
+  suggested_category: agent_safety
+  url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+- canonical_dataset_ids:
   - nemotron_rl_agentic_swe_pivot_v1
   first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
@@ -23872,6 +23762,60 @@ candidates:
     score: 6.5
   suggested_category: general_sft
   url: https://huggingface.co/datasets/prithivMLmods/MultiImage-Caption
+- canonical_dataset_ids:
+  - prompt_injections_benchmark
+  first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data:
+      license: cc-by-nc-4.0
+    disabled: false
+    downloads: 2534
+    gated: auto
+    last_modified: '2026-12-21T11:01:47.000Z'
+    license: cc-by-nc-4.0
+    likes: 70
+    private: false
+    repo_id: rogue-security/prompt-injections-benchmark
+    sha: db2b302d8a890f04162ce8ede3e4aea031e62fc4
+    siblings_count: 0
+    tags:
+    - benign
+    - format:parquet
+    - injection
+    - jailbreak
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:cc-by-nc-4.0
+    - modality:text
+    - prompt
+    - region:us
+    - size_categories:1K<n<10K
+    url: https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark
+  queries:
+  - prompt injection
+  repo_id: rogue-security/prompt-injections-benchmark
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 6.0
+  seen_count: 1
+  status: accepted
+  suggested_categories:
+  - category: agent_safety
+    matched:
+    - keyword: prompt injection
+      location: title
+      strength: strong
+    score: 6.0
+  suggested_category: agent_safety
+  url: https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'
@@ -23975,6 +23919,70 @@ candidates:
     score: 9.0
   suggested_category: general_sft
   url: https://huggingface.co/datasets/roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
+- first_seen_at: '2026-12-25T21:58:14Z'
+  last_counted_run: '2026-12-25T21:58:14Z'
+  last_seen_at: '2026-12-25T21:58:14Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      pretty_name: Clinical Notes for Testing Prompt-Injection Detectors
+      size_categories:
+      - n<1K
+      task_categories:
+      - text-classification
+    disabled: false
+    downloads: 79
+    gated: false
+    last_modified: '2026-12-17T23:53:34.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: stephanieness/clinical-notes-prompt-injection
+    sha: af6118a082243c30aec4be5c3825089c4f6e48b8
+    siblings_count: 0
+    tags:
+    - clinical-notes
+    - format:json
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:cc-by-4.0
+    - medical
+    - modality:tabular
+    - modality:text
+    - prompt-injection
+    - region:us
+    - security
+    - size_categories:n<1K
+    - synthetic
+    - task_categories:text-classification
+    url: https://huggingface.co/datasets/stephanieness/clinical-notes-prompt-injection
+  queries:
+  - prompt injection
+  rejection_reason: configured_blocklist
+  repo_id: stephanieness/clinical-notes-prompt-injection
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 6.0
+  seen_count: 1
+  status: rejected
+  suggested_categories:
+  - category: agent_safety
+    matched:
+    - keyword: prompt injection
+      location: title
+      strength: strong
+    score: 6.0
+  suggested_category: agent_safety
+  url: https://huggingface.co/datasets/stephanieness/clinical-notes-prompt-injection
 - first_seen_at: '2026-12-20T20:36:06Z'
   last_counted_run: '2026-12-25T06:25:06Z'
   last_seen_at: '2026-12-25T06:25:06Z'

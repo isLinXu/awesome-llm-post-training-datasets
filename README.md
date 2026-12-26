@@ -2,15 +2,15 @@
 
 面向**文本与多模态 Base 模型**的指令、SFT、偏好／DPO、RLVR、PRM、Agent 与独立评测数据物料库。覆盖文本、图像、视频、音频，包含人工维护的 canonical 总表、自动分类与更新流程，以及 ERNIE 文本模型专用的“商用默认／研究隔离”两套可机读训练配方。
 
-> 当前快照：人工 canonical 审阅基线 2026-12-25（含首轮 2026-11-09 全量基线与三批自动发现候选晋升）。共 **193 项资产、38 项能力、10 个文本训练 profile、16 个文本配方唯一数据来源**。包含 **129 项文本资产** 与 **64 项多模态扩展**。这里的“完整”指能力、阶段和治理覆盖闭合，不代表穷尽所有公开数据集，也不代表所有条目已获训练或商用批准。
+> 当前快照：人工 canonical 审阅基线 2026-12-26（含首轮 2026-11-09 全量基线与四批自动发现候选晋升）。共 **196 项资产、38 项能力、10 个文本训练 profile、16 个文本配方唯一数据来源**。包含 **131 项文本资产** 与 **65 项多模态扩展**。这里的“完整”指能力、阶段和治理覆盖闭合，不代表穷尽所有公开数据集，也不代表所有条目已获训练或商用批准。
 
 ## 快速入口
 
 | 内容 | 文件 | 用途 |
 |---|---|---|
-| 完整分类数据清单 | [datasets-list.md](datasets-list.md) | 阅读 193 项资产的模态、规模、许可、风险与官方来源 |
+| 完整分类数据清单 | [datasets-list.md](datasets-list.md) | 阅读 196 项资产的模态、规模、许可、风险与官方来源 |
 | Canonical YAML | [datasets-list.yaml](datasets-list.yaml) | 程序读取的唯一资产总表 |
-| 多模态扩展 YAML | [datasets-multimodal.yaml](datasets-multimodal.yaml) | 单独审阅 64 项多模态扩展及其范围边界 |
+| 多模态扩展 YAML | [datasets-multimodal.yaml](datasets-multimodal.yaml) | 单独审阅 65 项多模态扩展及其范围边界 |
 | 多模态调研报告 | [multimodal-post-training-datasets-zh.md](multimodal-post-training-datasets-zh.md) | 图像、视频、音频、GUI、偏好／RLVR、安全和评测结论 |
 | 自动分类目录 | [datasets-catalog.md](datasets-catalog.md) | 按类别、模态、阶段、能力和外部刷新状态浏览 |
 | 基础文本调研报告 | [llm-post-training-datasets-zh.md](llm-post-training-datasets-zh.md) | 理解 Instruction、SFT、偏好、RL、PRM 与 Agent 数据差异 |
@@ -23,12 +23,12 @@
 
 | 维度 | 数量 | 说明 |
 |---|---:|---|
-| Canonical 资产 | 193 | 原 114 项文本资产全部保留，2026-12-25 三批新增 15 项文本＋3 项多模态 |
-| 多模态扩展 | 64 | 35 项训练／研究／本地物料＋29 项独立评测 |
+| Canonical 资产 | 196 | 原 114 项文本资产全部保留，2026-12-25～12-26 四批新增 17 项文本＋4 项多模态 |
+| 多模态扩展 | 65 | 36 项训练／研究／本地物料＋29 项独立评测 |
 | Core | 30 | 首轮候选，不等于许可已签署 |
-| Optional | 66 | 按目标和消融结果加入 |
+| Optional | 68 | 按目标和消融结果加入 |
 | Research only | 29 | 非商用或许可待审，隔离使用 |
-| Eval only | 60 | 严禁进入训练 |
+| Eval only | 61 | 严禁进入训练 |
 | Local required | 8 | 公共数据无法替代的业务物料 |
 | 必需能力 | 38 | 均有训练候选与独立评测引用 |
 

@@ -53,6 +53,8 @@ blocklist:
   - roisincrtai/llm-instruction-following-sft-tulu-3-mixture
   - roisincrtai/zetagpt-instruction-following-sft-tulu-3-mixture
   - toiar/Nemotron-SFT-Instruction-Following-Chat-v3
+  - AdaptLLM/biomed-visual-instructions
+  - stephanieness/clinical-notes-prompt-injection
 
 queries:
   - {category: general_sft, search: instruction sft}

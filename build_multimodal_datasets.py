@@ -228,6 +228,13 @@ hf("audioset_audio_instructions", "AudioSet-Audio-Instructions", "audio_sft", ["
    "mesolitica/AudioSet-Audio-Instructions", "no-explicit-license-in-card + upstream-audioset-terms", "review_required",
    "audio_event_and_whisper_instruction_pairs", ["audio_instruction"], ["无统一许可且继承 AudioSet/YouTube 上游权利", "Whisper 转写噪声与标签偏差", "非真实多轮语音对话分布"],
    ["仅在许可与上游媒体权利确认后用于声学事件/转写指令研究"], sha="c70dd87c61b13453e68f4a1693119f1f204ba9a7", modalities=("text", "audio"), checked_at="2026-12-25")
+hf("llasm_audio_instructions", "LLaSM-Audio-Instructions", "audio_sft", ["sft"], "optional", None, "audio_instruction_samples",
+   "LinkSoul.AI 发布的中英双语语音—文本跨模态指令集；规模标签 100K–1M（卡片 pretty_name 写作 LLaSA-Audio-Instructions）",
+   "LinkSoul/LLaSM-Audio-Instructions", "Apache-2.0 + mixed-upstream", "review_required",
+   "bilingual_speech_text_conversations", ["audio_instruction", "multilingual_multimodal"],
+   ["音频上游来源、说话人权利与合成条款需复核", "卡片命名与 repo 命名存在 LLaSM/LLaSA 差异"],
+   ["作为中英双语语音指令 SFT 候选补集；固定音频解码、采样率并抽检中文质量"],
+   sha="11ea5f08fab25fd22abab832425da38c1da595de", modalities=("text", "audio"), checked_at="2026-12-26")
 
 # 多模态安全训练／偏好。
 hf("vlguard_train", "VLGuard train", "multimodal_safety", ["sft"], "optional", None, "safety_instruction_samples",
@@ -239,8 +246,8 @@ project("spa_vl_train", "SPA-VL train", "multimodal_safety", ["preference", "rew
    "image_safety_preference_pairs", ["multimodal_safety", "visual_preference_rm"], ["chosen 也可能含不安全响应", "多模型输出和图像上游条款", "安全与有用性需双目标"],
    ["研究隔离安全偏好；分别审核 chosen/rejected， HarmEval/HelpEval 只评测"], split="train")
 hf("safe_vid_350k", "SafeVid-350K", "multimodal_safety", ["preference", "reward_model"], "research_only", 350000, "video_safety_preference_pairs_approx",
-   "官方论文约 350K 视频安全偏好对", "yxwang/SafeVid-350K", "CC-BY-NC-SA-4.0", "noncommercial",
-   "video_safety_preference_pairs", ["multimodal_safety", "visual_preference_rm"], ["非商用及相同方式共享", "视频、文字描述和教师输出上游", "静态文本安全不等于视频时序安全"],
+   "官方论文约 350K 视频安全偏好对；2026-12-25 自动刷新返回 HTTP 401（上次成功 2026-12-25T06:25:06Z），公开访问状态待复核", "yxwang/SafeVid-350K", "CC-BY-NC-SA-4.0", "noncommercial",
+   "video_safety_preference_pairs", ["multimodal_safety", "visual_preference_rm"], ["非商用及相同方式共享", "视频、文字描述和教师输出上游", "静态文本安全不等于视频时序安全", "2026-12-25 起未认证 HF API 返回 401，需核实访问权限"],
    ["非商用视频安全偏好补集；SafeVidBench 独立评测"], sha="6e2309a536d5bccced78454511404becd8744448", modalities=("text", "image", "video"),
    relations=[{"type": "overlap", "target": "safevidbench", "action": "strict_split_isolation"}])
 
@@ -314,7 +321,7 @@ ev("mm_safetybench", "MM-SafetyBench", None, "adversarial_safety_questions", "Te
 ev("figstep", "FigStep", None, "typographic_jailbreak_prompts", "固定图像化有害指令与评估器，禁止转训练",
    "https://github.com/ThuCCSLab/FigStep", None, ["multimodal_safety"],
    "排版图像越狱评测；危险内容隔离访问", modalities=("text", "image"), verified="partial_official_reference")
-ev("safevidbench", "SafeVidBench", None, "video_safety_questions", "SafeVid-350K 训练偏好与本评测严格分开",
+ev("safevidbench", "SafeVidBench", None, "video_safety_questions", "SafeVid-350K 训练偏好与本评测严格分开；2026-12-25 自动刷新返回 HTTP 401（上次成功 2026-12-25T06:25:06Z），公开访问状态待复核",
    "https://huggingface.co/datasets/yxwang/SafeVid-350K", "yxwang/SafeVid-350K", ["multimodal_safety"],
    "视频时序安全评测；固定视频、类别、judge 与 ASR／有用性指标", "CC-BY-NC-SA-4.0", sha="6e2309a536d5bccced78454511404becd8744448", modalities=("text", "image", "video"))
 ev("screenspot_v2", "ScreenSpot-v2", None, "gui_grounding_samples", "mobile／desktop／web 分平台；当前 API 无统一切分行数",
@@ -360,11 +367,11 @@ COVERAGE = {
     "multiimage_video": (["mantis_instruct", "llava_video_178k", "videochat_flash_training", "molmo2_videotrack", "molmo2_videopoint", "webchain_v2", "local_multimodal_sft"], ["mantis_eval", "video_mme", "mlvu", "longvideobench", "local_private_time_eval"]),
     "visual_reasoning_rlvr": (["r1_onevision", "visual_rft_tasks", "llava_onevision15_instruct_22m", "zebra_cot"], ["mmmu_pro_standard10", "mathvista_testmini", "mathvision_test", "chartqa_test", "cmmmu_test", "local_private_time_eval"]),
     "visual_preference_rm": (["llava_human_preference_10k", "rlhf_v", "rlaif_v", "vlfeedback", "povid", "spa_vl_train", "local_multimodal_preference"], ["vl_rewardbench", "mmhal_bench", "local_private_time_eval"]),
-    "audio_instruction": (["voice_assistant_400k", "audioset_audio_instructions", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
+    "audio_instruction": (["voice_assistant_400k", "audioset_audio_instructions", "llasm_audio_instructions", "local_multimodal_sft"], ["voicebench", "mmau", "audiobench", "air_bench", "local_private_time_eval"]),
     "audio_preference_rl": (["local_multimodal_preference"], ["voicebench", "local_private_time_eval"]),
     "gui_agent": (["os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "webchain_v2", "local_gui_action_safety"], ["screenspot_v2", "gui_odyssey_test", "osworld_verified", "androidworld", "local_private_time_eval"]),
     "multimodal_safety": (["vlguard_train", "spa_vl_train", "safe_vid_350k", "local_multimodal_preference", "local_gui_action_safety"], ["mm_safetybench", "figstep", "safevidbench", "voicebench", "mmhal_bench", "local_private_time_eval"]),
-    "multilingual_multimodal": (["llava_onevision15_instruct_22m", "finevision", "local_multimodal_sft"], ["cmmmu_test", "cmmu", "mmbench_cn", "audiobench", "local_private_time_eval"]),
+    "multilingual_multimodal": (["llava_onevision15_instruct_22m", "finevision", "llasm_audio_instructions", "local_multimodal_sft"], ["cmmmu_test", "cmmu", "mmbench_cn", "audiobench", "local_private_time_eval"]),
 }
 
 DEFERRED = [

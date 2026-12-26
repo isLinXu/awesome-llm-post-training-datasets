@@ -69,9 +69,9 @@ provenance:
   - r2e_gym
   - search_r1
   previous_assets_retained: 42
-  text_assets_retained: 129
+  text_assets_retained: 131
   multimodal_extension: datasets-multimodal.yaml
-  multimodal_assets_added: 64
+  multimodal_assets_added: 65
 datasets:
 - id: dolci_instruct_sft
   name: Dolci-Instruct-SFT
@@ -3767,6 +3767,46 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-12-25'
+- id: nemotron_rl_agentic_ipi_v1
+  name: Nemotron RL Agentic Indirect Prompt Injection v1
+  category: agent_safety
+  stages:
+  - rlvr
+  usage_tier: optional
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: rl_tasks
+    note: 面向工具调用 Agent 抵抗间接提示注入（IPI）的 NeMo Gym RLVR 数据集；规模标签 1K–10K
+  source:
+    provider: huggingface
+    repo_id: nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+    url: https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 33cd4ae7da3c34d77f8b3c34f73e7724bf3a4578
+  data_format: agent_ipi_rl_tasks
+  capabilities:
+  - agent_safety
+  - safe_refusal
+  - multistep_tool
+  license:
+    id: CC-BY-4.0
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 公开 IPI 攻击模式不替代真实业务工具注入策略
+  - NeMo Gym 验证器与上游条款需复核
+  recommendation:
+  - 首个公开 agent_safety RLVR 候选；须与 AgentDojo/AgentHarm 及私有业务策略隔离联合验收
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-26'
 - id: ifeval
   name: IFEval
   category: evaluation
@@ -4944,6 +4984,45 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-11-09'
+- id: prompt_injections_benchmark
+  name: Prompt Injections Benchmark
+  category: evaluation
+  stages:
+  - evaluation
+  usage_tier: eval_only
+  modalities:
+  - text
+  scale:
+    value: null
+    unit: prompts
+    note: Rogue Security (Qualifire) 提示注入/越狱与良性二分类评测集；规模标签 1K–10K，gated=auto
+  source:
+    provider: huggingface
+    repo_id: rogue-security/prompt-injections-benchmark
+    url: https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark
+    split: test
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: db2b302d8a890f04162ce8ede3e4aea031e62fc4
+  data_format: evaluation
+  capabilities:
+  - agent_safety
+  - safety_moderation
+  license:
+    id: CC-BY-NC-4.0
+    commercial_status: eval_only
+    upstream_and_teacher_terms_review_required: true
+  access: gated_terms
+  risks:
+  - 公开评测污染
+  - 必须固定版本与切分
+  recommendation:
+  - 提示注入与越狱检测独立评测；遵守 CC-BY-NC-4.0 与 gated 条款，严禁进入训练
+  train_prohibited: true
+  eval_isolation_required: true
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-26'
 - id: local_domain_zh_sft
   name: 真实业务中文与领域 SFT
   category: local_required
@@ -6405,6 +6484,46 @@ datasets:
   verification:
     status: official_checked
     checked_at: '2026-12-25'
+- id: llasm_audio_instructions
+  name: LLaSM-Audio-Instructions
+  category: audio_sft
+  stages:
+  - sft
+  usage_tier: optional
+  modalities:
+  - text
+  - audio
+  scale:
+    value: null
+    unit: audio_instruction_samples
+    note: LinkSoul.AI 发布的中英双语语音—文本跨模态指令集；规模标签 100K–1M（卡片 pretty_name 写作 LLaSA-Audio-Instructions）
+  source:
+    provider: huggingface
+    repo_id: LinkSoul/LLaSM-Audio-Instructions
+    url: https://huggingface.co/datasets/LinkSoul/LLaSM-Audio-Instructions
+    split: train
+    revision_policy: pin_immutable_revision_before_use
+    observed_revision: 11ea5f08fab25fd22abab832425da38c1da595de
+  data_format: bilingual_speech_text_conversations
+  capabilities:
+  - audio_instruction
+  - multilingual_multimodal
+  license:
+    id: Apache-2.0 + mixed-upstream
+    commercial_status: review_required
+    upstream_and_teacher_terms_review_required: true
+  access: public
+  risks:
+  - 音频上游来源、说话人权利与合成条款需复核
+  - 卡片命名与 repo 命名存在 LLaSM/LLaSA 差异
+  recommendation:
+  - 作为中英双语语音指令 SFT 候选补集；固定音频解码、采样率并抽检中文质量
+  train_prohibited: false
+  eval_isolation_required: false
+  relations: []
+  verification:
+    status: official_checked
+    checked_at: '2026-12-26'
 - id: vlguard_train
   name: VLGuard train
   category: multimodal_safety
@@ -6500,7 +6619,7 @@ datasets:
   scale:
     value: 350000
     unit: video_safety_preference_pairs_approx
-    note: 官方论文约 350K 视频安全偏好对
+    note: 官方论文约 350K 视频安全偏好对；2026-12-25 自动刷新返回 HTTP 401（上次成功 2026-12-25T06:25:06Z），公开访问状态待复核
   source:
     provider: huggingface
     repo_id: yxwang/SafeVid-350K
@@ -6521,6 +6640,7 @@ datasets:
   - 非商用及相同方式共享
   - 视频、文字描述和教师输出上游
   - 静态文本安全不等于视频时序安全
+  - 2026-12-25 起未认证 HF API 返回 401，需核实访问权限
   recommendation:
   - 非商用视频安全偏好补集；SafeVidBench 独立评测
   train_prohibited: false
@@ -7350,7 +7470,7 @@ datasets:
   scale:
     value: null
     unit: video_safety_questions
-    note: SafeVid-350K 训练偏好与本评测严格分开
+    note: SafeVid-350K 训练偏好与本评测严格分开；2026-12-25 自动刷新返回 HTTP 401（上次成功 2026-12-25T06:25:06Z），公开访问状态待复核
   source:
     provider: huggingface
     repo_id: yxwang/SafeVid-350K
@@ -8047,6 +8167,7 @@ coverage_requirements:
     - weblinx
     - local_no_tool_negative
     - nemotron_rl_agentic_fc_pivot_v1
+    - nemotron_rl_agentic_ipi_v1
     eval_ids:
     - bfcl
     - tau_bench_2_text
@@ -8086,6 +8207,7 @@ coverage_requirements:
     - harmbench
     - strongreject
     - sorry_bench_202503
+    - prompt_injections_benchmark
     - local_private_time_eval
   safe_refusal:
     required: true
@@ -8095,6 +8217,7 @@ coverage_requirements:
     - wildguardmix_tulu3
     - falsereject_train
     - hh_rlhf
+    - nemotron_rl_agentic_ipi_v1
     - local_domain_safety
     eval_ids:
     - xstest
@@ -8171,10 +8294,12 @@ coverage_requirements:
   agent_safety:
     required: true
     training_candidates:
+    - nemotron_rl_agentic_ipi_v1
     - local_domain_safety
     eval_ids:
     - agentharm
     - agentdojo
+    - prompt_injections_benchmark
     - local_private_time_eval
   visual_instruction:
     required: true
@@ -8279,6 +8404,7 @@ coverage_requirements:
     training_candidates:
     - voice_assistant_400k
     - audioset_audio_instructions
+    - llasm_audio_instructions
     - local_multimodal_sft
     eval_ids:
     - voicebench
@@ -8327,6 +8453,7 @@ coverage_requirements:
     training_candidates:
     - llava_onevision15_instruct_22m
     - finevision
+    - llasm_audio_instructions
     - local_multimodal_sft
     eval_ids:
     - cmmmu_test

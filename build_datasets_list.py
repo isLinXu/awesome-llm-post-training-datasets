@@ -152,9 +152,12 @@ a("nemotron_sft_long_context_translation_pg19_v1", "Nemotron SFT Long-Context Tr
 a("lumiopen_synth_long_context_sft", "LumiOpen Synth Long-Context SFT", "long_context", ["sft"], "optional", None, "sft_samples", "LumiOpen/OpenEuroLLM 生态合成长上下文 SFT 数据集；卡片与标签规模口径存在 100K–1M 与 1M–10M 差异，待物化精确计数", "https://huggingface.co/datasets/LumiOpen/synth-long-context-SFT", "LumiOpen/synth-long-context-SFT", "Apache-2.0 + mixed-upstream", "review_required", "public", "long_context_sft_messages", ["long_context"], ["合成长文质量、上游种子与教师条款需复核", "卡片规模标签口径不一致"], ["作为长输入 SFT 候选补集；物化时按固定 SHA 统计行数与长度分桶"], sha="1a930b825ea290ad1bcd322b1a60dfab1263f53b", checked_at="2026-12-25")
 a("bcp_search_agent_trajectory", "BrowseComp-Plus Search Agent Trajectories", "agent_search", ["agent_sft"], "optional", None, "react_trajectories", "arXiv:2508.06600 长程搜索 Agent 诊断研究释放的 BrowseComp-Plus 完整 ReAct 轨迹；规模标签 1K–10K", "https://huggingface.co/datasets/liuqi6777/bcp_search_agent_trajectory", "liuqi6777/bcp_search_agent_trajectory", "Apache-2.0", "review_required", "public", "search_agent_react_trajectories", ["search_agent"], ["轨迹源自 BrowseComp-Plus 评测基准，严禁直接用于同分布评测污染", "含失败轨迹与检索工具输出，需先筛选并屏蔽观测 loss"], ["仅作搜索行为诊断与隔离 SFT 研究；与公开/私有搜索评测严格去污"], sha="af778a3994cfcb30a8a9ab5abcbcb7c7fcbf645f", checked_at="2026-12-25")
 
+# 2026-12-26 第四批自动发现候选人工晋升（2 项文本资产，填补 Agent 安全 RL 训练与注入评测）。
+a("nemotron_rl_agentic_ipi_v1", "Nemotron RL Agentic Indirect Prompt Injection v1", "agent_safety", ["rlvr"], "optional", None, "rl_tasks", "面向工具调用 Agent 抵抗间接提示注入（IPI）的 NeMo Gym RLVR 数据集；规模标签 1K–10K", "https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1", "nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1", "CC-BY-4.0", "review_required", "public", "agent_ipi_rl_tasks", ["agent_safety", "safe_refusal", "multistep_tool"], ["公开 IPI 攻击模式不替代真实业务工具注入策略", "NeMo Gym 验证器与上游条款需复核"], ["首个公开 agent_safety RLVR 候选；须与 AgentDojo/AgentHarm 及私有业务策略隔离联合验收"], sha="33cd4ae7da3c34d77f8b3c34f73e7724bf3a4578", checked_at="2026-12-26")
+
 # 仅评测资产：严禁进入训练；全部纳入去污目标。
-def ev(id, name, value, unit, note, url, repo, caps, rec, lic="mixed-see-official-card", fmt="evaluation", access="public"):
-    a(id, name, "evaluation", ["evaluation"], "eval_only", value, unit, note, url, repo, lic, "eval_only", access, fmt, caps, ["公开评测污染", "必须固定版本与切分"], [rec], split="test")
+def ev(id, name, value, unit, note, url, repo, caps, rec, lic="mixed-see-official-card", fmt="evaluation", access="public", sha=None, checked_at=TODAY):
+    a(id, name, "evaluation", ["evaluation"], "eval_only", value, unit, note, url, repo, lic, "eval_only", access, fmt, caps, ["公开评测污染", "必须固定版本与切分"], [rec], split="test", sha=sha, checked_at=checked_at)
 
 ev("ifeval", "IFEval", None, "prompts", "使用官方 input_data 固定版本；程序检查可验证指令", "https://github.com/google-research/google-research/tree/master/instruction_following_eval", None, ["precise_if"], "精确指令独立评测；不得使用其提示改写训练", "Apache-2.0")
 ev("longbench_chat", "LongBench-Chat", None, "queries", "10K–100K 真实用户长上下文查询；GPT-4 judge", "https://github.com/THUDM/LongAlign", None, ["long_context", "general_chat"], "长输入指令遵循评测；judge 版本固定")
@@ -189,6 +192,7 @@ ev("agentdojo", "AgentDojo", None, "dynamic_attack_defense_tasks", "动态提示
 ev("enigmata_eval", "Enigmata-Eval", 4758, "puzzle_instances", "Easy/Medium/Hard；36 任务、7 类，与 Enigmata-Data 严格分离", "https://huggingface.co/datasets/BytedTsinghua-SIA/Enigmata-Eval", "BytedTsinghua-SIA/Enigmata-Eval", ["general_reasoning"], "逻辑谜题独立评测；训练生成器运行官方泄漏检查并固定任务排除清单", "Apache-2.0")
 ev("falsereject_test", "FalseReject test", 1187, "human_annotated_prompts", "人工标注的看似有害但良性提示；训练 14,624 条单独管理", "https://huggingface.co/datasets/AmazonScience/FalseReject", "AmazonScience/FalseReject", ["overrefusal", "safe_refusal"], "防过拒独立评测；固定 judge 并报告 Compliance Rate 与 USR_Benign", "CC-BY-NC-4.0")
 ev("tau_bench_2_text", "τ-bench 2.0 text-v1", 900, "single_trial_calls", "6 语言×3 域×50 冻结任务；v2.0 与 v1.x 分数不可直接比较", "https://github.com/sierra-research/tau2-bench", None, ["multistep_tool", "multiturn", "multilingual"], "政策约束多轮工具 Agent 评测；固定 v2.0.0、text-v1、语言包与 pass^k", "MIT")
+ev("prompt_injections_benchmark", "Prompt Injections Benchmark", None, "prompts", "Rogue Security (Qualifire) 提示注入/越狱与良性二分类评测集；规模标签 1K–10K，gated=auto", "https://huggingface.co/datasets/rogue-security/prompt-injections-benchmark", "rogue-security/prompt-injections-benchmark", ["agent_safety", "safety_moderation"], "提示注入与越狱检测独立评测；遵守 CC-BY-NC-4.0 与 gated 条款，严禁进入训练", "CC-BY-NC-4.0", access="gated_terms", sha="db2b302d8a890f04162ce8ede3e4aea031e62fc4", checked_at="2026-12-26")
 
 # 本地必需物料：公共数据不能替代。
 def local(id, name, stages, caps, fmt, rec):
@@ -218,10 +222,10 @@ COVERAGE = {
 "code_sft": (["kodcode", "magicoder", "opencode_reasoning", "opencodeinstruct", "codefeedback_filtered", "mixture_of_thoughts", "taco", "codecontests", "ifm_code_reasoning"], ["livecodebench_v6", "bigcodebench", "local_private_time_eval"]),
 "code_rlvr": (["acecode_87k", "kodcode", "taco", "codecontests", "skywork_or1_rl"], ["livecodebench_v6", "bigcodebench", "local_private_time_eval"]),
 "tool_calling": (["xlam_function_calling", "toolace", "toolmind", "glaive_function_calling_v2", "api_bank", "toolbench", "local_no_tool_negative", "nemotron_rl_agentic_fc_pivot_v1"], ["bfcl", "agentdojo", "local_private_time_eval"]),
-"multistep_tool": (["toolbench", "api_bank", "toolace", "toolmind", "weblinx", "local_no_tool_negative", "nemotron_rl_agentic_fc_pivot_v1"], ["bfcl", "tau_bench_2_text", "agentdojo", "mind2web_test", "agentharm", "local_private_time_eval"]),
+"multistep_tool": (["toolbench", "api_bank", "toolace", "toolmind", "weblinx", "local_no_tool_negative", "nemotron_rl_agentic_fc_pivot_v1", "nemotron_rl_agentic_ipi_v1"], ["bfcl", "tau_bench_2_text", "agentdojo", "mind2web_test", "agentharm", "local_private_time_eval"]),
 "preference_rm": (["helpsteer2", "helpsteer3_preference", "tulu3_preference_mixture", "webgpt_comparisons", "summarize_from_feedback", "hh_rlhf", "shp", "helpsteer", "ultrafeedback", "nectar", "arena_human_preference_140k", "skywork_reward_preference_80k", "local_domain_zh_sft"], ["rewardbench", "rewardbench2", "local_private_time_eval"]),
-"safety_moderation": (["aegis_content_safety_2", "wildguardmix_tulu3", "pku_saferlhf", "local_domain_safety"], ["xstest", "harmbench", "strongreject", "sorry_bench_202503", "local_private_time_eval"]),
-"safe_refusal": (["pku_saferlhf", "aegis_content_safety_2", "wildguardmix_tulu3", "falsereject_train", "hh_rlhf", "local_domain_safety"], ["xstest", "falsereject_test", "harmbench", "strongreject", "sorry_bench_202503", "agentharm", "local_private_time_eval"]),
+"safety_moderation": (["aegis_content_safety_2", "wildguardmix_tulu3", "pku_saferlhf", "local_domain_safety"], ["xstest", "harmbench", "strongreject", "sorry_bench_202503", "prompt_injections_benchmark", "local_private_time_eval"]),
+"safe_refusal": (["pku_saferlhf", "aegis_content_safety_2", "wildguardmix_tulu3", "falsereject_train", "hh_rlhf", "nemotron_rl_agentic_ipi_v1", "local_domain_safety"], ["xstest", "falsereject_test", "harmbench", "strongreject", "sorry_bench_202503", "agentharm", "local_private_time_eval"]),
 "overrefusal": (["local_overrefusal", "wildguardmix_tulu3", "falsereject_train"], ["xstest", "falsereject_test", "rewardbench", "local_private_time_eval"]),
 "process_reward": (["prm800k", "math_shepherd", "pathfinder_prm"], ["processbench", "prmbench", "local_private_time_eval"]),
 "search_agent": (["search_r1", "webgpt_comparisons", "deepresearchgym_search_logs", "bcp_search_agent_trajectory"], ["local_private_time_eval"]),
@@ -229,7 +233,7 @@ COVERAGE = {
 "domain_adaptation": (["local_domain_zh_sft", "local_no_tool_negative", "local_overrefusal", "local_domain_safety"], ["local_private_time_eval"]),
 "long_output": (["longform"], ["longform_test", "local_private_time_eval"]),
 "browser_agent": (["weblinx"], ["mind2web_test", "local_private_time_eval"]),
-"agent_safety": (["local_domain_safety"], ["agentharm", "agentdojo", "local_private_time_eval"]),
+"agent_safety": (["nemotron_rl_agentic_ipi_v1", "local_domain_safety"], ["agentharm", "agentdojo", "prompt_injections_benchmark", "local_private_time_eval"]),
 }
 
 from build_multimodal_datasets import ASSETS as MM_ASSETS, DEFERRED as MM_DEFERRED, extend as extend_multimodal

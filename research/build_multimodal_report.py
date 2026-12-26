@@ -42,7 +42,7 @@ modality_counts = Counter(modality for item in ASSETS for modality in item["moda
 lines = [
     "# 多模态 Base 模型后训练数据集调研与物料清单",
     "",
-    "> 快照基线：2026-11-09（2026-12-25 增补 `zebra_cot`、`audioset_audio_instructions`、`webchain_v2`）。范围是图像、视频、音频与 GUI Agent 的后训练理解、指令、偏好／奖励、RLVR、安全和独立评测；不纳入媒体生成、raw caption、特征对齐预训练或 mid-training。",
+    "> 快照基线：2026-11-09（2026-12-25～12-26 增补 `zebra_cot`、`audioset_audio_instructions`、`webchain_v2`、`llasm_audio_instructions`）。范围是图像、视频、音频与 GUI Agent 的后训练理解、指令、偏好／奖励、RLVR、安全和独立评测；不纳入媒体生成、raw caption、特征对齐预训练或 mid-training。",
     "",
     "## 1. 结论与交付边界",
     "",
@@ -121,7 +121,7 @@ lines += [
     "| 数据集／ID | 模态 | 阶段／层级 | 规模与口径 | 许可口径 | 来源 |",
     "|---|---|---|---|---|---|",
 ]
-lines += asset_rows(["voice_assistant_400k", "audioset_audio_instructions", "os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "webchain_v2", "vlguard_train", "spa_vl_train", "safe_vid_350k", "local_multimodal_sft", "local_multimodal_preference", "local_gui_action_safety"])
+lines += asset_rows(["voice_assistant_400k", "audioset_audio_instructions", "llasm_audio_instructions", "os_atlas_action_sft", "gui_odyssey_train", "android_control_train", "webchain_v2", "vlguard_train", "spa_vl_train", "safe_vid_350k", "local_multimodal_sft", "local_multimodal_preference", "local_gui_action_safety"])
 lines += [
     "",
     "VoiceAssistant 当前公开 train 为 470,054 条，不能沿用名称中的 400K；`answer_snac` 是 codec token，不等于直接提供波形。训练前固定采样率、SNAC 解码器、说话人、文本／音频 loss mask 和输出模态。[Mini-Omni 官方项目](https://github.com/gpt-omni/mini-omni)",
