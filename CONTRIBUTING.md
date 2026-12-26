@@ -18,7 +18,7 @@ python build_datasets_list.py
 python research/build_multimodal_report.py
 python research/plot_multimodal_coverage.py
 python -m unittest scripts/test_update_datasets_catalog.py -v
-python validate_datasets_list.py datasets-list.yaml --expect-total 175
+python validate_datasets_list.py datasets-list.yaml
 python validate_training_recipes.py
 python validate_ernie55_training_plan.py config/ernie55-training-plan.yaml
 python scripts/check_repository.py

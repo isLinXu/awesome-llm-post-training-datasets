@@ -31,7 +31,7 @@ config/dataset-taxonomy.yaml ───┘             │                     �
 # 从审核定义确定性重建文本＋多模态 canonical 总表
 python build_multimodal_datasets.py
 python build_datasets_list.py
-python validate_datasets_list.py datasets-list.yaml --expect-total 175
+python validate_datasets_list.py datasets-list.yaml
 
 # 刷新已收录的 Hugging Face 来源元数据，并重建分类视图
 python scripts/update_datasets_catalog.py
