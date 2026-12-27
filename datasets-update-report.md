@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-26T20:56:52Z；模式：metadata+discovery。
+> 运行时间：2026-12-27T21:28:45Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -11,23 +11,24 @@
 | 本次成功刷新 | 121 |
 | 刷新失败 | 1 |
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
-| 仅统计指标变化（`downloads`/`likes`） | 118 |
-| 本次新候选 | 2 |
-| 累计待审核候选 | 315 |
+| 仅统计指标变化（`downloads`/`likes`） | 121 |
+| 本次新候选 | 3 |
+| 累计待审核候选 | 318 |
 | 执行发现查询 | 35 |
 
 ## 实质性元数据变化
 
 _本次没有已跟踪仓库的实质性元数据变化。_
 
-_另有 118 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
+_另有 121 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
 
 ## 新发现候选（仅待审核）
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k`](https://huggingface.co/datasets/ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k) | `agent_safety` | 6.5 | pending_review |
-| [`Tamarillo/clean-prompt-injection-2026`](https://huggingface.co/datasets/Tamarillo/clean-prompt-injection-2026) | `agent_safety` | 6.5 | pending_review |
+| [`KrynexAI/KrynexAI-Math-Logic-Reasoning-55k`](https://huggingface.co/datasets/KrynexAI/KrynexAI-Math-Logic-Reasoning-55k) | `math` | 8.5 | pending_review |
+| [`KrynexAI/KrynexAI-Code-Reasoning-60k`](https://huggingface.co/datasets/KrynexAI/KrynexAI-Code-Reasoning-60k) | `code` | 7.0 | pending_review |
+| [`Buubu6457/glm53-flash-function-calling`](https://huggingface.co/datasets/Buubu6457/glm53-flash-function-calling) | `tool` | 12.5 | pending_review |
 
 ## 错误与限制
 

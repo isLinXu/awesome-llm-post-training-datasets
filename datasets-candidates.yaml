@@ -1,5 +1,5 @@
 schema_version: '1.0'
-generated_at: '2026-12-26T20:56:52Z'
+generated_at: '2026-12-27T21:28:45Z'
 policy:
   default_status: pending_review
   auto_training_allowed: false
@@ -11,12 +11,12 @@ policy:
   - 加入 datasets-list.yaml 后通过完整性校验
 candidates:
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 201
+    downloads: 202
     gated: manual
     last_modified: '2024-12-31T18:40:46.000Z'
     license: null
@@ -46,7 +46,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -61,8 +61,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/5CD-AI/Viet-Visual-Instructions
 - first_seen_at: '2026-11-11T23:29:53Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -84,7 +84,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 435
+    downloads: 467
     gated: false
     last_modified: '2026-12-05T21:51:58.000Z'
     license: mit
@@ -137,7 +137,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 46
+  seen_count: 47
   status: pending_review
   suggested_categories:
   - category: math
@@ -179,8 +179,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/96kevinli29/Multilingual-Math-Reasoning-Eval
 - first_seen_at: '2026-12-15T13:20:29Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -196,7 +196,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 125
+    downloads: 135
     gated: false
     last_modified: '2026-12-14T15:42:07.000Z'
     license: other
@@ -242,7 +242,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -260,12 +260,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/AJ-Gonzalez/reasoning-code-plus-sec-ds41-1214
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 188
+    downloads: 198
     gated: false
     last_modified: '2026-04-05T04:32:59.000Z'
     license: null
@@ -295,7 +295,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_reasoning
@@ -316,8 +316,8 @@ candidates:
   suggested_category: multimodal_reasoning
   url: https://huggingface.co/datasets/Abbyyyt/multimodal-reasoning-collection
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -329,7 +329,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 110
+    downloads: 116
     gated: false
     last_modified: '2026-12-12T08:33:09.000Z'
     license: other
@@ -368,7 +368,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -386,8 +386,8 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Abhinavy88/tripwire-prompt-injection
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -397,7 +397,7 @@ candidates:
       - visual-question-answering
       - image-to-text
     disabled: false
-    downloads: 295
+    downloads: 309
     gated: false
     last_modified: '2025-08-21T05:36:46.000Z'
     license: cc-by-4.0
@@ -436,7 +436,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -454,8 +454,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/AdaptLLM/food-visual-instructions
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -505,7 +505,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -520,8 +520,8 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-50k-Diverse
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -570,7 +570,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -585,8 +585,8 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-805k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -599,7 +599,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 114
+    downloads: 118
     gated: false
     last_modified: '2026-11-02T07:37:08.000Z'
     license: apache-2.0
@@ -631,7 +631,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -649,8 +649,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/AlmostNobody/High-Quality-Synthetic-Python-Dataset-with-Reasoning-Traces-Chain-of-Thought-for-LLM-Fine-Tuning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -662,7 +662,7 @@ candidates:
       - text-retrieval
       - question-answering
     disabled: false
-    downloads: 187
+    downloads: 186
     gated: false
     last_modified: '2026-03-10T05:28:38.000Z'
     license: apache-2.0
@@ -699,7 +699,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -723,8 +723,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-javascript
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -736,7 +736,7 @@ candidates:
       - text-retrieval
       - question-answering
     disabled: false
-    downloads: 200
+    downloads: 202
     gated: false
     last_modified: '2026-03-10T05:30:40.000Z'
     license: apache-2.0
@@ -773,7 +773,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -797,8 +797,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/AmanPriyanshu/RLVR-Env-Retrieval-Source-code-search-net-python
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -824,7 +824,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_evaluation
@@ -842,8 +842,8 @@ candidates:
   suggested_category: audio_evaluation
   url: https://huggingface.co/datasets/Anandsah007/kimi_Audio_benchmarking
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -853,7 +853,7 @@ candidates:
       - image-text-to-text
       - question-answering
     disabled: false
-    downloads: 312
+    downloads: 315
     gated: false
     last_modified: '2026-08-24T19:28:37.000Z'
     license: null
@@ -893,7 +893,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: multimodal_reasoning
@@ -929,8 +929,8 @@ candidates:
   suggested_category: multimodal_reasoning
   url: https://huggingface.co/datasets/Aquiles-ai/Kairos-Multimodal-Reasoning
 - first_seen_at: '2026-12-23T21:58:17Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -942,7 +942,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 105
+    downloads: 117
     gated: false
     last_modified: '2026-12-23T05:08:25.000Z'
     license: mit
@@ -979,7 +979,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 5
+  seen_count: 6
   status: pending_review
   suggested_categories:
   - category: math
@@ -1000,8 +1000,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/ArxhAI/math-reasoning-collection
 - first_seen_at: '2026-11-12T22:45:59Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -1010,7 +1010,7 @@ candidates:
       task_categories:
       - question-answering
     disabled: false
-    downloads: 128
+    downloads: 136
     gated: false
     last_modified: '2026-12-03T19:23:02.000Z'
     license: apache-2.0
@@ -1046,7 +1046,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: tool
@@ -1206,8 +1206,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/BeardedMonster/glaive-function-calling-v2
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -1219,7 +1219,7 @@ candidates:
       - conversational
       - text-generation
     disabled: false
-    downloads: 108
+    downloads: 129
     gated: false
     last_modified: '2026-12-19T01:47:42.000Z'
     license: mit
@@ -1258,7 +1258,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 10
+  seen_count: 11
   status: pending_review
   suggested_categories:
   - category: tool
@@ -1335,6 +1335,81 @@ candidates:
     score: 7.0
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/Bobollinix/Nemotron-RL-Agentic-SWE-Pivot-v1
+- first_seen_at: '2026-12-27T21:28:45Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: mit
+      size_categories:
+      - n<1K
+      task_categories:
+      - conversational
+    disabled: false
+    downloads: 44
+    gated: false
+    last_modified: '2026-12-27T09:37:03.000Z'
+    license: mit
+    likes: 0
+    private: false
+    repo_id: Buubu6457/glm53-flash-function-calling
+    sha: cb485eb350e40c8cad30ec1fc8d6b10aadd4e031
+    siblings_count: 0
+    tags:
+    - agents
+    - arxiv:2602.15763
+    - code
+    - format:parquet
+    - function-calling
+    - language:en
+    - library:datasets
+    - library:mlcroissant
+    - library:pandas
+    - library:polars
+    - license:mit
+    - ml-intern
+    - modality:tabular
+    - modality:text
+    - region:us
+    - size_categories:n<1K
+    - synthetic
+    - tool-use
+    url: https://huggingface.co/datasets/Buubu6457/glm53-flash-function-calling
+  queries:
+  - function calling
+  repo_id: Buubu6457/glm53-flash-function-calling
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 12.5
+  seen_count: 1
+  status: pending_review
+  suggested_categories:
+  - category: tool
+    matched:
+    - keyword: function calling
+      location: title
+      strength: strong
+    - keyword: function call
+      location: title
+      strength: medium
+    - keyword: tool use
+      location: body
+      strength: medium
+    - keyword: api
+      location: body
+      strength: medium
+    - keyword: agent
+      location: body
+      strength: weak
+    score: 12.5
+  suggested_category: tool
+  url: https://huggingface.co/datasets/Buubu6457/glm53-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
   last_counted_run: '2026-12-05T23:17:22Z'
   last_seen_at: '2026-12-05T23:17:22Z'
@@ -1666,8 +1741,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/Davd-b01/thinkingcap-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -1679,7 +1754,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 41
+    downloads: 44
     gated: false
     last_modified: '2026-11-04T06:13:48.000Z'
     license: apache-2.0
@@ -1717,7 +1792,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -1741,8 +1816,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/DuoNeural/cdm-reasoning-traces-v4
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -1754,7 +1829,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 235
+    downloads: 246
     gated: false
     last_modified: '2026-12-11T06:10:37.000Z'
     license: other
@@ -1793,7 +1868,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -1811,12 +1886,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/EastonS/conlang-reasoning-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 4346
+    downloads: 4469
     gated: false
     last_modified: '2026-12-01T18:07:42.000Z'
     license: null
@@ -1839,7 +1914,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: audio_evaluation
@@ -1875,13 +1950,13 @@ candidates:
   suggested_category: audio_evaluation
   url: https://huggingface.co/datasets/Elfsong/musicai-background-music-audio-llm-benchmark
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
     disabled: false
-    downloads: 114
+    downloads: 117
     gated: false
     last_modified: '2026-12-06T12:18:35.000Z'
     license: apache-2.0
@@ -1908,7 +1983,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: tool
@@ -1977,8 +2052,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/Entity-27th/odin-c1-code-reasoning-mix
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -1988,7 +2063,7 @@ candidates:
       size_categories:
       - n<1K
     disabled: false
-    downloads: 113
+    downloads: 118
     gated: false
     last_modified: '2026-08-27T21:44:01.000Z'
     license: cc-by-nc-4.0
@@ -2018,7 +2093,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_browser
@@ -2033,15 +2108,15 @@ candidates:
   suggested_category: agent_browser
   url: https://huggingface.co/datasets/EvaNing123/Execution-Time-Warnings-for-Web-Agents
 - first_seen_at: '2026-12-17T21:17:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       pretty_name: Claude Code Opus 5.5 — Reasoning Summaries
       task_categories:
       - text-generation
     disabled: false
-    downloads: 245
+    downloads: 278
     gated: false
     last_modified: '2026-12-17T14:01:08.000Z'
     license: null
@@ -2089,7 +2164,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -2222,13 +2297,13 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/FranckAbgrall/glm53-flash-function-calling
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
     disabled: false
-    downloads: 78
+    downloads: 66
     gated: false
     last_modified: '2026-11-27T21:57:53.000Z'
     license: apache-2.0
@@ -2254,7 +2329,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_evaluation
@@ -2272,8 +2347,8 @@ candidates:
   suggested_category: audio_evaluation
   url: https://huggingface.co/datasets/GarethBrownora/geology-image-audio-benchmark-2023
 - first_seen_at: '2026-11-14T21:33:04Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -2287,7 +2362,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 213
+    downloads: 214
     gated: false
     last_modified: '2026-11-14T02:41:57.000Z'
     license: mit
@@ -2330,7 +2405,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 43
+  seen_count: 44
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -2360,8 +2435,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/HYUKI5/JetBrains-Research__agent-trajectories-swe-bench-test-minus-verified
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: mit
@@ -2408,7 +2483,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 41
+  seen_count: 42
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -2503,8 +2578,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/NousResearch__hermes-function-calling-v1
 - first_seen_at: '2026-11-11T23:29:53Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: mit
@@ -2512,7 +2587,7 @@ candidates:
       source_datasets:
       - SWE-Factory/DeepSWE-Agent-Kimi-K2-Trajectories-2.8K
     disabled: false
-    downloads: 113
+    downloads: 111
     gated: false
     last_modified: '2026-11-12T07:12:50.000Z'
     license: mit
@@ -2551,7 +2626,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 46
+  seen_count: 47
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -2705,8 +2780,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/HYUKI5/gorilla-llm__Berkeley-Function-Calling-Leaderboard
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -2720,7 +2795,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 259
+    downloads: 256
     gated: false
     last_modified: '2026-11-16T11:38:50.000Z'
     license: apache-2.0
@@ -2763,7 +2838,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 41
+  seen_count: 42
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -2926,8 +3001,8 @@ candidates:
   suggested_category: preference
   url: https://huggingface.co/datasets/HYUKI5/lmsys__lmsys-arena-human-preference-55k
 - first_seen_at: '2026-11-17T00:50:45Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
@@ -2937,7 +3012,7 @@ candidates:
       source_datasets:
       - nebius/SWE-agent-trajectories
     disabled: false
-    downloads: 149
+    downloads: 147
     gated: false
     last_modified: '2026-11-16T11:08:06.000Z'
     license: cc-by-4.0
@@ -2976,7 +3051,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 41
+  seen_count: 42
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -3115,8 +3190,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Hemgg/non-math-reasoning-1m
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3127,7 +3202,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 1524
+    downloads: 1620
     gated: false
     last_modified: '2026-12-09T19:15:49.000Z'
     license: other
@@ -3166,7 +3241,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -3181,8 +3256,8 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Horizon-Labs/prompt-injection-eval-suite
 - first_seen_at: '2026-11-22T22:30:27Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3192,7 +3267,7 @@ candidates:
       size_categories:
       - n<1K
     disabled: false
-    downloads: 86
+    downloads: 84
     gated: false
     last_modified: '2026-11-22T21:52:01.000Z'
     license: apache-2.0
@@ -3231,7 +3306,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.0
-  seen_count: 35
+  seen_count: 36
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -3305,12 +3380,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Ilia2003Mah/open-math-reasoning-cot-clean-v2
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 22
+    downloads: 24
     gated: false
     last_modified: '2025-08-25T14:59:12.000Z'
     license: null
@@ -3339,7 +3414,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: safety
@@ -3354,8 +3429,8 @@ candidates:
   suggested_category: safety
   url: https://huggingface.co/datasets/Jammies-io/safety-refusal
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3367,7 +3442,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 119
+    downloads: 122
     gated: false
     last_modified: '2026-12-15T12:23:18.000Z'
     license: mit
@@ -3397,7 +3472,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -3409,13 +3484,13 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Javad787/prompt-injection-samples
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc
     disabled: false
-    downloads: 961
+    downloads: 971
     gated: false
     last_modified: '2026-12-08T09:18:48.000Z'
     license: cc
@@ -3443,7 +3518,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -3454,9 +3529,9 @@ candidates:
     score: 6.0
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/KarmanyaSinghRaizada/prompt_injection
-- first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+- first_seen_at: '2026-12-27T21:28:45Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3468,7 +3543,154 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 233
+    downloads: 0
+    gated: false
+    last_modified: '2026-12-27T16:11:51.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: KrynexAI/KrynexAI-Code-Reasoning-60k
+    sha: 1acff0c1ce7eec413a6b73c5445767beb74d9a4f
+    siblings_count: 0
+    tags:
+    - bash
+    - code
+    - instruction-tuning
+    - javascript
+    - language:en
+    - license:cc-by-4.0
+    - python
+    - reasoning
+    - region:us
+    - size_categories:10K<n<100K
+    - sql
+    - synthetic
+    - task_categories:text-generation
+    url: https://huggingface.co/datasets/KrynexAI/KrynexAI-Code-Reasoning-60k
+  queries:
+  - code reasoning
+  repo_id: KrynexAI/KrynexAI-Code-Reasoning-60k
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 7.0
+  seen_count: 1
+  status: pending_review
+  suggested_categories:
+  - category: code
+    matched:
+    - keyword: code reasoning
+      location: title
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 7.0
+  suggested_category: code
+  url: https://huggingface.co/datasets/KrynexAI/KrynexAI-Code-Reasoning-60k
+- first_seen_at: '2026-12-27T21:28:45Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      pretty_name: KrynexAI Math and Logic Reasoning 55k
+      size_categories:
+      - 10K<n<100K
+      task_categories:
+      - text-generation
+      - question-answering
+    disabled: false
+    downloads: 0
+    gated: false
+    last_modified: '2026-12-27T16:13:02.000Z'
+    license: cc-by-4.0
+    likes: 0
+    private: false
+    repo_id: KrynexAI/KrynexAI-Math-Logic-Reasoning-55k
+    sha: 6c2eb3b746a5d046121aef187c7e10e2a8ff8e29
+    siblings_count: 0
+    tags:
+    - chain-of-thought
+    - format:json
+    - language:en
+    - library:dask
+    - library:datasets
+    - library:mlcroissant
+    - library:polars
+    - license:cc-by-4.0
+    - logic
+    - math
+    - modality:tabular
+    - modality:text
+    - probability
+    - reasoning
+    - region:us
+    - size_categories:10K<n<100K
+    - synthetic
+    - task_categories:question-answering
+    - task_categories:text-generation
+    - word-problems
+    url: https://huggingface.co/datasets/KrynexAI/KrynexAI-Math-Logic-Reasoning-55k
+  queries:
+  - math reasoning
+  repo_id: KrynexAI/KrynexAI-Math-Logic-Reasoning-55k
+  review:
+    decontaminated: false
+    license_approved: false
+    modality_confirmed: false
+    revision_pinned: false
+    sample_inspected: false
+  score: 8.5
+  seen_count: 1
+  status: pending_review
+  suggested_categories:
+  - category: math
+    matched:
+    - keyword: math reasoning
+      location: body
+      strength: strong
+    - keyword: math
+      location: title
+      strength: medium
+    - keyword: solution
+      location: body
+      strength: medium
+    - keyword: reasoning
+      location: title
+      strength: weak
+    score: 8.5
+  - category: reasoning
+    matched:
+    - keyword: chain of thought
+      location: body
+      strength: strong
+    - keyword: reasoning
+      location: title
+      strength: medium
+    score: 6.0
+  suggested_category: math
+  url: https://huggingface.co/datasets/KrynexAI/KrynexAI-Math-Logic-Reasoning-55k
+- first_seen_at: '2026-12-11T08:33:44Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
+  metadata:
+    card_data:
+      language:
+      - en
+      license: cc-by-4.0
+      pretty_name: Krynex CodeReasoning 60k
+      size_categories:
+      - 10K<n<100K
+      task_categories:
+      - text-generation
+    disabled: false
+    downloads: 239
     gated: false
     last_modified: '2026-12-10T15:13:29.000Z'
     license: cc-by-4.0
@@ -3502,7 +3724,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: code
@@ -3517,8 +3739,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/KrynexLabs/KrynexAI-Code-Reasoning-60k
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3531,7 +3753,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 223
+    downloads: 245
     gated: false
     last_modified: '2026-12-11T07:57:36.000Z'
     license: cc-by-4.0
@@ -3572,7 +3794,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 8.5
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: math
@@ -3677,15 +3899,15 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/Lab-MSP/comparative-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
       task_categories:
       - text-generation
     disabled: false
-    downloads: 1618
+    downloads: 1512
     gated: false
     last_modified: '2026-09-18T12:20:45.000Z'
     license: apache-2.0
@@ -3721,7 +3943,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: code
@@ -3796,14 +4018,14 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/Lucien-shark/Linny-Code-Reasoning-Shrunken
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
       pretty_name: 'A11yBridge: Accessibility Defects and Web Agents'
     disabled: false
-    downloads: 246
+    downloads: 256
     gated: false
     last_modified: '2026-12-24T12:25:39.000Z'
     license: cc-by-4.0
@@ -3829,7 +4051,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_browser
@@ -3962,8 +4184,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MaksKroha/capgemini-deepseek-math-reasoning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -3976,7 +4198,7 @@ candidates:
       - question-answering
       - text-generation
     disabled: false
-    downloads: 1260
+    downloads: 1303
     gated: false
     last_modified: '2026-10-27T18:12:49.000Z'
     license: apache-2.0
@@ -4016,7 +4238,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -4034,8 +4256,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/MarshootLab/beam-verified-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4044,7 +4266,7 @@ candidates:
       source_datasets:
       - clyu/math_rlvr_filtered
     disabled: false
-    downloads: 441
+    downloads: 445
     gated: false
     last_modified: '2026-11-04T08:55:45.000Z'
     license: null
@@ -4081,7 +4303,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -4117,8 +4339,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/MatouK98/math_rlvr_filtered_audited
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4130,7 +4352,7 @@ candidates:
       - text-ranking
       - reinforcement-learning
     disabled: false
-    downloads: 266
+    downloads: 259
     gated: false
     last_modified: '2026-10-20T08:17:27.000Z'
     license: other
@@ -4172,7 +4394,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: safety
@@ -4243,8 +4465,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/MiaKim/math-rlvr-mini-sa-smollm2-0.4b-v3
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -4270,7 +4492,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -4288,8 +4510,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/Mincroft/search-agent-sec-train-data
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4299,7 +4521,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 300
+    downloads: 308
     gated: false
     last_modified: '2026-11-30T21:12:53.000Z'
     license: null
@@ -4335,7 +4557,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 14.5
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: math
@@ -4359,8 +4581,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MrDomirr/Math-Reasoning-RU-EN-10K
 - first_seen_at: '2026-11-29T23:11:08Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4373,7 +4595,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 361
+    downloads: 362
     gated: false
     last_modified: '2026-11-30T08:02:25.000Z'
     license: cc-by-4.0
@@ -4407,7 +4629,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 28
+  seen_count: 29
   status: pending_review
   suggested_categories:
   - category: math
@@ -4434,12 +4656,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/MrDomirr/math-reasoning-ru-en
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 183
+    downloads: 184
     gated: false
     last_modified: '2026-12-02T00:33:39.000Z'
     license: null
@@ -4461,7 +4683,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 26
+  seen_count: 27
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -4544,8 +4766,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Offlin33er/glm-5.3-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4555,7 +4777,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 76558
+    downloads: 74240
     gated: false
     last_modified: '2026-11-05T05:14:30.000Z'
     license: other
@@ -4598,7 +4820,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: long_context
@@ -4613,12 +4835,12 @@ candidates:
   suggested_category: long_context
   url: https://huggingface.co/datasets/OpenFormosa/barbet-long-context-sft
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 78
+    downloads: 67
     gated: false
     last_modified: '2026-07-09T21:56:02.000Z'
     license: null
@@ -4640,7 +4862,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -4652,8 +4874,8 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/PRHW/loom-benchmark-swe-bench-multimodal
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4662,7 +4884,7 @@ candidates:
       size_categories:
       - 100K<n<1M
     disabled: false
-    downloads: 99
+    downloads: 107
     gated: false
     last_modified: '2026-12-13T17:39:54.000Z'
     license: cc-by-4.0
@@ -4692,7 +4914,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -4759,8 +4981,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Phettae/function-tool-calling-claude
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
@@ -4768,7 +4990,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 731
+    downloads: 786
     gated: false
     last_modified: '2026-12-26T05:19:04.000Z'
     license: apache-2.0
@@ -4809,7 +5031,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 15
+  seen_count: 16
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -4848,8 +5070,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/PlumbDataset/plumb-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4861,7 +5083,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 26
+    downloads: 28
     gated: auto
     last_modified: '2026-09-11T15:28:53.000Z'
     license: apache-2.0
@@ -4898,7 +5120,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -4919,8 +5141,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-code-synth-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -4932,7 +5154,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 69
+    downloads: 68
     gated: auto
     last_modified: '2026-09-11T15:29:06.000Z'
     license: apache-2.0
@@ -4970,7 +5192,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -4988,8 +5210,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-rlvr
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5002,7 +5224,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 138
+    downloads: 133
     gated: auto
     last_modified: '2026-09-11T15:29:07.000Z'
     license: apache-2.0
@@ -5041,7 +5263,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -5062,8 +5284,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5075,7 +5297,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 45
+    downloads: 40
     gated: auto
     last_modified: '2026-09-11T15:29:08.000Z'
     license: apache-2.0
@@ -5113,7 +5335,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -5134,8 +5356,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-instruction-following-synth-sft-think
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5178,7 +5400,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -5196,8 +5418,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/PoSTMEDIA/rosetta-ko-math-synth-rlvr
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5210,7 +5432,7 @@ candidates:
       - te
       license: apache-2.0
     disabled: false
-    downloads: 473
+    downloads: 492
     gated: false
     last_modified: '2025-10-29T13:50:08.000Z'
     license: apache-2.0
@@ -5247,7 +5469,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -5280,8 +5502,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/Prarabdha/indian-legal-supervised-fine-tuning-data
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5294,7 +5516,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 705
+    downloads: 703
     gated: false
     last_modified: '2026-11-02T01:29:15.000Z'
     license: cc-by-4.0
@@ -5335,7 +5557,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -5359,8 +5581,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/ProCreations/Beam-Reasoning-Traces
 - first_seen_at: '2026-12-16T08:05:05Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5373,7 +5595,7 @@ candidates:
       - question-answering
       - text-generation
     disabled: false
-    downloads: 157
+    downloads: 163
     gated: false
     last_modified: '2026-12-15T21:59:06.000Z'
     license: apache-2.0
@@ -5459,7 +5681,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 14.5
-  seen_count: 13
+  seen_count: 14
   status: pending_review
   suggested_categories:
   - category: tool
@@ -5504,8 +5726,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/PrometheusML1256/hermes-function-calling-v1-curated
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -5516,7 +5738,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 57
+    downloads: 69
     gated: false
     last_modified: '2026-12-20T06:13:50.000Z'
     license: apache-2.0
@@ -5556,7 +5778,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -5571,8 +5793,8 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/PythonFantasyWorld/Prompt-injection-dataset
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
@@ -5618,7 +5840,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -5642,13 +5864,13 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/Raftico/instructional-dialogues-multilingual
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
     disabled: false
-    downloads: 39
+    downloads: 34
     gated: false
     last_modified: '2026-11-24T19:44:15.000Z'
     license: cc-by-4.0
@@ -5674,7 +5896,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_evaluation
@@ -5692,13 +5914,13 @@ candidates:
   suggested_category: audio_evaluation
   url: https://huggingface.co/datasets/Rohitiyerpan/charts-image-audio-benchmark
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: mit
     disabled: false
-    downloads: 36
+    downloads: 29
     gated: false
     last_modified: '2026-11-26T07:19:23.000Z'
     license: mit
@@ -5724,7 +5946,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_evaluation
@@ -5954,12 +6176,12 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/SPAISS6F1/spai-ss6-corpus-thai-instruction-sft-suraponn
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 656
+    downloads: 741
     gated: false
     last_modified: '2026-12-24T13:22:37.000Z'
     license: null
@@ -5989,7 +6211,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: math
@@ -6010,8 +6232,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/SZLHOLDINGS/ancient-math-reasoning-sft-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -6024,7 +6246,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 222
+    downloads: 241
     gated: false
     last_modified: '2026-10-30T19:10:54.000Z'
     license: apache-2.0
@@ -6065,7 +6287,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -6083,12 +6305,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/SalutefaceAAC/chain-of-thought-reasoning-traces
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 183
+    downloads: 189
     gated: false
     last_modified: '2026-12-05T17:57:52.000Z'
     license: null
@@ -6118,7 +6340,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: math
@@ -6136,12 +6358,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-distillation-data
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 484
+    downloads: 495
     gated: false
     last_modified: '2026-12-08T15:22:45.000Z'
     license: null
@@ -6163,7 +6385,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: math
@@ -6181,12 +6403,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-eval-results
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 166
+    downloads: 171
     gated: false
     last_modified: '2026-12-05T21:33:34.000Z'
     license: null
@@ -6209,7 +6431,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: math
@@ -6227,8 +6449,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Samreth/math-reasoning-teacher-traces-v3
 - first_seen_at: '2026-11-24T03:21:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -6240,7 +6462,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 71
+    downloads: 72
     gated: false
     last_modified: '2026-11-24T03:20:48.000Z'
     license: mit
@@ -6282,7 +6504,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 34
+  seen_count: 35
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -6375,45 +6597,87 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/Sergiogpn/glm5.3-flash-function-calling
 - first_seen_at: '2026-12-26T20:56:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
       - en
+      - ur
+      - hi
+      - bn
+      - ar
+      - zh
+      - ja
+      - ko
+      - ru
+      - uk
+      - tr
+      - id
+      - es
+      - fr
+      - pt
+      - de
+      - it
+      - ro
+      - sv
+      - fi
       - multilingual
+      pretty_name: SentinelMesh Multilingual Prompt Injection Dataset (500K)
       size_categories:
       - 100K<n<1M
       task_categories:
       - text-classification
     disabled: false
-    downloads: 0
+    downloads: 57
     gated: false
-    last_modified: '2026-12-26T20:43:53.000Z'
+    last_modified: '2026-12-27T05:31:22.000Z'
     license: null
     likes: 0
     private: false
     repo_id: ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k
-    sha: f75d71316a11b2aa3849def5060aa4915a3e5998
+    sha: cdba409dcfb3dac70fa7b39a6d1afb9836e950e5
     siblings_count: 0
     tags:
     - ai-safety
     - format:csv
     - guardrail
     - jailbreak
+    - language:ar
+    - language:bn
+    - language:de
     - language:en
+    - language:es
+    - language:fi
+    - language:fr
+    - language:hi
+    - language:id
+    - language:it
+    - language:ja
+    - language:ko
     - language:multilingual
+    - language:pt
+    - language:ro
+    - language:ru
+    - language:sv
+    - language:tr
+    - language:uk
+    - language:ur
+    - language:zh
     - library:datasets
     - library:mlcroissant
     - library:pandas
     - library:polars
     - llm-security
     - modality:text
+    - multilingual
     - prompt-injection
     - region:us
+    - roman-urdu
     - sentinelmesh
     - size_categories:100K<n<1M
     - task_categories:text-classification
+    - urdu
     url: https://huggingface.co/datasets/ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k
   queries:
   - prompt injection
@@ -6424,8 +6688,8 @@ candidates:
     modality_confirmed: false
     revision_pinned: false
     sample_inspected: false
-  score: 6.5
-  seen_count: 1
+  score: 7.0
+  seen_count: 2
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -6433,15 +6697,18 @@ candidates:
     - keyword: prompt injection
       location: title
       strength: strong
+    - keyword: agent
+      location: body
+      strength: weak
     - keyword: safety
       location: body
       strength: weak
-    score: 6.5
+    score: 7.0
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -6454,7 +6721,7 @@ candidates:
       - robotics
       - image-text-to-text
     disabled: false
-    downloads: 11092
+    downloads: 10578
     gated: auto
     last_modified: '2026-11-23T10:22:18.000Z'
     license: cc-by-nc-4.0
@@ -6496,7 +6763,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 8.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_browser
@@ -6514,8 +6781,8 @@ candidates:
   suggested_category: agent_browser
   url: https://huggingface.co/datasets/SleshAI/web-agent-trajectories-sample
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -6531,7 +6798,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 124
+    downloads: 125
     gated: false
     last_modified: '2026-01-14T11:27:09.000Z'
     license: apache-2.0
@@ -6579,7 +6846,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -6833,8 +7100,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-currency-exchange
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -6888,7 +7155,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: tool
@@ -8176,8 +8443,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-video-queue
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -8231,7 +8498,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: tool
@@ -8255,12 +8522,12 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/SoniciumQuantumLab/function-calling-vpn-service
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 125
+    downloads: 128
     gated: false
     last_modified: '2026-11-13T15:21:22.000Z'
     license: null
@@ -8290,7 +8557,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -8308,8 +8575,8 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/Stralb/adversarial-swe-agents
 - first_seen_at: '2026-12-26T20:56:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -8320,7 +8587,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 0
+    downloads: 46
     gated: false
     last_modified: '2026-12-26T13:51:54.000Z'
     license: apache-2.0
@@ -8360,7 +8627,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 1
+  seen_count: 2
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -8375,12 +8642,12 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/Tamarillo/clean-prompt-injection-2026
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 63
+    downloads: 65
     gated: manual
     last_modified: '2025-05-12T16:30:00.000Z'
     license: null
@@ -8410,7 +8677,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -8431,12 +8698,12 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/ThanThoai9x/multilingual-instruction-emotion-voice
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 67
+    downloads: 73
     gated: false
     last_modified: '2026-12-07T20:20:41.000Z'
     license: null
@@ -8465,7 +8732,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 21
+  seen_count: 22
   status: pending_review
   suggested_categories:
   - category: tool
@@ -8557,12 +8824,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/Uunan/turkish-math-reasoning
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 108
+    downloads: 122
     gated: false
     last_modified: '2025-07-21T08:04:36.000Z'
     license: null
@@ -8592,7 +8859,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_reasoning
@@ -8667,12 +8934,12 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/Zhaoming213/SupervisedFine-Tuning-unrestricted
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 33
+    downloads: 32
     gated: false
     last_modified: '2024-12-27T05:49:32.000Z'
     license: null
@@ -8701,7 +8968,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -8836,8 +9103,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/ai4he/procedural-math-reasoning-robustness
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -8852,7 +9119,7 @@ candidates:
       - text-classification
       - text-generation
     disabled: false
-    downloads: 187
+    downloads: 192
     gated: false
     last_modified: '2026-12-08T05:59:34.000Z'
     license: other
@@ -8897,7 +9164,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: safety
@@ -8924,8 +9191,8 @@ candidates:
   suggested_category: safety
   url: https://huggingface.co/datasets/aisyahrevolab/multilingual-prompt-injection-safety-eval
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -8936,7 +9203,7 @@ candidates:
       - question-answering
       - feature-extraction
     disabled: false
-    downloads: 139
+    downloads: 146
     gated: false
     last_modified: '2026-12-13T15:10:18.000Z'
     license: apache-2.0
@@ -8974,7 +9241,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 15
+  seen_count: 16
   status: pending_review
   suggested_categories:
   - category: tool
@@ -9065,8 +9332,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/amphora/math-intuition-reasoning-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -9079,7 +9346,7 @@ candidates:
       - te
       license: apache-2.0
     disabled: false
-    downloads: 105
+    downloads: 91
     gated: false
     last_modified: '2025-12-21T17:14:16.000Z'
     license: apache-2.0
@@ -9116,7 +9383,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -9149,13 +9416,13 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/antonhome/indian-legal-supervised-fine-tuning-data
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
     disabled: false
-    downloads: 118
+    downloads: 119
     gated: false
     last_modified: '2026-09-23T11:59:01.000Z'
     license: cc-by-4.0
@@ -9190,7 +9457,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -9350,8 +9617,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/ar0cket1/qwen3-30b-a3b-base-reasoning-sft-nemotron-math-v4-cot4k12k-500m-supervised
 - first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -9365,7 +9632,7 @@ candidates:
       - reinforcement-learning
       - other
     disabled: false
-    downloads: 862
+    downloads: 863
     gated: false
     last_modified: '2026-11-28T19:34:18.000Z'
     license: cc-by-4.0
@@ -9409,7 +9676,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 29
+  seen_count: 30
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -9427,8 +9694,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/aungkomyint/reasoning-traces-puzzles
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -9438,7 +9705,7 @@ candidates:
       - text-classification
       - reinforcement-learning
     disabled: false
-    downloads: 65
+    downloads: 68
     gated: false
     last_modified: '2026-12-18T18:37:25.000Z'
     license: apache-2.0
@@ -9477,7 +9744,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.5
-  seen_count: 10
+  seen_count: 11
   status: pending_review
   suggested_categories:
   - category: preference
@@ -9664,12 +9931,12 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/beatsprom/ai-code-generation-swe-agents-2026
 - first_seen_at: '2026-12-09T02:42:26Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 89
+    downloads: 94
     gated: false
     last_modified: '2026-12-08T18:58:09.000Z'
     license: null
@@ -9698,7 +9965,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 20
+  seen_count: 21
   status: pending_review
   suggested_categories:
   - category: math
@@ -9719,8 +9986,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/benzoin16/jee-main-math-reasoning-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -9753,7 +10020,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -9774,8 +10041,8 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/bhavyagoyal-lexsi/slaab-finance-multilingual-instruction-splits
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -9787,7 +10054,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 141
+    downloads: 148
     gated: false
     last_modified: '2026-08-24T06:46:14.000Z'
     license: apache-2.0
@@ -9830,7 +10097,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 17.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -9857,8 +10124,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/birgermoell/oellm-code-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -9893,7 +10160,7 @@ candidates:
       task_categories:
       - question-answering
     disabled: false
-    downloads: 153
+    downloads: 161
     gated: false
     last_modified: '2026-08-21T07:10:39.000Z'
     license: apache-2.0
@@ -9956,7 +10223,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 16.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10001,8 +10268,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/birgermoell/oellm-math-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -10013,7 +10280,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 166
+    downloads: 170
     gated: false
     last_modified: '2026-11-17T23:30:43.000Z'
     license: cc-by-4.0
@@ -10051,7 +10318,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: code
@@ -10069,8 +10336,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/bunnycore/code-reasoning-distillation
 - first_seen_at: '2026-11-24T03:21:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -10082,7 +10349,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 128
+    downloads: 141
     gated: false
     last_modified: '2026-12-03T22:16:37.000Z'
     license: mit
@@ -10120,7 +10387,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 31
+  seen_count: 32
   status: pending_review
   suggested_categories:
   - category: tool
@@ -10212,8 +10479,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/closestfriend/glm-5.3-flash-function-calling
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -10224,7 +10491,7 @@ candidates:
       task_categories:
       - question-answering
     disabled: false
-    downloads: 601
+    downloads: 716
     gated: false
     last_modified: '2026-10-25T04:29:03.000Z'
     license: other
@@ -10261,7 +10528,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10297,8 +10564,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/clyu/math_rlvr_filtered
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -10310,7 +10577,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 103
+    downloads: 101
     gated: false
     last_modified: '2026-10-15T05:58:03.000Z'
     license: other
@@ -10342,7 +10609,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10369,8 +10636,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini
 - first_seen_at: '2026-11-13T22:41:41Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -10382,7 +10649,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 99
+    downloads: 105
     gated: false
     last_modified: '2026-08-15T18:51:52.000Z'
     license: other
@@ -10414,7 +10681,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 44
+  seen_count: 45
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10432,12 +10699,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-llama3-3.2b
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 189
+    downloads: 196
     gated: false
     last_modified: '2026-09-12T09:50:41.000Z'
     license: null
@@ -10466,7 +10733,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10484,12 +10751,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 172
+    downloads: 204
     gated: false
     last_modified: '2026-09-12T09:52:45.000Z'
     license: null
@@ -10518,7 +10785,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10536,12 +10803,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 163
+    downloads: 167
     gated: false
     last_modified: '2026-09-12T09:54:18.000Z'
     license: null
@@ -10570,7 +10837,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10588,12 +10855,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.1b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 175
+    downloads: 182
     gated: false
     last_modified: '2026-09-11T10:40:43.000Z'
     license: null
@@ -10622,7 +10889,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10640,12 +10907,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 277
+    downloads: 276
     gated: false
     last_modified: '2026-09-11T10:42:54.000Z'
     license: null
@@ -10674,7 +10941,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10692,12 +10959,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 295
+    downloads: 272
     gated: false
     last_modified: '2026-09-11T10:44:29.000Z'
     license: null
@@ -10726,7 +10993,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10744,12 +11011,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-0.4b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 173
+    downloads: 188
     gated: false
     last_modified: '2026-09-17T14:22:13.000Z'
     license: null
@@ -10778,7 +11045,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10796,12 +11063,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v0
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 227
+    downloads: 244
     gated: false
     last_modified: '2026-09-17T14:24:02.000Z'
     license: null
@@ -10830,7 +11097,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10848,12 +11115,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 113
+    downloads: 125
     gated: false
     last_modified: '2026-09-17T14:26:22.000Z'
     license: null
@@ -10882,7 +11149,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10900,12 +11167,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-sa-smollm2-1.7b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 172
+    downloads: 162
     gated: false
     last_modified: '2026-09-03T09:13:16.000Z'
     license: null
@@ -10934,7 +11201,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -10952,12 +11219,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.1b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 110
+    downloads: 123
     gated: false
     last_modified: '2026-09-03T09:13:20.000Z'
     license: null
@@ -10986,7 +11253,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -11004,12 +11271,12 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/cs-giung/math-rlvr-mini-smollm2-0.4b-v2
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 148
+    downloads: 162
     gated: false
     last_modified: '2026-09-04T08:51:26.000Z'
     license: null
@@ -11038,7 +11305,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -11164,8 +11431,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/damjanovskia/open-code-reasoning-selected
 - first_seen_at: '2026-12-01T07:46:15Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -11174,7 +11441,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 326
+    downloads: 352
     gated: false
     last_modified: '2026-12-02T10:29:37.000Z'
     license: openmdw-1.1
@@ -11206,7 +11473,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 27
+  seen_count: 28
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -11221,8 +11488,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/dawidmajewski/Nemotron-SFT-Instruction-Following-Chat-v4-Polish
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -11235,7 +11502,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 94
+    downloads: 97
     gated: manual
     last_modified: '2026-11-06T07:01:54.000Z'
     license: cc-by-4.0
@@ -11266,7 +11533,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -11284,12 +11551,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/djroytburg/legible-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 84
+    downloads: 80
     gated: false
     last_modified: '2023-06-23T08:39:57.000Z'
     license: null
@@ -11311,7 +11578,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: chinese
@@ -11329,8 +11596,8 @@ candidates:
   suggested_category: chinese
   url: https://huggingface.co/datasets/dkqkxx/chinese_instruction_sample
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
@@ -11338,7 +11605,7 @@ candidates:
       task_categories:
       - other
     disabled: false
-    downloads: 28
+    downloads: 29
     gated: false
     last_modified: '2026-08-17T05:18:12.000Z'
     license: other
@@ -11367,7 +11634,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -11385,12 +11652,12 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/dlab-cmu/agent-guided-graph-search
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 256
+    downloads: 324
     gated: false
     last_modified: '2024-05-14T14:18:19.000Z'
     license: null
@@ -11419,7 +11686,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: code
@@ -11604,13 +11871,13 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/elpillin/local-llm-function-calling-json-sample
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 69
+    downloads: 74
     gated: false
     last_modified: '2026-12-05T08:40:40.000Z'
     license: cc-by-nc-4.0
@@ -11645,7 +11912,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: code
@@ -11660,13 +11927,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_integer_overflow_bitshift_guard_teaser
 - first_seen_at: '2026-12-04T23:56:58Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 82
+    downloads: 83
     gated: false
     last_modified: '2026-12-04T15:15:23.000Z'
     license: cc-by-nc-4.0
@@ -11701,7 +11968,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 24
+  seen_count: 25
   status: pending_review
   suggested_categories:
   - category: code
@@ -11716,8 +11983,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_mutable_default_arg_guard_teaser
 - first_seen_at: '2026-11-28T22:49:52Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
@@ -11757,7 +12024,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 29
+  seen_count: 30
   status: pending_review
   suggested_categories:
   - category: code
@@ -11772,13 +12039,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_loop_bound_guard_teaser
 - first_seen_at: '2026-12-06T23:25:38Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 63
+    downloads: 64
     gated: false
     last_modified: '2026-12-06T07:01:25.000Z'
     license: cc-by-nc-4.0
@@ -11813,7 +12080,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 22
+  seen_count: 23
   status: pending_review
   suggested_categories:
   - category: code
@@ -11828,13 +12095,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_off_by_one_slice_bounds_guard_teaser
 - first_seen_at: '2026-12-15T13:20:29Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 98
+    downloads: 104
     gated: false
     last_modified: '2026-12-15T07:04:22.000Z'
     license: cc-by-nc-4.0
@@ -11869,7 +12136,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 14
+  seen_count: 15
   status: pending_review
   suggested_categories:
   - category: code
@@ -11884,13 +12151,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_dict_iteration_mut_teaser
 - first_seen_at: '2026-12-13T06:53:18Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 147
+    downloads: 157
     gated: false
     last_modified: '2026-12-12T10:57:03.000Z'
     license: cc-by-nc-4.0
@@ -11925,7 +12192,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 16
+  seen_count: 17
   status: pending_review
   suggested_categories:
   - category: code
@@ -11940,13 +12207,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_float_equality_guard_teaser
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 97
+    downloads: 103
     gated: false
     last_modified: '2026-12-07T07:18:15.000Z'
     license: cc-by-nc-4.0
@@ -11981,7 +12248,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 21
+  seen_count: 22
   status: pending_review
   suggested_categories:
   - category: code
@@ -11996,13 +12263,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_generator_exhaust_guard_teaser
 - first_seen_at: '2026-12-16T08:05:05Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 93
+    downloads: 99
     gated: false
     last_modified: '2026-12-16T05:09:52.000Z'
     license: cc-by-nc-4.0
@@ -12037,7 +12304,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 13
+  seen_count: 14
   status: pending_review
   suggested_categories:
   - category: code
@@ -12052,13 +12319,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_is_vs_eq_interning_teaser
 - first_seen_at: '2026-12-08T05:42:05Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 138
+    downloads: 144
     gated: false
     last_modified: '2026-12-08T04:23:56.000Z'
     license: cc-by-nc-4.0
@@ -12093,7 +12360,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 21
+  seen_count: 22
   status: pending_review
   suggested_categories:
   - category: code
@@ -12108,13 +12375,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_late_binding_closure_guard_teaser
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-4.0
     disabled: false
-    downloads: 92
+    downloads: 101
     gated: false
     last_modified: '2026-12-13T14:50:34.000Z'
     license: cc-by-nc-4.0
@@ -12149,7 +12416,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 15
+  seen_count: 16
   status: pending_review
   suggested_categories:
   - category: code
@@ -12164,8 +12431,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/emgena/code_reasoning_python_shallow_copy_mutation_teaser
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -12176,7 +12443,7 @@ candidates:
       size_categories:
       - n<1K
     disabled: false
-    downloads: 84
+    downloads: 90
     gated: false
     last_modified: '2026-11-21T08:18:22.000Z'
     license: cc-by-nc-4.0
@@ -12215,7 +12482,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: process_reward
@@ -12233,8 +12500,8 @@ candidates:
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/emgena_r1_prm_process_reward_verifier_mcp_teaser
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -12245,7 +12512,7 @@ candidates:
       size_categories:
       - n<1K
     disabled: false
-    downloads: 61
+    downloads: 65
     gated: false
     last_modified: '2026-11-21T09:02:17.000Z'
     license: cc-by-nc-4.0
@@ -12284,7 +12551,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: process_reward
@@ -12299,8 +12566,8 @@ candidates:
   suggested_category: process_reward
   url: https://huggingface.co/datasets/emgena/prm_process_reward_step_anomaly_healer_teaser
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -12312,7 +12579,7 @@ candidates:
       task_categories:
       - tabular-classification
     disabled: false
-    downloads: 150
+    downloads: 157
     gated: false
     last_modified: '2026-12-23T16:59:58.000Z'
     license: cc-by-4.0
@@ -12356,7 +12623,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -12371,12 +12638,12 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/everyinfra/llm-prompt-injection-malignant-dataset
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 2038
+    downloads: 2050
     gated: false
     last_modified: '2026-11-05T20:01:52.000Z'
     license: null
@@ -12405,7 +12672,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -12565,8 +12832,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/golden-eaglet/gsm8k-math-reasoning
 - first_seen_at: '2026-11-10T22:24:51Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -12611,7 +12878,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 47
+  seen_count: 48
   status: pending_review
   suggested_categories:
   - category: evaluation
@@ -12632,8 +12899,8 @@ candidates:
   suggested_category: evaluation
   url: https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark
 - first_seen_at: '2026-12-24T22:01:19Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -12646,7 +12913,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 85
+    downloads: 89
     gated: false
     last_modified: '2026-12-24T07:04:03.000Z'
     license: cc-by-nc-4.0
@@ -12683,7 +12950,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 4
+  seen_count: 5
   status: pending_review
   suggested_categories:
   - category: math
@@ -12792,12 +13059,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/gwejgteheg/bigmath-reasoning-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 67
+    downloads: 71
     gated: false
     last_modified: '2025-09-30T20:05:17.000Z'
     license: null
@@ -12827,7 +13094,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -12845,12 +13112,12 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/hamishivi/code_rlvr_mixture_dpo
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 26
+    downloads: 29
     gated: false
     last_modified: '2025-09-30T20:06:19.000Z'
     license: null
@@ -12880,7 +13147,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -12898,13 +13165,13 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/hamishivi/code_rlvr_mixture_sft
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: mit
     disabled: false
-    downloads: 56
+    downloads: 60
     gated: false
     last_modified: '2026-06-03T16:33:17.000Z'
     license: mit
@@ -12935,7 +13202,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -13198,8 +13465,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/harsh8001/weather-function-calling
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13211,7 +13478,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 29
+    downloads: 53
     gated: false
     last_modified: '2026-12-25T16:22:28.000Z'
     license: apache-2.0
@@ -13249,7 +13516,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -13264,8 +13531,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/hasqer/turkish-instruction-json-sft
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13277,7 +13544,7 @@ candidates:
       task_categories:
       - text-classification
     disabled: false
-    downloads: 470
+    downloads: 520
     gated: false
     last_modified: '2026-12-16T17:33:05.000Z'
     license: apache-2.0
@@ -13324,7 +13591,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -13342,12 +13609,12 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/heartandkarma/agent-prompt-injection-bench-2026
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 234
+    downloads: 246
     gated: false
     last_modified: '2026-10-15T10:10:26.000Z'
     license: null
@@ -13369,7 +13636,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -13432,8 +13699,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/hij/math_reasoning_robustness
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13444,7 +13711,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 258
+    downloads: 266
     gated: false
     last_modified: '2026-11-30T00:49:05.000Z'
     license: mit
@@ -13476,7 +13743,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -13494,12 +13761,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/hikewa/dialectic-reasoning-traces
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 276
+    downloads: 284
     gated: false
     last_modified: '2025-02-24T16:51:33.000Z'
     license: null
@@ -13528,7 +13795,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_sft
@@ -13598,13 +13865,13 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/hussainbillah/sonicium-function-calling-dataset
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
     disabled: false
-    downloads: 19
+    downloads: 20
     gated: false
     last_modified: '2024-03-29T03:54:11.000Z'
     license: apache-2.0
@@ -13628,7 +13895,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -13643,8 +13910,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/iocuydi/amharic-visual-instruction-tuning
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13659,7 +13926,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 167
+    downloads: 171
     gated: false
     last_modified: '2026-10-12T17:38:50.000Z'
     license: cc-by-4.0
@@ -13701,7 +13968,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -13719,8 +13986,8 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/irsotarriva/deepseek-v4.1-flash-top20-swe-agent
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13732,7 +13999,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 697
+    downloads: 701
     gated: false
     last_modified: '2026-07-15T14:15:38.000Z'
     license: apache-2.0
@@ -13770,7 +14037,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -13788,8 +14055,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/iselabvn/Search-Agentic-v1
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
@@ -13798,7 +14065,7 @@ candidates:
       task_categories:
       - feature-extraction
     disabled: false
-    downloads: 295
+    downloads: 296
     gated: false
     last_modified: '2026-10-23T20:59:29.000Z'
     license: cc-by-4.0
@@ -13836,7 +14103,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -13854,8 +14121,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/jackyk02/nemotron-sft-agentic-v2-search-qwen3.6-35b-a3b-fp8-embeddings-256k
 - first_seen_at: '2026-12-17T21:17:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -13866,7 +14133,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 1650
+    downloads: 1818
     gated: false
     last_modified: '2026-12-22T03:17:52.000Z'
     license: apache-2.0
@@ -13906,7 +14173,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 11
+  seen_count: 12
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -14006,12 +14273,12 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/jddqd/function-calling-mix-sft
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 348
+    downloads: 432
     gated: false
     last_modified: '2024-04-19T00:00:57.000Z'
     license: null
@@ -14040,7 +14307,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: chinese
@@ -14061,12 +14328,12 @@ candidates:
   suggested_category: chinese
   url: https://huggingface.co/datasets/jean1/45k_python_code_chinese_instruction
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 32
+    downloads: 33
     gated: false
     last_modified: '2024-11-27T08:15:33.000Z'
     license: null
@@ -14089,7 +14356,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -14107,8 +14374,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/jiyatai/visual_instruction_tuning_ID_reference
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
@@ -14118,7 +14385,7 @@ candidates:
       task_categories:
       - reinforcement-learning
     disabled: false
-    downloads: 231
+    downloads: 236
     gated: false
     last_modified: '2026-12-10T06:40:14.000Z'
     license: other
@@ -14153,7 +14420,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: math
@@ -14171,12 +14438,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/joshzastrow/tune-math-reasoning-rl
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 72
+    downloads: 76
     gated: false
     last_modified: '2025-06-01T17:26:29.000Z'
     license: null
@@ -14205,7 +14472,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -14294,14 +14561,14 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/justinin1/hermes-function-calling-v1
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: apache-2.0
       pretty_name: Multilingual Context-Aware Instruction Dataset for Indian Use Cases
     disabled: false
-    downloads: 23
+    downloads: 26
     gated: false
     last_modified: '2026-04-07T10:59:46.000Z'
     license: apache-2.0
@@ -14331,7 +14598,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -14361,14 +14628,14 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/karanverma19/multilingual-indian-instruction-dataset
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
       - en
     disabled: false
-    downloads: 27
+    downloads: 26
     gated: false
     last_modified: '2025-03-20T05:13:54.000Z'
     license: null
@@ -14399,7 +14666,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -14426,12 +14693,12 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/kfkas/hansung_visual_instruction_dataset
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 15
+    downloads: 16
     gated: false
     last_modified: '2024-11-15T17:43:31.000Z'
     license: null
@@ -14460,7 +14727,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -14487,8 +14754,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/kfkas/hausung_visual_instruction_dataset
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -14525,7 +14792,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -14613,8 +14880,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/khafizovfanis/reasoning-traces-discourse
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -14623,7 +14890,7 @@ candidates:
       license: cc-by-4.0
       pretty_name: Consigne française et injections de prompt (résultats préliminaires)
     disabled: false
-    downloads: 61
+    downloads: 67
     gated: false
     last_modified: '2026-12-22T20:44:57.000Z'
     license: cc-by-4.0
@@ -14660,7 +14927,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -14777,8 +15044,8 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/kilicai/turkish-sft-instruction-following-30k
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -14787,7 +15054,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 227
+    downloads: 228
     gated: false
     last_modified: '2026-12-02T11:38:07.000Z'
     license: mit
@@ -14823,7 +15090,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 26
+  seen_count: 27
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -14838,8 +15105,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/kirankunapuli/verified-reasoning-traces
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -14853,7 +15120,7 @@ candidates:
       task_categories:
       - question-answering
     disabled: false
-    downloads: 45
+    downloads: 55
     gated: false
     last_modified: '2026-12-25T11:30:32.000Z'
     license: cc-by-4.0
@@ -14888,7 +15155,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: math
@@ -14915,8 +15182,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/kishanthan97/trilingual-math-reasoning
 - first_seen_at: '2026-11-28T00:34:22Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -14925,7 +15192,7 @@ candidates:
       size_categories:
       - n<1K
     disabled: false
-    downloads: 117
+    downloads: 96
     gated: false
     last_modified: '2026-11-27T11:12:43.000Z'
     license: null
@@ -14963,7 +15230,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 30
+  seen_count: 31
   status: pending_review
   suggested_categories:
   - category: math
@@ -15002,8 +15269,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/knowledge-education-research-datasets/University-Entrance-Exam-Multi-Concept-Math-QA-and-Reasoning-Dataset
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -15013,7 +15280,7 @@ candidates:
       size_categories:
       - 100K<n<1M
     disabled: false
-    downloads: 560
+    downloads: 613
     gated: false
     last_modified: '2026-08-28T18:42:32.000Z'
     license: cc-by-4.0
@@ -15048,7 +15315,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
@@ -15069,8 +15336,8 @@ candidates:
   suggested_category: agent_search
   url: https://huggingface.co/datasets/kookhh0827/copy-inflation-search-agents
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -15083,7 +15350,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 55
+    downloads: 63
     gated: auto
     last_modified: '2026-10-24T13:50:55.000Z'
     license: cc-by-sa-4.0
@@ -15120,7 +15387,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -15144,8 +15411,8 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/kumar2235/kannada-sft-instruction-pool
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -15178,7 +15445,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -15320,8 +15587,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/lucsaint/Deepseek-V4-Reasoning-Code-2500
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
@@ -15329,7 +15596,7 @@ candidates:
       task_categories:
       - other
     disabled: false
-    downloads: 35807
+    downloads: 34065
     gated: manual
     last_modified: '2026-11-25T13:19:23.000Z'
     license: other
@@ -15364,7 +15631,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_browser
@@ -15388,12 +15655,12 @@ candidates:
   suggested_category: agent_browser
   url: https://huggingface.co/datasets/lukakuma/web-agent-rollouts
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 13
+    downloads: 15
     gated: false
     last_modified: '2024-01-24T06:18:17.000Z'
     license: null
@@ -15415,7 +15682,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_sft
@@ -15430,12 +15697,12 @@ candidates:
   suggested_category: audio_sft
   url: https://huggingface.co/datasets/malaysia-ai/mixtral-audio-instruction-multiturn-formatted
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 38
+    downloads: 39
     gated: false
     last_modified: '2024-01-24T04:58:18.000Z'
     license: null
@@ -15457,7 +15724,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_sft
@@ -15472,12 +15739,12 @@ candidates:
   suggested_category: audio_sft
   url: https://huggingface.co/datasets/malaysia-ai2020/mixtral-audio-instruction-multiturn
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 57
+    downloads: 63
     gated: false
     last_modified: '2025-06-29T06:29:13.000Z'
     license: null
@@ -15507,7 +15774,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_sft
@@ -15528,15 +15795,15 @@ candidates:
   suggested_category: audio_sft
   url: https://huggingface.co/datasets/mesolitica/Audio-Adversarial-Instructions
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
       - ms
       license: mit
     disabled: false
-    downloads: 148
+    downloads: 130
     gated: false
     last_modified: '2024-02-02T08:58:25.000Z'
     license: mit
@@ -15560,7 +15827,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: audio_sft
@@ -15638,8 +15905,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/minpeter/hermes-function-calling-v1-parsed
 - first_seen_at: '2026-12-22T22:06:21Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -15649,7 +15916,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 188
+    downloads: 196
     gated: false
     last_modified: '2026-12-22T06:10:59.000Z'
     license: cc-by-4.0
@@ -15687,7 +15954,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 6
+  seen_count: 7
   status: pending_review
   suggested_categories:
   - category: math
@@ -15717,8 +15984,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/mithulaartigala/Nvidia-Math-Reasoning-14M
 - first_seen_at: '2026-12-18T21:12:23Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -15729,7 +15996,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 163
+    downloads: 168
     gated: false
     last_modified: '2026-12-18T12:58:29.000Z'
     license: other
@@ -15764,7 +16031,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.0
-  seen_count: 10
+  seen_count: 11
   status: pending_review
   suggested_categories:
   - category: math
@@ -15788,12 +16055,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/mithulaartigala/math-reasoning-mix
 - first_seen_at: '2026-12-14T07:04:03Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 29
+    downloads: 30
     gated: false
     last_modified: '2026-12-13T09:05:42.000Z'
     license: null
@@ -15815,7 +16082,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 15
+  seen_count: 16
   status: pending_review
   suggested_categories:
   - category: tool
@@ -15830,12 +16097,12 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/mortadagzar/function-calling-synthetic-glm53-flash-5k
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 983
+    downloads: 1063
     gated: false
     last_modified: '2025-02-12T22:46:46.000Z'
     license: null
@@ -15862,7 +16129,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_reasoning
@@ -15883,12 +16150,12 @@ candidates:
   suggested_category: multimodal_reasoning
   url: https://huggingface.co/datasets/multimodal-reasoning/benchmark_v0.2
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 79
+    downloads: 80
     gated: false
     last_modified: '2025-10-20T19:19:24.000Z'
     license: null
@@ -15918,7 +16185,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: safety
@@ -16164,13 +16431,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/nphearum/Code-Reasoning-4k
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: odc-by
     disabled: false
-    downloads: 2384
+    downloads: 2409
     gated: false
     last_modified: '2026-12-08T20:54:33.000Z'
     license: odc-by
@@ -16203,7 +16470,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: rlvr_if
@@ -16227,13 +16494,13 @@ candidates:
   suggested_category: rlvr_if
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-instruction_following
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-4.0
     disabled: false
-    downloads: 1198
+    downloads: 1229
     gated: false
     last_modified: '2026-12-08T20:54:34.000Z'
     license: cc-by-4.0
@@ -16265,7 +16532,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: rlvr_if
@@ -16292,8 +16559,8 @@ candidates:
   suggested_category: rlvr_if
   url: https://huggingface.co/datasets/nvidia/Nemotron-RL-instruction_following-structured_outputs
 - first_seen_at: '2026-12-22T22:06:21Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -16303,7 +16570,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 2982
+    downloads: 3058
     gated: false
     last_modified: '2026-12-07T21:58:49.000Z'
     license:
@@ -16329,7 +16596,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 6
+  seen_count: 7
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16424,13 +16691,13 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/oddadmix/arabic-math-reasoning-synth
 - first_seen_at: '2026-12-19T20:19:10Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 235
+    downloads: 239
     gated: false
     last_modified: '2026-12-19T14:28:23.000Z'
     license: openmdw-1.1
@@ -16460,7 +16727,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 9
+  seen_count: 10
   status: pending_review
   suggested_categories:
   - category: tool
@@ -16478,13 +16745,13 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-100-agentic-function-calling-pivot-v2-traces
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 260
+    downloads: 275
     gated: false
     last_modified: '2026-12-19T14:28:24.000Z'
     license: openmdw-1.1
@@ -16514,7 +16781,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -16529,13 +16796,13 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-101-agentic-indirect-prompt-injection-v2-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 283
+    downloads: 304
     gated: false
     last_modified: '2026-12-19T14:28:25.000Z'
     license: openmdw-1.1
@@ -16565,7 +16832,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16577,13 +16844,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-106-instruction-following-citation-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 83
+    downloads: 94
     gated: false
     last_modified: '2026-12-19T14:28:27.000Z'
     license: openmdw-1.1
@@ -16613,7 +16880,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16625,13 +16892,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-108-instruction-following-multiturnchat-v2-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 74
+    downloads: 83
     gated: false
     last_modified: '2026-12-19T14:32:11.000Z'
     license: openmdw-1.1
@@ -16661,7 +16928,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16673,13 +16940,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/glm52-datagen-r11-83-instruction-following-adversarial-v3-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 179
+    downloads: 170
     gated: false
     last_modified: '2026-12-19T14:32:49.000Z'
     license: openmdw-1.1
@@ -16711,7 +16978,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16723,13 +16990,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/instruction-following-citation-qwen3.5-122b-131k-opencode-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 165
+    downloads: 170
     gated: false
     last_modified: '2026-12-19T14:32:50.000Z'
     license: openmdw-1.1
@@ -16761,7 +17028,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16773,13 +17040,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/instruction-following-multiturnchat-v3-qwen3.5-122b-131k-opencode-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 131
+    downloads: 130
     gated: false
     last_modified: '2026-12-19T14:33:43.000Z'
     license: openmdw-1.1
@@ -16810,7 +17077,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16822,13 +17089,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-calendar-minimax-m27-131k-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 161
+    downloads: 152
     gated: false
     last_modified: '2026-12-19T14:34:14.000Z'
     license: openmdw-1.1
@@ -16860,7 +17127,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16872,13 +17139,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-calendar-qwen3.5-122b-131k-opencode-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 93
+    downloads: 98
     gated: false
     last_modified: '2026-12-19T14:34:16.000Z'
     license: openmdw-1.1
@@ -16908,7 +17175,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16920,13 +17187,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-freeform-qwen3.5-122b-131k-opencode-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 138
+    downloads: 143
     gated: false
     last_modified: '2026-12-19T14:34:47.000Z'
     license: openmdw-1.1
@@ -16956,7 +17223,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -16968,8 +17235,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-structured-minimax-m27-131k-traces
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -17004,7 +17271,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: code
@@ -17028,13 +17295,13 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-sft-serveparity
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 344
+    downloads: 346
     gated: false
     last_modified: '2026-12-19T14:34:48.000Z'
     license: openmdw-1.1
@@ -17066,7 +17333,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -17078,13 +17345,13 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/open-athena/nemotron-gym-instruction-following-structured-qwen3.5-122b-131k-opencode-traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: openmdw-1.1
     disabled: false
-    downloads: 317
+    downloads: 315
     gated: false
     last_modified: '2026-12-19T14:34:49.000Z'
     license: openmdw-1.1
@@ -17116,7 +17383,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -17198,8 +17465,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/openeurollm/function-calling-sft-oellm-64k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -17211,7 +17478,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 448
+    downloads: 477
     gated: false
     last_modified: '2026-09-24T14:12:28.000Z'
     license: apache-2.0
@@ -17254,7 +17521,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 17.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -17281,8 +17548,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/openeurollm/oellm-code-rlvr
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -17317,7 +17584,7 @@ candidates:
       task_categories:
       - question-answering
     disabled: false
-    downloads: 282
+    downloads: 286
     gated: false
     last_modified: '2026-09-24T14:12:31.000Z'
     license: apache-2.0
@@ -17380,7 +17647,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 16.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_math
@@ -17425,8 +17692,8 @@ candidates:
   suggested_category: rlvr_math
   url: https://huggingface.co/datasets/openeurollm/oellm-math-rlvr
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: cc-by-nc-sa-4.0
@@ -17454,7 +17721,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: vision_sft
@@ -17487,8 +17754,8 @@ candidates:
   suggested_category: vision_sft
   url: https://huggingface.co/datasets/openllmplayground/pandagpt_visual_instruction_dataset
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -17497,7 +17764,7 @@ candidates:
       license: other
       pretty_name: CPU prompt-injection pilot — descriptive calibration results
     disabled: false
-    downloads: 133
+    downloads: 137
     gated: false
     last_modified: '2026-12-09T09:34:37.000Z'
     license: other
@@ -17530,7 +17797,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: agent_safety
@@ -17542,13 +17809,13 @@ candidates:
   suggested_category: agent_safety
   url: https://huggingface.co/datasets/pbhappliedsystems/quant-eval-cpu-prompt-injection-pilot
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       pretty_name: 'Locus-1 Pretrain: Agent reasoning traces (regular)'
     disabled: false
-    downloads: 146
+    downloads: 144
     gated: false
     last_modified: '2026-10-26T05:42:14.000Z'
     license: null
@@ -17578,7 +17845,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -17593,13 +17860,13 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       pretty_name: 'Locus-1 Pretrain: Agent reasoning traces (long-context)'
     disabled: false
-    downloads: 47
+    downloads: 54
     gated: false
     last_modified: '2026-10-26T05:42:13.000Z'
     license: null
@@ -17629,7 +17896,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: reasoning
@@ -17644,12 +17911,12 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/placeholderlabs/pretrain-reasoning-traces-mix-long-context
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 40
+    downloads: 42
     gated: false
     last_modified: '2026-02-11T14:26:17.000Z'
     license: null
@@ -17679,7 +17946,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -17697,8 +17964,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/rootacess/Code-RLVR-dataset
 - first_seen_at: '2026-11-26T01:00:39Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -17713,7 +17980,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 114
+    downloads: 111
     gated: false
     last_modified: '2026-11-26T10:03:54.000Z'
     license: other
@@ -17750,7 +18017,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 32
+  seen_count: 33
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -17825,8 +18092,8 @@ candidates:
   suggested_category: code
   url: https://huggingface.co/datasets/sagea-ai/SAGE-Code-Reasoning
 - first_seen_at: '2026-12-11T08:33:44Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       annotations_creators:
@@ -17844,7 +18111,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 546
+    downloads: 572
     gated: false
     last_modified: '2026-12-11T08:05:28.000Z'
     license: cc-by-4.0
@@ -17897,7 +18164,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 15.0
-  seen_count: 18
+  seen_count: 19
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -17945,12 +18212,12 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/saidutta69/mini-swe-agent-tooluse-sft
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 47
+    downloads: 48
     gated: false
     last_modified: '2025-11-11T22:31:11.000Z'
     license: null
@@ -17980,7 +18247,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -17998,8 +18265,8 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/saurabh5/code_rlvr_mixture_dpo
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18035,7 +18302,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -18053,12 +18320,12 @@ candidates:
   suggested_category: rlvr_code
   url: https://huggingface.co/datasets/saurabh5/klear-code-rlvr
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 10
+    downloads: 11
     gated: false
     last_modified: '2026-10-03T10:10:13.000Z'
     license: null
@@ -18087,7 +18354,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: general_sft
@@ -18099,13 +18366,13 @@ candidates:
   suggested_category: general_sft
   url: https://huggingface.co/datasets/scgen/SecBaRT-supervised-fine-tuning
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
     disabled: false
-    downloads: 93
+    downloads: 98
     gated: false
     last_modified: '2026-12-05T10:00:57.000Z'
     license: other
@@ -18136,7 +18403,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: tool
@@ -18154,13 +18421,13 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/schneiderkamplab/dfm16-nvidia-nemotron-rl-agentic-function-calling-pivot-v1-direct-r1
 - first_seen_at: '2026-12-05T23:17:22Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
     disabled: false
-    downloads: 115
+    downloads: 124
     gated: false
     last_modified: '2026-12-05T10:01:00.000Z'
     license: other
@@ -18191,7 +18458,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 23
+  seen_count: 24
   status: pending_review
   suggested_categories:
   - category: tool
@@ -18344,12 +18611,12 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/shangshang/math-reasoning-zh
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 200
+    downloads: 206
     gated: false
     last_modified: '2026-10-28T01:43:25.000Z'
     license: null
@@ -18379,7 +18646,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -18394,8 +18661,8 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/skarnati20/nebius-swe-agent-small-qwen7b-activations
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18407,7 +18674,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 680
+    downloads: 691
     gated: false
     last_modified: '2026-09-16T15:33:00.000Z'
     license: mit
@@ -18447,7 +18714,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -18538,8 +18805,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/somsom317/pilates-function-calling-datasets-korean
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18551,14 +18818,14 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 156
+    downloads: 159
     gated: false
-    last_modified: '2026-12-17T08:01:13.000Z'
+    last_modified: '2026-12-27T12:46:28.000Z'
     license: apache-2.0
     likes: 0
     private: false
     repo_id: springofwindslabs/function-calling-en-trial
-    sha: 3a482a751ae661e95236bd7fb0d6ea9ea5e49dea
+    sha: 1cf6e37f9886c1d0925bc94870c16076ed970e89
     siblings_count: 0
     tags:
     - agents
@@ -18588,7 +18855,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 32
+  seen_count: 33
   status: pending_review
   suggested_categories:
   - category: tool
@@ -18609,8 +18876,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/springofwindslabs/function-calling-en-trial
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18622,14 +18889,14 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 109
+    downloads: 107
     gated: false
-    last_modified: '2026-12-17T08:03:54.000Z'
+    last_modified: '2026-12-27T12:46:29.000Z'
     license: apache-2.0
     likes: 0
     private: false
     repo_id: springofwindslabs/function-calling-ja-trial
-    sha: 5b9aa2cc9a6ade88700ec200b7bb46eb97238721
+    sha: 86b284857fcecdb55d4ab92565405b3e5c1843f9
     siblings_count: 0
     tags:
     - agents
@@ -18660,7 +18927,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.0
-  seen_count: 32
+  seen_count: 33
   status: pending_review
   suggested_categories:
   - category: tool
@@ -18681,8 +18948,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/springofwindslabs/function-calling-ja-trial
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18694,7 +18961,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 1132
+    downloads: 1117
     gated: false
     last_modified: '2026-12-01T19:41:13.000Z'
     license: apache-2.0
@@ -18734,7 +19001,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 11.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -18773,8 +19040,8 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/stindardlogic/instruction-following-hard-sft-100k
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18787,7 +19054,7 @@ candidates:
       - text-generation
       - question-answering
     disabled: false
-    downloads: 157
+    downloads: 163
     gated: false
     last_modified: '2026-12-01T19:42:02.000Z'
     license: apache-2.0
@@ -18833,7 +19100,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 14.0
-  seen_count: 40
+  seen_count: 41
   status: pending_review
   suggested_categories:
   - category: math
@@ -18860,8 +19127,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/stindardlogic/math-reasoning-sft-100k
 - first_seen_at: '2026-12-02T14:28:19Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -18873,7 +19140,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 1231
+    downloads: 1302
     gated: false
     last_modified: '2026-12-01T19:41:19.000Z'
     license: apache-2.0
@@ -18913,7 +19180,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 26
+  seen_count: 27
   status: pending_review
   suggested_categories:
   - category: tool
@@ -19080,8 +19347,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/suryatmodulus/glaive-function-calling-v2
 - first_seen_at: '2026-12-19T20:19:10Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -19093,7 +19360,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 185
+    downloads: 198
     gated: false
     last_modified: '2026-12-20T09:16:45.000Z'
     license: other
@@ -19125,7 +19392,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 9
+  seen_count: 10
   status: pending_review
   suggested_categories:
   - category: tool
@@ -19230,8 +19497,8 @@ candidates:
   suggested_category: reasoning
   url: https://huggingface.co/datasets/thenukegun10x/LFM2.5-24B-A2B-BF16-Reasoning-Traces
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -19241,7 +19508,7 @@ candidates:
       size_categories:
       - 1K<n<10K
     disabled: false
-    downloads: 18473
+    downloads: 18502
     gated: false
     last_modified: '2026-12-15T21:55:48.000Z'
     license: apache-2.0
@@ -19277,7 +19544,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 6.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: instruction_following
@@ -19289,12 +19556,12 @@ candidates:
   suggested_category: instruction_following
   url: https://huggingface.co/datasets/timodonnell/bixbench-instruction-following-fixes
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 32
+    downloads: 37
     gated: false
     last_modified: '2026-08-18T14:27:07.000Z'
     license: null
@@ -19323,7 +19590,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -19341,12 +19608,12 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning
 - first_seen_at: '2026-11-09T04:15:35Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 52
+    downloads: 51
     gated: false
     last_modified: '2026-08-26T13:19:36.000Z'
     license: null
@@ -19375,7 +19642,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 51
+  seen_count: 52
   status: pending_review
   suggested_categories:
   - category: multilingual
@@ -19393,8 +19660,8 @@ candidates:
   suggested_category: multilingual
   url: https://huggingface.co/datasets/treasure4l/multilingual_instruction_tuning_plus
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       annotations_creators: []
@@ -19409,7 +19676,7 @@ candidates:
       - original
       task_categories: []
     disabled: false
-    downloads: 33
+    downloads: 34
     gated: false
     last_modified: '2026-06-21T17:49:31.000Z'
     license: []
@@ -19446,7 +19713,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: safety
@@ -19461,8 +19728,8 @@ candidates:
   suggested_category: safety
   url: https://huggingface.co/datasets/trngmtam/adaption-vn-ecommerce-safety-refusals
 - first_seen_at: '2026-12-24T22:01:19Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -19474,7 +19741,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 43
+    downloads: 50
     gated: false
     last_modified: '2026-12-24T05:47:53.000Z'
     license: mit
@@ -19508,7 +19775,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 4
+  seen_count: 5
   status: pending_review
   suggested_categories:
   - category: tool
@@ -19523,8 +19790,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/turkishai/turkish-function-calling-20k
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -19536,7 +19803,7 @@ candidates:
       task_categories:
       - other
     disabled: false
-    downloads: 688
+    downloads: 641
     gated: false
     last_modified: '2026-10-20T02:35:00.000Z'
     license: cc-by-4.0
@@ -19574,7 +19841,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 7.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_browser
@@ -19589,8 +19856,8 @@ candidates:
   suggested_category: agent_browser
   url: https://huggingface.co/datasets/umariqbal/web-agent-attack-benchmark
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       license: other
@@ -19598,7 +19865,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 437
+    downloads: 452
     gated: false
     last_modified: '2026-11-06T19:46:19.000Z'
     license: other
@@ -19635,7 +19902,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -19662,12 +19929,12 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/vishalxyzabc7527/gemma4-swe-agent-sft-harness
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 361
+    downloads: 366
     gated: false
     last_modified: '2025-04-01T02:07:09.000Z'
     license: null
@@ -19697,7 +19964,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19715,12 +19982,12 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/AMBER
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 79
+    downloads: 80
     gated: false
     last_modified: '2025-02-27T23:46:12.000Z'
     license: null
@@ -19750,7 +20017,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 12.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19771,12 +20038,12 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/RLHF-V_context
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 9
+    downloads: 10
     gated: false
     last_modified: '2025-03-08T22:40:17.000Z'
     license: null
@@ -19798,7 +20065,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19813,8 +20080,8 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/Visual_Embeddings
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -19840,7 +20107,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19855,12 +20122,12 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/language_new_embeddings
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 159
+    downloads: 161
     gated: false
     last_modified: '2025-03-21T23:59:40.000Z'
     license: null
@@ -19890,7 +20157,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19911,8 +20178,8 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/mdpo_combined_context
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -19938,7 +20205,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -19956,8 +20223,8 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/mdpo_combined_embeddings
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -19991,7 +20258,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.5
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -20012,12 +20279,12 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/mdpo_context
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 26
+    downloads: 27
     gated: false
     last_modified: '2025-03-20T21:30:05.000Z'
     license: null
@@ -20039,7 +20306,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -20054,12 +20321,12 @@ candidates:
   suggested_category: multimodal_preference
   url: https://huggingface.co/datasets/visual-preference/vision_context_embeddings
 - first_seen_at: '2026-12-25T21:58:14Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
-    downloads: 34
+    downloads: 33
     gated: false
     last_modified: '2025-03-20T02:53:43.000Z'
     license: null
@@ -20081,7 +20348,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 9.0
-  seen_count: 2
+  seen_count: 3
   status: pending_review
   suggested_categories:
   - category: multimodal_preference
@@ -20158,8 +20425,8 @@ candidates:
   suggested_category: tool
   url: https://huggingface.co/datasets/vxltxrllc/audio-function-calling-v1
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       language:
@@ -20208,7 +20475,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 14.0
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: rlvr_code
@@ -20336,8 +20603,8 @@ candidates:
   suggested_category: math
   url: https://huggingface.co/datasets/whitecircle/math-reasoning-sft
 - first_seen_at: '2026-11-10T00:43:48Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data:
       annotations_creators:
@@ -20355,7 +20622,7 @@ candidates:
       task_categories:
       - text-generation
     disabled: false
-    downloads: 319
+    downloads: 324
     gated: false
     last_modified: '2026-11-12T03:58:29.000Z'
     license: cc-by-nc-4.0
@@ -20411,7 +20678,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 13.5
-  seen_count: 48
+  seen_count: 49
   status: pending_review
   suggested_categories:
   - category: agent_swe
@@ -20453,8 +20720,8 @@ candidates:
   suggested_category: agent_swe
   url: https://huggingface.co/datasets/williamTLmiller/swe-bench-coding-agent-tasks
 - first_seen_at: '2026-12-25T06:25:06Z'
-  last_counted_run: '2026-12-26T20:56:52Z'
-  last_seen_at: '2026-12-26T20:56:52Z'
+  last_counted_run: '2026-12-27T21:28:45Z'
+  last_seen_at: '2026-12-27T21:28:45Z'
   metadata:
     card_data: {}
     disabled: false
@@ -20480,7 +20747,7 @@ candidates:
     revision_pinned: false
     sample_inspected: false
   score: 10.0
-  seen_count: 3
+  seen_count: 4
   status: pending_review
   suggested_categories:
   - category: agent_search
