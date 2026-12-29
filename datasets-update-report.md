@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-27T21:28:45Z；模式：metadata+discovery。
+> 运行时间：2026-12-29T01:07:47Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -13,7 +13,7 @@
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
 | 仅统计指标变化（`downloads`/`likes`） | 121 |
 | 本次新候选 | 3 |
-| 累计待审核候选 | 318 |
+| 累计待审核候选 | 321 |
 | 执行发现查询 | 35 |
 
 ## 实质性元数据变化
@@ -26,9 +26,9 @@ _另有 121 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前�
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`KrynexAI/KrynexAI-Math-Logic-Reasoning-55k`](https://huggingface.co/datasets/KrynexAI/KrynexAI-Math-Logic-Reasoning-55k) | `math` | 8.5 | pending_review |
-| [`KrynexAI/KrynexAI-Code-Reasoning-60k`](https://huggingface.co/datasets/KrynexAI/KrynexAI-Code-Reasoning-60k) | `code` | 7.0 | pending_review |
-| [`Buubu6457/glm53-flash-function-calling`](https://huggingface.co/datasets/Buubu6457/glm53-flash-function-calling) | `tool` | 12.5 | pending_review |
+| [`SleshAI/web-agent-trajectories-preview`](https://huggingface.co/datasets/SleshAI/web-agent-trajectories-preview) | `agent_browser` | 8.5 | pending_review |
+| [`labhounds/ai-agent-prompt-injection-test`](https://huggingface.co/datasets/labhounds/ai-agent-prompt-injection-test) | `agent_safety` | 7.0 | pending_review |
+| [`killuminato/genai-prompt-injection-mcp-redteam-dataset-kit-sample`](https://huggingface.co/datasets/killuminato/genai-prompt-injection-mcp-redteam-dataset-kit-sample) | `agent_safety` | 6.5 | pending_review |
 
 ## 错误与限制
 
