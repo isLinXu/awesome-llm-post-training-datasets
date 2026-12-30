@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-29T22:43:47Z；模式：metadata+discovery。
+> 运行时间：2026-12-30T22:48:05Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -11,22 +11,28 @@
 | 本次成功刷新 | 121 |
 | 刷新失败 | 1 |
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
-| 仅统计指标变化（`downloads`/`likes`） | 120 |
-| 本次新候选 | 1 |
-| 累计待审核候选 | 322 |
+| 仅统计指标变化（`downloads`/`likes`） | 121 |
+| 本次新候选 | 7 |
+| 累计待审核候选 | 329 |
 | 执行发现查询 | 35 |
 
 ## 实质性元数据变化
 
 _本次没有已跟踪仓库的实质性元数据变化。_
 
-_另有 120 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
+_另有 121 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
 
 ## 新发现候选（仅待审核）
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`MUmairAB/ai-agent-prompt-injection-defense-comparison`](https://huggingface.co/datasets/MUmairAB/ai-agent-prompt-injection-defense-comparison) | `agent_safety` | 7.0 | pending_review |
+| [`fevziegeyurtsevenler/prompt-injection-classification`](https://huggingface.co/datasets/fevziegeyurtsevenler/prompt-injection-classification) | `agent_safety` | 6.0 | pending_review |
+| [`neuralchemy/prompt-injection-technique`](https://huggingface.co/datasets/neuralchemy/prompt-injection-technique) | `agent_safety` | 6.5 | pending_review |
+| [`neuralchemy/prompt-injection-severity`](https://huggingface.co/datasets/neuralchemy/prompt-injection-severity) | `agent_safety` | 6.5 | pending_review |
+| [`neuralchemy/prompt-injection-intent`](https://huggingface.co/datasets/neuralchemy/prompt-injection-intent) | `agent_safety` | 6.5 | pending_review |
+| [`neuralchemy/prompt-injection-binary`](https://huggingface.co/datasets/neuralchemy/prompt-injection-binary) | `agent_safety` | 6.5 | pending_review |
+| [`neuralchemy/Prompt-injection-dataset`](https://huggingface.co/datasets/neuralchemy/Prompt-injection-dataset) | `agent_safety` | 7.0 | pending_review |
+| [`Aminebtaherr/ai-audio-provenance-benchmark-2026`](https://huggingface.co/datasets/Aminebtaherr/ai-audio-provenance-benchmark-2026) | `audio_evaluation` | 9.5 | pending_review |
 
 ## 错误与限制
 
