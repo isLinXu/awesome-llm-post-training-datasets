@@ -1,6 +1,6 @@
 # 数据目录更新报告
 
-> 运行时间：2026-12-31T22:41:36Z；模式：metadata+discovery。
+> 运行时间：2027-01-01T22:46:52Z；模式：metadata+discovery。
 
 ## 本次概览
 
@@ -11,24 +11,25 @@
 | 本次成功刷新 | 121 |
 | 刷新失败 | 1 |
 | 实质性元数据变化（`sha`/`last_modified`/`license`/`gated`/`private`/`disabled`） | 0 |
-| 仅统计指标变化（`downloads`/`likes`） | 118 |
-| 本次新候选 | 3 |
-| 累计待审核候选 | 332 |
+| 仅统计指标变化（`downloads`/`likes`） | 121 |
+| 本次新候选 | 4 |
+| 累计待审核候选 | 336 |
 | 执行发现查询 | 35 |
 
 ## 实质性元数据变化
 
 _本次没有已跟踪仓库的实质性元数据变化。_
 
-_另有 118 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
+_另有 121 个仓库仅发生 `downloads`/`likes` 波动，已更新至当前快照且不写入历史栈。_
 
 ## 新发现候选（仅待审核）
 
 | 仓库 | 建议分类 | 分数 | 状态 |
 |---|---|---:|---|
-| [`Vjeong/vehicle-function-calling-ko`](https://huggingface.co/datasets/Vjeong/vehicle-function-calling-ko) | `tool` | 10.5 | pending_review |
-| [`samliumay/direct_prompt_injection_defense_data`](https://huggingface.co/datasets/samliumay/direct_prompt_injection_defense_data) | `agent_safety` | 6.0 | pending_review |
-| [`dayanitha-2605/prompt-injection-attack-detection-multilingual`](https://huggingface.co/datasets/dayanitha-2605/prompt-injection-attack-detection-multilingual) | `agent_safety` | 6.0 | pending_review |
+| [`TozAI/Math-RLVR-Max`](https://huggingface.co/datasets/TozAI/Math-RLVR-Max) | `rlvr_math` | 16.0 | pending_review |
+| [`ilikeapplesandbananas/swe-agent-failure-audit`](https://huggingface.co/datasets/ilikeapplesandbananas/swe-agent-failure-audit) | `agent_swe` | 14.5 | pending_review |
+| [`Guardbee/prompt-injection-benchmark-tr-en`](https://huggingface.co/datasets/Guardbee/prompt-injection-benchmark-tr-en) | `agent_safety` | 12.0 | pending_review |
+| [`cherryyan/sunopull-ai-audio-lufs-benchmark`](https://huggingface.co/datasets/cherryyan/sunopull-ai-audio-lufs-benchmark) | `evaluation` | 7.5 | pending_review |
 
 ## 错误与限制
 
